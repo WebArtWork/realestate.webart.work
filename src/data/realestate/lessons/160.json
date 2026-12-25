@@ -1,0 +1,56 @@
+{
+  "id": 160,
+  "slug": "160-commercial-space-planning",
+  "group": "151",
+  "title": {
+    "en": "Commercial Space Planning",
+    "ua": "Планування комерційних просторів"
+  },
+  "en": {
+    "short": "Commercial space planning turns business operations into usable floor space for employees, customers, inventory and services. It influences revenue potential, occupant experience, maintenance and the flexibility to accommodate new tenants.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Offices balance focused work, collaboration, meeting rooms, circulation and support services. Retail planning considers visibility, customer journey, checkout, storage and deliveries. Restaurants divide dining, kitchen and back-of-house while accounting for hygiene and ventilation. A useful metric may be area per workstation, sales per square meter or ratio of front-of-house to support space, but all require a precise definition. Lease area and usable area are not necessarily the same."
+      },
+      {
+        "title": "How to apply",
+        "text": "Map business processes, peak occupancy, deliveries, accessibility and security. Draw zones for public activity, staff work, storage, sanitation and building systems. Check customer paths, emergency exits, toilets, acoustics and mechanical loads. Test a future scenario such as a tenant change before committing to expensive partitions."
+      },
+      {
+        "title": "Practical example",
+        "text": "A shop of 180 m² allocates 125 m² to customers and displays, 35 m² to stock and 20 m² to staff and services. Expanding displays by removing stock space can raise congestion and restocking time, so the layout should be evaluated against actual inventory movement."
+      },
+      {
+        "title": "Limits",
+        "text": "Planning metrics vary dramatically by business model. Space that looks efficient on a drawing may be legally unusable if occupant loads, fire separations, ventilation or sanitation rules are ignored."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Планування комерційного простору перетворює бізнес-процеси на приміщення для працівників, клієнтів, товарів і сервісу. Воно впливає на дохід, комфорт, експлуатацію та можливість зміни орендаря.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Офіси потребують зон для зосередженої роботи, спілкування, зустрічей та підтримки. У торгівлі важливі видимість, маршрут покупця, каса, склад і поставки; у ресторані — зв’язки залу, кухні та службових приміщень. Показники на кшталт площі на робоче місце або доходу на квадратний метр мають сенс лише з чіткими визначеннями. Орендна площа може відрізнятися від реально корисної."
+      },
+      {
+        "title": "Як діяти",
+        "text": "Опишіть процеси компанії, пікову кількість людей, доставлення, контроль доступу та потреби інженерних мереж. Розмістіть публічні, робочі, складські й технічні зони. Перевірте виходи, санвузли, акустику й можливість перепланування при зміні орендаря."
+      },
+      {
+        "title": "Приклад",
+        "text": "Магазин 180 м² відводить 125 м² під торгівлю, 35 м² під склад і 20 м² під персонал та сервіс. Розширення торгової зони через скорочення складу може збільшити затримки з поповненням товарів."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Нормативи та показники сильно відрізняються за видами бізнесу. Формально ефективний план може виявитися непридатним через вимоги до евакуації, вентиляції, санітарії чи доступності."
+      }
+    ]
+  },
+  "references": [
+    "https://www.aia.org/resource-center/defining-the-architects-basic-services",
+    "https://stg.wbdg.org/whole-building-design",
+    "https://www.access-board.gov/guidelines-and-standards/buildings-and-sites/about-the-ada-standards/ada-standards/"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": 110,
+  "slug": "110-routine-property-inspections",
+  "group": "099",
+  "title": {
+    "en": "Routine Property Inspections",
+    "ua": "Регулярні огляди нерухомості"
+  },
+  "en": {
+    "short": "Routine inspections monitor building condition, safety and contract compliance before small defects grow expensive. A documented inspection schedule helps distinguish preventive observations from emergency response and technical statutory checks.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Areas include roof and drainage, common spaces, signs of water intrusion, fire routes, lighting, doors, HVAC, cleanliness, pests and tenant-reported concerns. A condition-based checklist records location, severity, date, photographs, assigned action and next review. Inspections of occupied private spaces must respect access and notice rules."
+      },
+      {
+        "title": "How to apply",
+        "text": "Set frequency by asset risk rather than choosing one interval for everything. Give staff appropriate training and personal protection, obtain necessary tenant consent or notice, and escalate hazards immediately. Convert findings into work orders and track closeout, rather than treating inspection completion as the final objective."
+      },
+      {
+        "title": "Practical example",
+        "text": "A quarterly common-area inspection detects moisture around a basement pipe. The manager orders a plumber before the leak damages wiring and records the repair and a follow-up moisture check."
+      },
+      {
+        "title": "Limits",
+        "text": "A quick visual inspection does not certify structural, electrical, fire or environmental compliance. Qualified professionals and legally required technical inspections remain necessary, and hidden faults may go unnoticed."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Регулярні огляди допомагають помічати технічні та безпекові проблеми до дорогих пошкоджень. Зафіксований графік відрізняє профілактичний контроль від аварійних дій і обов’язкових експертних перевірок.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Перевіряють покрівлю, водовідведення, спільні зони, вологу, евакуаційні шляхи, освітлення, двері, вентиляцію, чистоту та звернення мешканців. У чеклисті записують місце, серйозність, дату, фото, дію, відповідального і повторний контроль. Доступ до житлових приміщень має відповідати правилам повідомлення."
+      },
+      {
+        "title": "Як застосовувати",
+        "text": "Частоту визначайте за ризиками конкретного елемента. Підготуйте співробітників, отримайте потрібний дозвіл на вхід і негайно реагуйте на небезпеку. Переносьте знайдені недоліки в заявки та перевіряйте їх закриття."
+      },
+      {
+        "title": "Приклад",
+        "text": "Під час квартального огляду підвалу помічено вологу біля труби. Менеджер викликає сантехніка до пошкодження електропроводки, фіксує ремонт і призначає повторне вимірювання вологості."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Візуальний огляд не є сертифікацією несучих конструкцій, електромереж чи пожежної безпеки. Там, де потрібно, необхідні кваліфіковані фахівці та окремі обов’язкові перевірки."
+      }
+    ]
+  },
+  "references": [
+    "https://www.iremlearning.org/local/catalog/view/product.php?productid=17",
+    "https://boma.org/resource/cre-property-management-assessment-your-building-operations-scorecard/",
+    "https://boma.org/resources-publications/"
+  ]
+}

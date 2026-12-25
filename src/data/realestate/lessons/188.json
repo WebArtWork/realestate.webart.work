@@ -1,0 +1,55 @@
+{
+  "id": 188,
+  "slug": "188-construction-site-health-and-safety",
+  "group": "170",
+  "title": {
+    "en": "Construction Site Health and Safety",
+    "ua": "Охорона праці та безпека на будівельному майданчику"
+  },
+  "en": {
+    "short": "Construction work exposes people to falls, moving equipment, electricity, excavations, dust and hazardous substances. Effective safety management starts with eliminating hazards where possible and controlling the remaining risks through planning, supervision and training.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "A hazard is a source of possible harm; risk combines likelihood and consequences. The hierarchy of controls prioritizes elimination and substitution before engineering controls, work procedures and personal protective equipment (PPE). Key high-risk areas include work at height, excavation, lifting, temporary electrical supplies, silica exposure and confined spaces. Near-miss reporting can reveal unsafe conditions before injury occurs."
+      },
+      {
+        "title": "How to apply",
+        "text": "Assess hazards for each work phase, designate competent supervision, inspect access equipment and isolation arrangements, and establish permit-to-work processes where appropriate. Include subcontractors and visitors in induction, maintain emergency procedures, and stop unsafe work. Record corrective actions, not simply attendance at safety meetings."
+      },
+      {
+        "title": "Practical example",
+        "text": "A roof crew plans to work beside an unprotected edge. Rather than relying only on helmets and warnings, a safer plan uses suitable collective edge protection and verified access before work starts."
+      },
+      {
+        "title": "Limits",
+        "text": "This lesson is awareness education, not an engineering method statement. Safety thresholds, required licenses, equipment and statutory duties depend on the jurisdiction; local competent professionals must design and enforce controls."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Будівельні роботи створюють ризики падіння, зіткнення з технікою, ураження електрикою, обвалу траншей і впливу пилу та небезпечних речовин. Безпека починається з усунення небезпек і керування рештою ризиків.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Небезпека — джерело можливої шкоди; ризик враховує ймовірність та наслідки. Ієрархія заходів ставить усунення або заміну небезпеки вище за технічні огородження, правила роботи та індивідуальні засоби захисту (ЗІЗ). Особливо небезпечні роботи на висоті, у траншеях, із вантажопідіймальною технікою, електрикою, пилом кремнезему й у замкнених просторах. Повідомлення про майже нещасні випадки допомагають попередити травми."
+      },
+      {
+        "title": "Як застосувати",
+        "text": "Оцінюйте ризики за етапами, призначайте відповідальних, перевіряйте огородження й доступ, застосовуйте дозволи на небезпечні роботи. Навчайте працівників і підрядників, проводьте інструктаж відвідувачам, відпрацьовуйте аварійні дії й фіксуйте усунення порушень."
+      },
+      {
+        "title": "Приклад",
+        "text": "Робітники збираються працювати біля незахищеного краю даху. Каски й попередження недостатні: до початку робіт потрібний належний колективний захист та безпечний доступ."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Матеріал не замінює технологічної карти й роботи фахівців з охорони праці. Обов’язки, норми та оснащення визначає чинне місцеве законодавство."
+      }
+    ]
+  },
+  "references": [
+    "https://www.osha.gov/construction",
+    "https://www.ciobacademy.org/publication/code-of-practice-for-project-management-for-the-built-environment-6th-edition/"
+  ]
+}

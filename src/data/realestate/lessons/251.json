@@ -1,0 +1,55 @@
+{
+  "id": 251,
+  "slug": "251-rental-price-trends-and-market-rent-analysis",
+  "group": "241",
+  "title": {
+    "en": "Rental Price Trends and Market Rent Analysis",
+    "ua": "Динаміка орендних ставок та аналіз ринкової оренди"
+  },
+  "en": {
+    "short": "Rent analysis estimates the payment a typical tenant would agree to for comparable space under current conditions. Trends must distinguish advertised asking rent from achieved effective rent after discounts and incentives.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Asking rent is a marketing request; face rent appears in the signed lease; effective rent accounts for rent-free periods, allowances and other concessions. Rents differ by property quality, floor area, furnishing, contract length and included expenses. Changes in the mix of advertised properties can make an apparent trend misleading."
+      },
+      {
+        "title": "How to apply",
+        "text": "Collect recent comparable leases and listings using the same area measurement and period. Adjust for location, condition, lease duration, utilities and concessions. Calculate both median asking rent and approximate effective rent per square meter. Compare like-for-like property groups across several periods rather than a single citywide average."
+      },
+      {
+        "title": "Practical example",
+        "text": "A landlord advertises €20/m²/month for a one-year office lease but offers two months free. Ignoring other adjustments, the effective first-year rent is €20 × 10 / 12 = about €16.67/m²/month."
+      },
+      {
+        "title": "Limits",
+        "text": "Signed rental contracts may be private and asking prices can remain stale. Effective rent depends on the exact cash-flow timing and can require present-value discounting."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Аналіз орендних ставок оцінює плату за подібний об’єкт у поточних умовах. Потрібно розрізняти ціну в оголошенні, ставку в договорі та реальну ставку з урахуванням пільг.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Запитувана оренда — бажана ціна власника, договірна — зафіксована в угоді, ефективна — скоригована на безоплатні місяці, внески в ремонт та інші стимули. Ставки залежать від класу, площі, стану, умов договору та включених витрат. Зміна складу оголошень може спотворювати середню ціну."
+      },
+      {
+        "title": "Як застосувати",
+        "text": "Збирайте не лише оголошення, а й фактичні угоди. Узгоджуйте одиниці площі та тривалість, коригуйте за місцем, станом, комунальними платежами й пільгами. Порівнюйте медіану та ефективну ставку в однорідних групах."
+      },
+      {
+        "title": "Приклад",
+        "text": "Офіс рекламують за €20/м² на місяць, але за річний договір дарують два місяці. Середній дохід першого року без інших поправок: €20 × 10 / 12 ≈ €16,67/м² на місяць."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Реальні договори часто не публічні, а оголошення застарівають. Для складних умов правильніше дисконтувати майбутні потоки."
+      }
+    ]
+  },
+  "references": [
+    "https://www.rics.org/content/dam/ricsglobal/documents/standards/Valuation%20of%20individual%20new-build%20homes_May%202023%20approved.pdf",
+    "https://urbanplan.uli.org/wp-content/uploads/2022/09/Development-for-Nondevelopers.pdf"
+  ]
+}

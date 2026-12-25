@@ -1,0 +1,55 @@
+{
+  "id": 10,
+  "slug": "010-co-ownership-and-condominium-structures",
+  "group": "001",
+  "title": {
+    "en": "Co-Ownership and Condominium Structures",
+    "ua": "Співвласність і кондомініуми"
+  },
+  "en": {
+    "short": "Many properties combine individually controlled units with shared roofs, corridors, land or equipment. Co-ownership arrangements establish how common property is managed, funded and repaired.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Condominium-style structures commonly divide rights between privately controlled units and jointly held common areas. Co-ownership may also occur without unit separation, where several people hold interests in one property. Associations or other governing bodies often manage common assets, approve budgets, collect charges and maintain reserves."
+      },
+      {
+        "title": "How to assess",
+        "text": "Read governing documents, unit boundaries, voting rules, service-charge schedules, reserve balances and decisions on major works. Identify shared building components such as lifts, roofs, external walls and heating systems. The purchase price of a unit is only one element of the financial commitment; future capital works can generate significant assessments."
+      },
+      {
+        "title": "Practical example",
+        "text": "A buyer compares two apartments. One association has funded reserves for a roof replacement; the other has not collected enough money despite visible leaks. Even if the second unit is cheaper, the buyer should model possible special contributions and examine recent meeting decisions."
+      },
+      {
+        "title": "Limits",
+        "text": "The legal form of a condominium, cooperative or homeowners’ association differs by country. In Ukraine, an ОСББ is a form of managing shared property, not by itself the universal English-law meaning of condominium ownership."
+      }
+    ]
+  },
+  "ua": {
+    "short": "У багатьох будинках окремі приміщення поєднуються зі спільними дахами, коридорами, землею та інженерними системами. Правила співвласності визначають, хто керує спільним майном і фінансує його ремонт.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "У багатоквартирних будинках права на окремі приміщення поєднуються зі спільним майном. Співвласність також можлива без поділу на окремі одиниці, коли кілька осіб володіють частками одного об’єкта. Орган управління може затверджувати бюджет, збирати внески та організовувати ремонти."
+      },
+      {
+        "title": "Як перевіряти",
+        "text": "Вивчіть статутні документи, межі приміщення, правила голосування, тарифи внесків, резервний фонд і рішення про капітальні роботи. До спільного майна часто належать дах, фасад, ліфти, сходи та інженерні системи. Покупка квартири створює не лише разовий платіж, а й майбутні колективні витрати."
+      },
+      {
+        "title": "Приклад",
+        "text": "У двох будинках планують замінити дах. У першому вже накопичили резерв, у другому — коштів немає, хоча протікання помітні. Дешевша квартира в другому будинку може потребувати великого додаткового внеску. Перегляньте рішення зборів і бюджет."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Кондомініум, кооператив і об’єднання співвласників мають різні юридичні конструкції. Українське ОСББ насамперед організує управління спільним майном і не є прямим синонімом будь-якої іноземної форми власності."
+      }
+    ]
+  },
+  "references": [
+    "https://www.fao.org/4/y4307e/y4307e09.htm",
+    "https://www.fao.org/in-action/herramienta-administracion-tierras/extras/glossary/en"
+  ]
+}

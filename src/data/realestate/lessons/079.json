@@ -1,0 +1,55 @@
+{
+  "id": 79,
+  "slug": "079-comparable-property-selection",
+  "group": "074",
+  "title": {
+    "en": "Comparable Property Selection",
+    "ua": "Добір порівнянних об’єктів нерухомості"
+  },
+  "en": {
+    "short": "Selecting comparables means finding transactions that compete for the same likely buyers as the property being valued. Good evidence is recent, verifiable and similar in location, use, size, legal rights and condition.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Comparable sales need not be identical, but material differences require analysis. Relevant factors include property type, location, size, age, condition, layout, site area, tenure, restrictions, date and financing concessions. Verified closed sales generally have stronger evidentiary value for market value than unsold listings. A very recent but dissimilar transaction may be weaker than an older, highly comparable sale with a sound time adjustment."
+      },
+      {
+        "title": "How to apply",
+        "text": "Define the competitive market area and property attributes, then search transactions systematically. Verify prices and terms, screen out non-arm's-length transfers or analyse their effects, and rank candidates by overall similarity rather than distance alone. Document why evidence outside the immediate area was necessary."
+      },
+      {
+        "title": "Practical example",
+        "text": "For a 75 m² city-centre flat, a verified 78 m² sale in the same building may be more informative than a newly built 75 m² flat across town. The latter might serve a different buyer segment despite matching area."
+      },
+      {
+        "title": "Limits",
+        "text": "Thin or rapidly changing markets may provide few reliable transactions. Selection can become biased if only sales supporting a target price are retained; lenders' specific comparable-count policies are not universal appraisal rules."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Добір аналогів — пошук угод з об’єктами, що конкурують за тих самих потенційних покупців. Якісні аналоги мають підтверджені ціни й близькі характеристики локації, площі, прав і стану.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Аналоги не мусять бути тотожними, але суттєві відмінності аналізують. Значення мають тип, місце, площа, вік, стан, планування, ділянка, право володіння, обмеження, дата та незвичні фінансові умови. Для ринкової вартості підтверджений продаж зазвичай вагоміший за непродане оголошення. Дуже свіжа, але несхожа угода може бути слабшим доказом за давніший і близький аналог із належним часовим коригуванням."
+      },
+      {
+        "title": "Як застосовувати",
+        "text": "Окресліть конкурентний сегмент і характеристики об’єкта, системно знайдіть угоди. Перевірте ціну й умови, відсійте нетипові передачі або поясніть їхній вплив, ранжуйте за загальною подібністю, а не лише відстанню. Обґрунтуйте вихід за межі району, якщо це потрібно."
+      },
+      {
+        "title": "Приклад",
+        "text": "Для квартири 75 м² у центрі міста підтверджений продаж 78 м² у тому самому будинку може бути кращим аналогом, ніж 75 м² у новобудові на іншому кінці міста. Однакова площа не гарантує однакову аудиторію покупців."
+      },
+      {
+        "title": "Обмеження",
+        "text": "За малої кількості угод або різких змін ринку складно знайти достатньо якісних даних. Відбір лише «зручних» продажів створює упередження; вимоги окремих кредиторів до кількості аналогів не є універсальними."
+      }
+    ]
+  },
+  "references": [
+    "https://selling-guide.fanniemae.com/sel/b4-1.3-08/comparable-sales",
+    "https://www.ricsfirms.com/glossary/what-is-comparable-evidence/"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": 192,
+  "slug": "192-construction-delays-risk-and-contingencies",
+  "group": "170",
+  "title": {
+    "en": "Construction Delays, Risk and Contingencies",
+    "ua": "Затримки будівництва, ризики та резерви"
+  },
+  "en": {
+    "short": "Construction projects face weather, supply, design, labor and ground-condition risks that can threaten completion and profitability. Risk management identifies exposures early, assigns responses and monitors contingency rather than treating every delay as unforeseeable.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "A risk register records probability, impact, owner, trigger and response. Schedule contingency is time reserved for uncertainty; cost contingency is money reserved for defined risks. Delays on the critical path can shift completion, while those on activities with float may not. Responsibility matters: an employer-caused delay, contractor-caused delay and exceptional external event can have different time and cost consequences under the contract. Concurrent delays and productivity disruption require careful records."
+      },
+      {
+        "title": "How to apply",
+        "text": "Prioritize high-impact risks, agree preventive actions and reserve ownership. Link risk triggers to program updates, procurement milestones and forecasts. When delay occurs, record the event, impacted activities, mitigation attempts and notices. Use a transparent method to evaluate the difference between baseline, actual progress and recoverable completion dates."
+      },
+      {
+        "title": "Practical example",
+        "text": "Imported facade glass has a 12-week lead time, but the order is placed only eight weeks before installation. If the facade lies on the critical path, the gap threatens completion. Earlier procurement or an approved alternative might avoid delay."
+      },
+      {
+        "title": "Limits",
+        "text": "Risk scores are judgments, not measured probabilities. Extensions of time, liquidated damages and compensation require the actual contract terms; guidance protocols are not themselves legally binding."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Будівництво залежить від погоди, поставок, проєктних рішень, праці та стану ґрунту. Управління ризиками заздалегідь визначає загрози, заходи реагування й резерви замість того, щоб кожну затримку вважати несподіваною.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Реєстр ризиків фіксує ймовірність, наслідок, відповідального, ранні ознаки та дії. Часовий резерв і фінансовий резерв потрібні для визначеної невизначеності. Затримка критичної роботи може пересунути завершення, тоді як некритична іноді поглинається запасом часу. Відповідальність за затримку замовника, підрядника чи зовнішню подію зазвичай відрізняється. Одночасні затримки потребують особливо ретельних доказів."
+      },
+      {
+        "title": "Як застосувати",
+        "text": "Визначайте головні ризики, профілактику й відповідальних. Пов’язуйте ранні сигнали з графіком закупівель і бюджетом. При затримці документуйте подію, роботи під впливом, спроби зменшити наслідки й повідомлення сторонам. Порівнюйте фактичний прогрес із погодженою базою."
+      },
+      {
+        "title": "Приклад",
+        "text": "Фасадне скло доставляють 12 тижнів, але замовлення зроблено за 8 тижнів до монтажу. Якщо фасад належить до критичного шляху, дедлайн під загрозою. Раннє замовлення або погоджена заміна могли б запобігти проблемі."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Рейтинг ризику — експертна оцінка. Права на продовження строків, відшкодування та штрафи визначає конкретний договір і законодавство, а не загальна методика."
+      }
+    ]
+  },
+  "references": [
+    "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/construction-standards/black-book/extensions-of-time",
+    "https://www.scl.org.uk/index.php/resources/delay-disruption-protocol",
+    "https://www.ciobacademy.org/publication/code-of-practice-for-project-management-for-the-built-environment-6th-edition/"
+  ]
+}

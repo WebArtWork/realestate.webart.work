@@ -1,0 +1,56 @@
+{
+  "id": 258,
+  "slug": "258-geographic-information-systems-for-real-estate",
+  "group": "241",
+  "title": {
+    "en": "Geographic Information Systems for Real Estate",
+    "ua": "Геоінформаційні системи в нерухомості"
+  },
+  "en": {
+    "short": "Geographic information systems (GIS) combine mapped locations with data about people, buildings, infrastructure and hazards. They let analysts investigate spatial relationships that ordinary spreadsheets hide.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "GIS represents geographic features as vector points, lines and polygons or as raster grids, with attributes attached to each feature. Coordinate reference systems, geocoding and spatial joins allow information from several datasets to be combined. Common operations include buffers, routing, intersecting zoning layers and aggregating values inside districts."
+      },
+      {
+        "title": "How to apply",
+        "text": "Import authoritative parcel boundaries, listings, transit routes, demographics and hazard layers. Check coordinate systems, geocoding precision and data age before joining records. Map opportunities and exclusions separately, then inspect whether clustering remains after adjusting for population or housing stock."
+      },
+      {
+        "title": "Practical example",
+        "text": "A developer combines available parcels with a 15-minute transit-access polygon, flood-risk layers and household growth. Several cheap sites disappear from the shortlist because they are difficult to reach or unsuitable for the proposed use."
+      },
+      {
+        "title": "Limits",
+        "text": "A detailed map can make low-quality data look credible. Spatial correlation is not proof of causation, and sensitive household records require responsible aggregation and privacy controls."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Геоінформаційна система поєднує географічні координати з даними про людей, будівлі, транспорт і ризики. Вона допомагає бачити просторові залежності, які складно виявити в звичайній таблиці.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "GIS використовує точки, лінії, полігони та растрові сітки з атрибутами. Геокодування, системи координат і просторові об’єднання дозволяють поєднувати кадастр, транспорт, зонування та статистику. Основні операції: буфери, перетини, маршрути і підсумки для окремих районів."
+      },
+      {
+        "title": "Як застосувати",
+        "text": "Завантажте достовірні межі ділянок, оголошення, мережі й карти ризиків. Перевірте систему координат, точність адрес та актуальність. Відокремте перспективні зони від обмежень і перевірте, чи збережеться висновок після нормування на кількість мешканців або об’єктів."
+      },
+      {
+        "title": "Приклад",
+        "text": "Девелопер перетинає вільні ділянки з 15-хвилинною доступністю транспорту, зонами затоплення й приростом домогосподарств. Частину дешевих варіантів відсіює через поганий доступ або ризики."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Красива мапа не виправляє погані дані. Просторова кореляція не доводить причинність, а приватні дані потребують захисту."
+      }
+    ]
+  },
+  "references": [
+    "https://www.esri.com/en-us/arcgis/products/arcgis-business-analyst/overview",
+    "https://www.epa.gov/smartgrowth/smart-location-mapping",
+    "https://preptoolkit.fema.gov/web/hazard-explorer"
+  ]
+}

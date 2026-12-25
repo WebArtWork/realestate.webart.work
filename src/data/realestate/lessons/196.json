@@ -1,0 +1,56 @@
+{
+  "id": 196,
+  "slug": "196-deeds-conveyancing-and-property-transfers",
+  "group": "194",
+  "title": {
+    "en": "Deeds, Conveyancing and Property Transfers",
+    "ua": "Правовстановлювальні акти, оформлення та передача нерухомості"
+  },
+  "en": {
+    "short": "Conveyancing is the legal process of transferring a property interest from one party to another. Depending on the jurisdiction, transfer may require a deed, notarial act, registration, tax payments or several coordinated formal steps.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "The purchase agreement commits parties to terms; the transfer instrument and registration may determine when ownership passes or gains protection against third parties. Common-law systems often use deeds with differing title warranties; civil-law systems frequently use notarial instruments or state registration mechanisms. Requirements may include party identification, legal property description, signatures, authority, payment settlement, mortgage releases and taxes. The date of possession and the legal date of title transfer may differ."
+      },
+      {
+        "title": "How to apply",
+        "text": "Build a closing checklist: verify buyer and seller capacity, agreed asset description, conditions, approvals, cleared title, financing and payment instructions. Use secure funds-transfer verification, sign the required documents, register the right where applicable and confirm transfer after completion. Retain proof of taxes, releases and official filing."
+      },
+      {
+        "title": "Practical example",
+        "text": "A buyer pays for an apartment but fails to register the transfer in a system where registration is constitutive. The private agreement alone may not complete ownership; timing creates substantial risk."
+      },
+      {
+        "title": "Limits",
+        "text": "The legal role of deeds and notaries varies significantly. A translated foreign template is not a substitute for a valid local transfer instrument."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Оформлення переходу права — це юридична процедура передачі нерухомості від однієї сторони іншій. Залежно від країни вона може вимагати договору, нотаріального посвідчення, реєстрації, податків або поєднання цих дій.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Договір купівлі-продажу визначає зобов’язання сторін, але момент переходу права або його захист перед третіми особами може залежати від окремого документа й реєстрації. У країнах загального права застосовують різні форми deed, у багатьох системах цивільного права — нотаріальні акти та державну реєстрацію. Потрібно перевіряти особи, правоздатність, опис об’єкта, підписи, повноваження, оплату, зняття іпотеки та податкові платежі."
+      },
+      {
+        "title": "Як застосувати",
+        "text": "Складіть чекліст закриття: сторони, точна нерухомість, умови, дозволи, фінансування, обтяження та порядок розрахунків. Безпечно перевіряйте платіжні реквізити, оформлюйте належні акти, реєструйте право й отримуйте підтвердження. Зберігайте докази сплати податків і зняття обтяжень."
+      },
+      {
+        "title": "Приклад",
+        "text": "Покупець сплачує за квартиру, але не реєструє перехід у правовій системі, де реєстрація створює право. Приватний договір може бути недостатнім, що формує великий ризик."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Значення нотаріуса, договору й державної реєстрації залежить від країни. Переклад іноземного шаблону не гарантує законності переходу."
+      }
+    ]
+  },
+  "references": [
+    "https://www.law.cornell.edu/wex/deed",
+    "https://www.law.cornell.edu/wex/real_estate_transactions",
+    "https://www.gov.uk/search-property-information-land-registry"
+  ]
+}

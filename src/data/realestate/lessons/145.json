@@ -1,0 +1,56 @@
+{
+  "id": 145,
+  "slug": "145-design-coordination-and-value-engineering",
+  "group": "123",
+  "title": {
+    "en": "Design Coordination and Value Engineering",
+    "ua": "Координація проєктування та вартісна оптимізація"
+  },
+  "en": {
+    "short": "Design coordination aligns architectural, structural and building-system decisions before they cause expensive clashes on site. Value engineering searches for lower life-cycle cost while preserving required function, safety and quality.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Coordination manages interfaces: beams and ducts, risers and rentable floor area, roof plant and structure, fire barriers and building services. Building information models and clash reviews support communication but do not replace accountable engineers. Value engineering compares solutions by capital cost, maintenance, energy use, lifespan and customer experience, not only the cheapest purchase price."
+      },
+      {
+        "title": "How to apply",
+        "text": "Set a responsibility matrix and issue register; coordinate design at agreed milestones. Require each proposed saving to include performance impact, compliance check, whole-life cost, schedule consequences and an approved drawing revision. Preserve a versioned design baseline so site teams do not build from superseded plans."
+      },
+      {
+        "title": "Practical example",
+        "text": "Two facade systems cost €900,000 and €810,000. The cheaper one saves €90,000 upfront but requires an estimated additional €12,000 annual maintenance. Over ten years the extra maintenance totals €120,000 undiscounted, reversing the apparent saving before considering energy or resale effects."
+      },
+      {
+        "title": "Limits",
+        "text": "Cost comparisons must use comparable performance and properly discounted life-cycle calculations where material. Late value engineering may delay permits or undermine accessibility and fire protection. A coordination meeting without updated documents does not resolve a clash."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Координація проєктування узгоджує архітектуру, конструкції та інженерні системи до виникнення дорогих колізій. Вартісна оптимізація шукає економніші рішення без втрати необхідної функції, безпеки й якості.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Координація виявляє перетини балок і вентиляційних каналів, конфлікти між шахтами та корисною площею, несумісність пожежних рішень і мереж. BIM допомагає бачити помилки, але відповідальність залишається за фахівцями. Вартісна оптимізація порівнює не лише ціну покупки, а й обслуговування, енергію, строк служби та комфорт."
+      },
+      {
+        "title": "Як діяти",
+        "text": "Визначте відповідальних за стики дисциплін, фіксуйте колізії та строки їх усунення. Кожну економію перевіряйте на якість, відповідність правилам, майбутні витрати та вплив на графік. Зберігайте затверджені версії креслень."
+      },
+      {
+        "title": "Приклад",
+        "text": "Два фасади коштують €900 000 та €810 000. Другий дешевший на €90 000, але його додаткове обслуговування €12 000 щороку за десять років становить €120 000 без дисконту. Початкова економія може зникнути."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Порівнювати треба рішення з однаковими вимогами. Пізні заміни можуть порушити дозвільні умови або безпеку; BIM сам по собі не усуває технічних помилок."
+      }
+    ]
+  },
+  "references": [
+    "https://www.aia.org/resource-center/primer-project-delivery-terms",
+    "https://learning.uli.org/courses/foundations-of-the-development-process",
+    "https://www.energy.gov/cmei/femp/commissioning-federal-buildings"
+  ]
+}

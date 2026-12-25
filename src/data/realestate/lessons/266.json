@@ -1,0 +1,56 @@
+{
+  "id": 266,
+  "slug": "266-real-estate-marketing-strategy-and-positioning",
+  "group": "266",
+  "title": {
+    "en": "Real Estate Marketing Strategy and Positioning",
+    "ua": "Маркетингова стратегія та позиціювання нерухомості"
+  },
+  "en": {
+    "short": "A property marketing strategy identifies the right audience, explains why the asset suits that audience and chooses channels to convert interest into qualified viewings or offers. It starts with the property and local market, not with buying advertisements.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Strategy connects business objective, property proposition, target market, asking price, channel mix, budget and measurable outcomes. Positioning distinguishes a listing from credible alternatives without exaggeration. A marketing plan for a residential rental differs from that of a retail unit or a new development because decision makers and leasing cycles differ."
+      },
+      {
+        "title": "How to apply",
+        "text": "Establish the owner’s objective and timeline, verify condition and price against comparables, then identify the most relevant use cases. Draft a value proposition based on documented benefits. Match channels to the audience, set a budget and track inquiries, qualified viewings, offers and signed transactions. Adjust the message if strong traffic produces few qualified leads."
+      },
+      {
+        "title": "Practical example",
+        "text": "Two apartments have similar size and price. One is near a commuter train, the other has flexible room layouts for home working. Accurate marketing can emphasize different conveniences rather than repeating the same generic claim that both are “ideal for everyone.”"
+      },
+      {
+        "title": "Limits",
+        "text": "Marketing cannot fix an unsuitable asking price, defects or poor legal readiness. Advertising and audience selection must comply with local consumer-protection, privacy and fair-housing requirements."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Стратегія просування визначає цільову аудиторію, пояснює переваги об’єкта та добирає канали для перетворення інтересу на якісні перегляди чи пропозиції. Починати потрібно з об’єкта й ринку, а не з купівлі реклами.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Маркетинг об’єднує ціль власника, властивості нерухомості, клієнтів, ціну, канали, бюджет і результат. Позиціювання показує реальні відмінності від конкурентів без перебільшень. Для оренди квартири, торгового приміщення та продажу новобудови потрібні різні повідомлення й процеси."
+      },
+      {
+        "title": "Як застосувати",
+        "text": "Уточніть мету й строки власника, перевірте стан і ціну за аналогами. Визначте корисні сценарії використання, створіть підтверджену ціннісну пропозицію. Оберіть канали, бюджет і показники: звернення, кваліфіковані перегляди, офери й завершені угоди."
+      },
+      {
+        "title": "Приклад",
+        "text": "Дві схожі квартири мають однакову площу. Одна біля електрички, інша з окремим місцем для віддаленої роботи. Просування може чесно підкреслювати різні переваги замість однакового гасла «для всіх»."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Реклама не виправить завищену ціну чи приховані недоліки. Сегментація і повідомлення мають відповідати нормам захисту споживачів та недискримінації."
+      }
+    ]
+  },
+  "references": [
+    "https://www.nar.realtor/news/real-estate-news/sales-marketing/make-sure-your-online-listings-shine",
+    "https://www.ftc.gov/business-guidance/resources/advertising-faqs-guide-small-business",
+    "https://www.hud.gov/sites/dfiles/FHEO/documents/General%20FAQ%20-%20Housing%20Providers%20and%20Fair%20Housing.pdf"
+  ]
+}

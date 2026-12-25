@@ -1,0 +1,55 @@
+{
+  "id": 55,
+  "slug": "055-operating-expenses-and-net-operating-income",
+  "group": "044",
+  "title": {
+    "en": "Operating Expenses and Net Operating Income",
+    "ua": "Операційні витрати та чистий операційний дохід (NOI)"
+  },
+  "en": {
+    "short": "Net operating income (NOI) measures property income after normal operating expenses but before financing and income taxes. It is a core metric for comparing income-producing real estate.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "A common formulation is NOI = effective gross income − operating expenses. Expenses may include property management, maintenance, utilities borne by the owner, insurance and property taxes. Loan interest, principal repayment and owner income tax are generally excluded. Major capital replacement is usually analyzed separately rather than as an ordinary recurring operating expense; reporting conventions should be disclosed."
+      },
+      {
+        "title": "How to apply",
+        "text": "Group historical costs by category, reconcile invoices and normalize unusual but foreseeable recurring amounts. Estimate management costs even when the owner manages the property personally, to compare investments fairly. Calculate NOI for a specified 12-month period and distinguish actual, trailing and forecast NOI."
+      },
+      {
+        "title": "Practical example",
+        "text": "A rental building has €70,400 EGI. Annual repairs are €8,000, insurance €2,000, property taxes €4,000 and management €5,000. NOI = €70,400 − €19,000 = €51,400, before mortgage payments and capital works."
+      },
+      {
+        "title": "Limits",
+        "text": "NOI is not the investor’s take-home cash and can be inflated by underestimating repairs or vacancy. Different markets may classify service charges and taxes differently; keep the definition transparent."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Чистий операційний дохід (NOI) — це дохід об’єкта після звичайних експлуатаційних витрат, але до платежів за кредитом і податку на дохід власника. Він допомагає порівнювати дохідну нерухомість.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Типова формула: NOI = ефективний валовий дохід − операційні витрати. До витрат можуть входити управління, поточний ремонт, комунальні платежі власника, страхування й податки на нерухомість. Відсотки та тіло кредиту, а також податок із доходу власника зазвичай не включаються. Великі капітальні заміни аналізують окремо від стандартних регулярних витрат."
+      },
+      {
+        "title": "Як застосовувати",
+        "text": "Згрупуйте фактичні витрати за категоріями, перевірте рахунки та скоригуйте випадкові відхилення. Врахуйте ринкову вартість управління, навіть якщо власник керує сам. Рахуйте NOI за визначені 12 місяців і розрізняйте історичний та прогнозний показники."
+      },
+      {
+        "title": "Приклад",
+        "text": "Будинок має EGI €70 400. Ремонт — €8 000, страхування — €2 000, податки на об’єкт — €4 000, управління — €5 000. NOI = €70 400 − €19 000 = €51 400 до кредитних платежів і великих капітальних робіт."
+      },
+      {
+        "title": "Обмеження",
+        "text": "NOI не дорівнює грошам, що залишаються інвестору. Занижені ремонти чи простої штучно покращують результат; у різних країнах окремі платежі класифікують по-різному."
+      }
+    ]
+  },
+  "references": [
+    "https://www.ccim.com/education/courses/ci-101-financial-analysis-commercial-investment-real-estate",
+    "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/real-estate-standards/property-agency-and-management"
+  ]
+}

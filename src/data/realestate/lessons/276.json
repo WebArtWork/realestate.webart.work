@@ -1,0 +1,55 @@
+{
+  "id": 276,
+  "slug": "276-offline-advertising-and-property-marketing-events",
+  "group": "266",
+  "title": {
+    "en": "Offline Advertising and Property Marketing Events",
+    "ua": "Офлайн-реклама та заходи для презентації нерухомості"
+  },
+  "en": {
+    "short": "Signs, printed materials, referral events and property open houses can reach people outside digital channels. Their value comes from local relevance, credible presentation and follow-up—not simply the number of attendees.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Offline channels include property signs, neighborhood mailings, local publications, broker previews, community presentations and scheduled viewings. Open houses allow visitors to observe circulation and condition, while broker events can help professional partners match clients. The purpose may be awareness, enquiries, seller reputation or qualified viewings. All physical marketing must respect permissions, safety, accessibility, advertising disclosures and local sign regulations."
+      },
+      {
+        "title": "How to apply",
+        "text": "Identify the target audience and call to action for each event. Prepare accurate handouts, a floor plan, a visitor route and clear pricing information. Obtain owner authorization; secure personal belongings; assess occupancy, fire and access risks. Provide optional enquiry forms with a privacy notice and a way to decline marketing. Record attendance separately from qualified enquiries and follow-up outcomes."
+      },
+      {
+        "title": "Practical example",
+        "text": "A new apartment building hosts a weekend viewing with clear directions, a sample unit and an accessible printed specification. Of 70 visitors, 18 request a follow-up and six schedule a financing discussion; these outcomes are more useful than the attendance count alone."
+      },
+      {
+        "title": "Limits",
+        "text": "Offline impact is hard to attribute, and attendance may represent curiosity rather than purchase intent. Weather, local rules, staffing and security affect costs. Events must not be advertised or managed in a discriminatory way."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Вивіски, друковані матеріали, партнерські зустрічі та дні відкритих дверей дозволяють охопити людей поза цифровими каналами. Результат залежить від доречності, довіри та подальшої роботи із зверненнями, а не лише від відвідуваності.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "До офлайн-каналів належать таблички на об'єктах, локальні розсилки, друковані оголошення, презентації для брокерів, зустрічі з громадою та організовані покази. Відкритий перегляд дає змогу оцінити планування й стан житла, а професійні зустрічі допомагають партнерам знайти клієнтів. Метою можуть бути впізнаваність, контакти, довіра продавця або домовленості про індивідуальні огляди."
+      },
+      {
+        "title": "Як застосувати",
+        "text": "Для кожного заходу визначте аудиторію і наступну дію. Підготуйте точний опис, план, маршрут і відомості про ціну. Отримайте дозвіл власника, захистіть особисті речі, перевірте безпеку входу й евакуації. Запропонуйте добровільну форму звернення з інформацією про використання персональних даних. Окремо рахуйте відвідувачів, кваліфіковані звернення та наступні зустрічі."
+      },
+      {
+        "title": "Приклад",
+        "text": "Новобудова проводить день відкритих дверей із показовою квартирою та зрозумілим описом. Із 70 відвідувачів 18 просять додаткову інформацію, а шестеро записуються на фінансову консультацію. Ці результати корисніші за саму кількість гостей."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Вплив офлайн-реклами важко відстежити точно. Погода, місцеві правила, витрати на персонал і охорону впливають на результат. Доступ до заходів та його реклама не повинні бути дискримінаційними."
+      }
+    ]
+  },
+  "references": [
+    "https://www.nar.realtor/news/real-estate-news/sales-marketing/make-sure-your-online-listings-shine",
+    "https://www.nar.realtor/research-and-statistics/research-reports/highlights-from-the-profile-of-home-buyers-and-sellers"
+  ]
+}

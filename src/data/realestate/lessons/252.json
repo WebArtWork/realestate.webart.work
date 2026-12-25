@@ -1,0 +1,56 @@
+{
+  "id": 252,
+  "slug": "252-transaction-volume-and-market-liquidity",
+  "group": "241",
+  "title": {
+    "en": "Transaction Volume and Market Liquidity",
+    "ua": "Обсяг угод та ліквідність ринку"
+  },
+  "en": {
+    "short": "Transaction volume measures how much property actually changes hands, whereas market liquidity describes how readily an asset can be sold without a large price concession. A market with high prices can still be difficult to exit.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Analysts measure the number and value of completed transactions, their turnover relative to property stock, and time needed to sell. Bid-ask spreads, financing availability and transaction costs affect liquidity. Volumes often fall before published sale prices adjust during a market slowdown, because sellers and buyers disagree on value."
+      },
+      {
+        "title": "How to apply",
+        "text": "Compare completed deals over equal periods, normalize by local stock and separate property types. Record average listing time, discounts from the asking price and concentrations in unusually large deals. Monitor volume and price metrics together; use inflation-adjusted values when comparing long periods."
+      },
+      {
+        "title": "Practical example",
+        "text": "Two districts show a median price of €150,000. One recorded 200 completed flat sales this quarter, the other only 12. The second area may have far less reliable price discovery and longer exit times for an investor."
+      },
+      {
+        "title": "Limits",
+        "text": "Registry publication lags, off-market transactions and changes in the types of properties sold can distort comparisons. Liquidity is not directly observable as one perfect number."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Обсяг угод відображає фактичні продажі, а ліквідність — наскільки легко продати об’єкт без значної поступки в ціні. Висока ціна не обов’язково означає швидкий продаж.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Оцінюють кількість і вартість завершених угод, оборот щодо загального фонду та час реалізації. Ліквідність залежить від доступності кредитів, витрат на угоду й різниці між очікуваннями покупця та продавця. Під час сповільнення кількість угод часто знижується раніше, ніж оприлюднені ціни."
+      },
+      {
+        "title": "Як застосувати",
+        "text": "Порівнюйте однакові квартали чи місяці, нормуйте кількість угод на обсяг фонду, розділяйте типи об’єктів. Аналізуйте тривалість експозиції, знижки від початкової ціни та великі поодинокі угоди. Не робіть висновків лише з ціни."
+      },
+      {
+        "title": "Приклад",
+        "text": "У двох районах медіанна ціна квартири €150 тисяч. За квартал в одному продали 200 квартир, в іншому 12. Для другого району оцінка ціни менш надійна, а вихід інвестора потенційно складніший."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Реєстрація угод може запізнюватися, частина продажів непублічна. Не існує єдиного показника, який повністю описує ліквідність."
+      }
+    ]
+  },
+  "references": [
+    "https://ec.europa.eu/eurostat/web/housing-price-statistics",
+    "https://www.fhfa.gov/faqs/hpi",
+    "https://www.rics.org/content/dam/ricsglobal/documents/standards/Valuation%20of%20individual%20new-build%20homes_May%202023%20approved.pdf"
+  ]
+}

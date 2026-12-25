@@ -1,0 +1,55 @@
+{
+  "id": 22,
+  "slug": "022-agency-relationships-and-fiduciary-duties",
+  "group": "021",
+  "title": {
+    "en": "Agency Relationships and Fiduciary Duties",
+    "ua": "Агентські відносини та обов’язки перед клієнтом"
+  },
+  "en": {
+    "short": "Agency determines whom a real estate professional represents and which duties they owe. Understanding buyer agency, seller agency, conflicts and disclosure reduces misunderstandings during negotiations.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "A seller’s agent acts for the seller; a buyer’s agent acts for the buyer. Depending on jurisdiction, agency can involve duties of loyalty, care, confidentiality, disclosure and accounting. Some regions permit dual or designated agency subject to disclosure and informed consent, while others restrict or prohibit those arrangements. A transaction facilitator may assist parties without representing either in the same way."
+      },
+      {
+        "title": "How to assess",
+        "text": "Before giving substantive advice, clarify who is the client, whether representation is exclusive, what services and payment are agreed, and whether conflicts exist. Disclose the relationship to relevant parties as legally required. Protect confidential motivation and pricing limits, while avoiding concealment of material property facts or misrepresentation."
+      },
+      {
+        "title": "Practical example",
+        "text": "A buyer tells a seller’s agent the maximum price they can afford. If that agent represents only the seller, the buyer should not assume the information is protected in the same way as a conversation with their own representative. Explain the agency relationship before discussing negotiation limits."
+      },
+      {
+        "title": "Limits",
+        "text": "Duties and disclosure timing vary by law and contract. The US term *fiduciary duty* does not map perfectly onto every civil-law relationship; use local professional advice for legal interpretation."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Агентські відносини визначають, чиї інтереси представляє спеціаліст і які обов’язки має перед клієнтом. Розуміння представництва, конфліктів інтересів і розкриття інформації захищає сторони під час переговорів.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Агент продавця представляє продавця, агент покупця — покупця. Залежно від країни представництво передбачає лояльність, належну уважність, конфіденційність, розкриття інформації та звітування. Подвійне або розділене представництво в одних юрисдикціях дозволене за згодою сторін, в інших — обмежене. Посередник може допомагати з угодою без повноцінного представництва однієї сторони."
+      },
+      {
+        "title": "Як перевіряти",
+        "text": "Перед консультацією з’ясуйте, хто є клієнтом, чи є ексклюзивність, які послуги та винагорода погоджені, чи існує конфлікт інтересів. Повідомляйте про статус представництва відповідно до місцевих правил. Захищайте конфіденційні інтереси клієнта, але не приховуйте суттєвих фактів про об’єкт."
+      },
+      {
+        "title": "Приклад",
+        "text": "Покупець повідомив агенту продавця максимальну суму, яку готовий сплатити. Не варто припускати, що цей агент захищає переговорну позицію покупця так само, як його власний представник. Спершу потрібно пояснити відносини сторін."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Обов’язки та строки повідомлення різняться між країнами. Американський термін *fiduciary duty* не завжди має точний відповідник у континентальному праві; потрібна перевірка місцевих норм."
+      }
+    ]
+  },
+  "references": [
+    "https://www.nar.realtor/the-facts/consumer-guide-agency-and-non-agency-relationships",
+    "https://www.nar.realtor/about-nar/governing-documents/code-of-ethics/2026-code-of-ethics-standards-of-practice"
+  ]
+}

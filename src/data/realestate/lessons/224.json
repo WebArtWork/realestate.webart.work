@@ -1,0 +1,55 @@
+{
+  "id": 224,
+  "slug": "224-mixed-use-commercial-developments",
+  "group": "218",
+  "title": {
+    "en": "Mixed-Use Commercial Developments",
+    "ua": "Багатофункціональні комерційні комплекси"
+  },
+  "en": {
+    "short": "Mixed-use developments combine uses such as housing, shops, offices and hospitality on one site or in one building. Their success depends on compatible demand, shared infrastructure and transparent allocation of costs and rights.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "A mixed-use project may create activity across different hours, diversify revenue and support walkable neighborhoods. It also increases complexity: entrances, security, loading, parking, noise, fire separation, services and common-area ownership must work for different occupiers. Developers must consider whether uses reinforce each other rather than simply coexist. Measuring and allocating mixed-use common areas requires an agreed standard; BOMA publishes a specialized measurement approach for these properties. Separate components may have different lenders, legal ownership or exit routes."
+      },
+      {
+        "title": "How to apply",
+        "text": "Prepare a use-by-use demand study and stacking plan. Map pedestrian, residential, delivery and emergency flows. Allocate parking, plant rooms, elevators and public areas using a documented methodology; model each component's NOI and shared costs. Confirm legal subdivision, easements, operating agreements and phased construction before underwriting combined returns."
+      },
+      {
+        "title": "Practical example",
+        "text": "A development places apartments above restaurants and offices. Shops benefit from residents, but late-night noise and delivery conflicts threaten the residential rents. Better acoustic separation and dedicated logistics access may protect both revenue streams."
+      },
+      {
+        "title": "Limits",
+        "text": "Combining uses does not automatically diversify risk if all depend on the same local economy. Measurement and ownership arrangements must match the applicable jurisdiction and contracts."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Багатофункціональні комплекси поєднують житло, торгівлю, офіси й інші функції на одній ділянці чи в будівлі. Успіх залежить від сумісності попиту, спільної інфраструктури та прозорого розподілу витрат і прав.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Змішане використання може активізувати район у різні години, урізноманітнювати доходи та підтримувати пішохідне середовище. Проте ускладнюються входи, охорона, доставка, паркування, шум, пожежні відсіки й інженерні системи. Функції мають доповнювати одна одну, а не тільки розміщуватись поряд. Для вимірювання й розподілу спільних площ потрібна узгоджена методика; BOMA має відповідний стандарт. Компоненти можуть мати різних власників, кредиторів і способи виходу з інвестиції."
+      },
+      {
+        "title": "Як застосувати",
+        "text": "Підготуйте попит і фінансову модель окремо для кожної функції. Зробіть схему руху мешканців, відвідувачів, доставки та аварійних служб. Прозоро розподіліть паркінг, ліфти, технічні приміщення й витрати. Перевірте юридичне розмежування власності, сервітути та поетапність будівництва."
+      },
+      {
+        "title": "Приклад",
+        "text": "У комплексі над ресторанами розміщені квартири та офіси. Торгівля отримує клієнтів, але вечірній шум і доставка погіршують комфорт мешканців. Шумоізоляція й окремий логістичний вхід допомагають зберегти доходи."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Різні функції не гарантують диверсифікації, якщо залежать від однієї локальної економіки. Правила спільної власності й обліку площ різняться."
+      }
+    ]
+  },
+  "references": [
+    "https://boma.org/boma-standards/floor-measurement-standards/",
+    "https://www.ccim.com/education/courses/ci-102-market-analysis-commercial-investment-real-estate"
+  ]
+}

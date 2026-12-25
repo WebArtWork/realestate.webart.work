@@ -1,0 +1,55 @@
+{
+  "id": 227,
+  "slug": "227-gross-net-and-triple-net-commercial-leases",
+  "group": "218",
+  "title": {
+    "en": "Gross, Net and Triple-Net Commercial Leases",
+    "ua": "Валова, чиста й потрійна чиста комерційна оренда"
+  },
+  "en": {
+    "short": "Gross and net lease structures allocate operating expenses differently between landlord and tenant. The label alone does not determine cash flow: the signed clauses for taxes, insurance, maintenance, repairs and capital work do.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Under a gross lease, rent commonly includes many property operating costs paid by the landlord; a modified gross arrangement can split or cap expenses. Under a net lease, specified items pass to the tenant. A triple-net or NNN arrangement commonly passes property taxes, building insurance and maintenance or operating charges, but details vary. Structural repairs, roof replacement, administration fees, exclusions and expense caps require explicit drafting. A higher gross headline rent is not necessarily better income than a lower net rent with recoveries."
+      },
+      {
+        "title": "How to apply",
+        "text": "Build a lease expense matrix: taxes, insurance, utilities, common areas, repairs, capital expenditure and administration. For every item, identify the party that contracts, pays and ultimately bears cost. Compare offers on a consistent net-effective cash-flow basis, and stress test taxes, insurance and maintenance inflation. Review audit and reconciliation clauses."
+      },
+      {
+        "title": "Practical example",
+        "text": "One shop pays €2,000 per month gross and another pays €1,500 NNN plus €650 in monthly recoveries. The second tenant's occupancy cost is €2,150, and the landlord's net outcome depends on actual eligible expenses and collection."
+      },
+      {
+        "title": "Limits",
+        "text": "The meaning of gross, net and NNN is market shorthand, not a globally fixed legal definition. Some costs may be nonrecoverable or subject to local restrictions."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Валова й чиста оренда відрізняються тим, як розподіляються експлуатаційні витрати між орендодавцем і орендарем. Назва моделі сама по собі не визначає грошовий потік: вирішують конкретні умови договору щодо податків, страхування, ремонтів та утримання.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "За валової оренди власник зазвичай оплачує значну частину витрат зі ставки оренди, а модифікована валова модель розподіляє окремі статті. За чистої оренди певні витрати перекладаються на орендаря. Triple-net, або NNN, зазвичай передбачає відшкодування податку на майно, страхування та обслуговування, але деталі різняться. Капітальні ремонти, дах, адміністративні витрати, винятки та обмеження потребують окремого погодження. Вища валова ставка не завжди означає кращий чистий дохід."
+      },
+      {
+        "title": "Як застосувати",
+        "text": "Створіть матрицю витрат: податки, страхування, комунальні послуги, спільні площі, ремонти, CAPEX та адміністрування. Для кожної статті визначте, хто укладає договір, платить і фактично несе витрати. Порівняйте пропозиції за чистим ефективним потоком і перевірте ризик зростання витрат."
+      },
+      {
+        "title": "Приклад",
+        "text": "Один магазин платить 2 000 євро на місяць за валовою ставкою, інший — 1 500 євро NNN плюс 650 євро відшкодувань. Для другого загальний платіж становить 2 150 євро; власник оцінює чистий результат за фактичними витратами."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Gross, net і NNN — ринкові скорочення, а не універсальні юридичні визначення. Закон може забороняти перекладати окремі витрати."
+      }
+    ]
+  },
+  "references": [
+    "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/real-estate-standards/code-for-leasing-business-premises-1st-edition",
+    "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/real-estate-standards"
+  ]
+}

@@ -1,0 +1,276 @@
+.estate-prose {
+	max-width: 68ch;
+	margin-inline: auto;
+	padding-block: 3rem;
+	line-height: 1.75;
+}
+.estate-prose p {
+	margin-top: 1rem;
+}
+.estate-prose h2 {
+	font-size: 1.5rem;
+	line-height: 1.3;
+}
+.estate-prose a {
+	color: var(--link);
+}
+.estate-number {
+	color: var(--muted-foreground);
+	font-variant-numeric: tabular-nums;
+}
+.estate-theory-back {
+	display: inline-flex;
+	min-height: 44px;
+	align-items: center;
+	text-decoration: underline;
+}
+.estate-theory-bottom-count {
+	margin-top: 2rem;
+	color: var(--muted-foreground);
+}
+.estate-theory-search input,
+.estate-theory-search select {
+	min-height: 44px;
+	width: 100%;
+}
+.estate-theory-search {
+	display: grid;
+	grid-template-columns: 2fr 1fr;
+	gap: 1.5rem;
+	margin-top: 2rem;
+}
+.estate-theory-search label {
+	display: flex;
+	flex-direction: column;
+	gap: 0.5rem;
+}
+.estate-theory-search select {
+	width: 100%;
+}
+.estate-theory-list-tools {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 1rem;
+	margin-block: 1.5rem 2rem;
+	color: var(--muted-foreground);
+}
+.estate-theory-list-tools nav,
+.estate-theory-reader-tools {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.75rem;
+}
+.estate-theory-topic {
+	border-bottom: 1px solid var(--border);
+	padding-block: 1rem;
+}
+.estate-theory-topic > summary {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1.5rem;
+	font-family: var(--font-heading);
+	font-size: 1.5rem;
+	cursor: pointer;
+	list-style: none;
+	min-height: 3rem;
+}
+.estate-theory-topic > summary::after {
+	content: '+';
+	font: inherit;
+}
+.estate-theory-topic[open] > summary::after {
+	content: '−';
+}
+.estate-theory-topic-count {
+	margin-left: auto;
+	color: var(--muted-foreground);
+	font-family: var(--font-sans);
+	font-size: 0.875rem;
+}
+.estate-theory-lesson-list {
+	margin-top: 1rem;
+}
+.estate-theory-lesson-list > li {
+	display: flex;
+	gap: 1.5rem;
+	padding: 1.5rem 0;
+	border-top: 1px solid var(--border);
+}
+.estate-theory-lesson-list > li > div {
+	flex: 1;
+	min-width: 0;
+}
+.estate-theory-lesson-list h2 {
+	font-size: 1.5rem;
+	line-height: 1.3;
+}
+.estate-theory-lesson-list h2 a {
+	min-height: 2.75rem;
+	display: inline-flex;
+	align-items: center;
+	text-decoration: underline;
+	text-underline-offset: 0.25rem;
+}
+.estate-theory-lesson-list p {
+	margin-top: 0.5rem;
+	line-height: 1.7;
+	color: var(--muted-foreground);
+	max-width: 75ch;
+}
+.estate-theory-studied {
+	display: inline-block;
+	color: var(--foreground);
+	font-size: 0.875rem;
+	margin-top: 0.5rem;
+}
+.estate-theory-empty {
+	padding: 2rem;
+	display: flex;
+	flex-direction: column;
+	align-items: start;
+	gap: 1rem;
+}
+.estate-theory-reader {
+	overflow-wrap: anywhere;
+}
+.estate-theory-reader h1 {
+	font-size: 2.75rem;
+	line-height: 1.15;
+	margin-top: 1rem;
+}
+.estate-theory-reader section h2 {
+	margin-top: 2rem;
+}
+.estate-theory-short {
+	font-size: 1.125rem;
+	line-height: 1.75;
+}
+.estate-theory-reader-tools {
+	margin-top: 1.5rem;
+}
+.estate-theory-reader-tools .ds-btn {
+	margin-top: 0;
+}
+.estate-theory-sources a,
+.estate-theory-related a {
+	display: inline-flex;
+	align-items: center;
+	min-height: 2.75rem;
+	color: var(--link);
+	text-decoration: underline;
+	text-underline-offset: 0.2rem;
+	overflow-wrap: anywhere;
+	word-break: break-word;
+}
+.estate-theory-sources li,
+.estate-theory-related li {
+	margin-block: 0.5rem;
+}
+.estate-theory-study {
+	border-top: 1px solid var(--border);
+	margin-top: 2rem;
+}
+.estate-theory-study p {
+	color: var(--muted-foreground);
+}
+.estate-theory-related {
+	margin-top: 2rem;
+}
+.estate-theory-related h2 {
+	font-size: 1.75rem;
+	line-height: 1.3;
+}
+.estate-theory-adjacent {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	gap: 1rem;
+	margin-top: 2rem;
+}
+.estate-theory-adjacent .ds-btn {
+	margin-top: 0;
+}
+.estate-theory-print-lesson {
+	border-top: 1px solid var(--border);
+	overflow-wrap: anywhere;
+}
+.estate-prose .estate-theory-print-title {
+	font-size: 2rem;
+	line-height: 1.2;
+}
+.estate-theory-print-lesson h3 {
+	font-size: 1.5rem;
+	margin-top: 1.5rem;
+}
+.estate-theory-print-lesson a {
+	overflow-wrap: anywhere;
+	color: var(--link);
+}
+@media (max-width: 767px) {
+	.estate-theory-search {
+		grid-template-columns: 1fr;
+	}
+	.estate-theory-reader h1 {
+		font-size: 2.25rem;
+	}
+	.estate-theory-list-tools nav {
+		width: 100%;
+	}
+	.estate-theory-topic > summary {
+		font-size: 1.5rem;
+	}
+}
+@media print {
+	.estate-header,
+	.estate-footer {
+		display: none !important;
+	}
+	body,
+	.ds {
+		background: white !important;
+		color: black !important;
+	}
+	html[data-mode] {
+		--background: white;
+		--foreground: black;
+		--primary: black;
+		--muted-foreground: #333;
+		--border: #ccc;
+		--card: white;
+		--card-foreground: black;
+	}
+	.estate-theory-reader-tools,
+	.estate-theory-print-tools,
+	.estate-theory-study,
+	.estate-theory-adjacent,
+	.estate-theory-back,
+	.estate-theory-related {
+		display: none !important;
+	}
+	.estate-theory-print-lesson {
+		break-before: page;
+		padding: 0;
+		border: 0;
+		max-width: none;
+	}
+	.estate-theory-print-lesson:first-of-type {
+		break-before: auto;
+	}
+	.estate-theory-reader {
+		max-width: none;
+		padding: 0;
+	}
+	.estate-theory-print-lesson h2,
+	.estate-theory-print-lesson h3,
+	.estate-theory-reader h2 {
+		break-after: avoid;
+	}
+	.estate-theory-print-lesson p,
+	.estate-theory-reader p {
+		widows: 3;
+		orphans: 3;
+	}
+}

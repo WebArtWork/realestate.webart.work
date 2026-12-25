@@ -1,0 +1,56 @@
+{
+  "id": 100,
+  "slug": "100-property-management-agreements-and-owner-responsibilities",
+  "group": "099",
+  "title": {
+    "en": "Property Management Agreements and Owner Responsibilities",
+    "ua": "Договори управління нерухомістю та обов’язки власника"
+  },
+  "en": {
+    "short": "A management agreement defines what a property manager may do for an owner, how compensation works and who carries financial and legal responsibility. It is the operating boundary for leasing, repairs, records and decisions.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "An agreement should identify the parties and asset, services, authority limits, fee basis, handling of client money, reporting frequency, leasing mandate, contractor procurement, insurance requirements, termination and dispute arrangements. Owners usually retain ultimate responsibilities that law or ownership cannot delegate, even when day-to-day tasks are outsourced."
+      },
+      {
+        "title": "How to apply",
+        "text": "Draft an authority matrix: routine repairs up to a stated threshold may be approved by the manager; larger capital works require owner consent except documented emergencies. Set separate client accounts where required, define data ownership, establish conflict-of-interest controls and decide how liabilities and third-party contracts are handled."
+      },
+      {
+        "title": "Practical example",
+        "text": "A manager may authorize routine repairs up to €500 per incident and must ask the owner for a €6,000 boiler replacement. An emergency water leak could justify immediate safety work under a specifically written emergency clause."
+      },
+      {
+        "title": "Limits",
+        "text": "Contract wording does not override landlord obligations, tenant law or licensing rules. Vague fee clauses, undisclosed supplier commissions and unclear termination procedures frequently cause disputes; local legal review is sensible."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Договір управління визначає, що менеджер може робити від імені власника, як отримує оплату і хто відповідає за гроші та правові зобов’язання. Він задає межі повноважень щодо оренди, ремонтів і звітності.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Документ має називати сторони й об’єкт, послуги, ліміти рішень, винагороду, порядок зберігання коштів клієнта, частоту звітів, орендні повноваження, закупівлі, страхування, розірвання та вирішення спорів. Частину відповідальності, установленої законом для власника, неможливо повністю перекласти на підрядника."
+      },
+      {
+        "title": "Як застосовувати",
+        "text": "Створіть матрицю погоджень: дрібні ремонти менеджер затверджує сам, а капітальні роботи — лише за згодою власника, крім передбачених аварій. Окремо визначте облік коштів, право на дані, конфлікти інтересів і договори з третіми особами."
+      },
+      {
+        "title": "Приклад",
+        "text": "Менеджер має ліміт €500 на плановий ремонт, тому заміну котла за €6 000 узгоджує з власником. За раптового затоплення договір може дозволяти негайні безпечні дії без попереднього погодження."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Договір не скасовує вимог законодавства про оренду чи ліцензування. Нечіткі комісії, приховані винагороди постачальників та незрозуміле розірвання часто спричиняють спори; потрібна перевірка за місцевим правом."
+      }
+    ]
+  },
+  "references": [
+    "https://www.iremlearning.org/local/catalog/view/product.php?productid=17",
+    "https://www.iremlearning.org/local/catalog/view/product.php?productid=72",
+    "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/real-estate-standards/commercial-property-management-in-england-and-wales"
+  ]
+}

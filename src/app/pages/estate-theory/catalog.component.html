@@ -1,0 +1,67 @@
+<section class="estate-page" aria-labelledby="theories-title" [attr.lang]="language() === 'ua' ? 'uk' : 'en'">
+	<h1 id="theories-title">{{ 'Real Estate theories' | t }}</h1>
+	<p>
+		{{
+			'Explore 283 lessons in English and Ukrainian. Start with a short explanation, then read the full theory.'
+				| t
+		}}
+	</p>
+	<div class="estate-theory-search">
+		<label
+			><span>{{ 'Search lessons' | t }}</span
+			><input
+				class="ds-input"
+				type="search"
+				[value]="query()"
+				[placeholder]="'Title, number or keyword' | t"
+				(input)="updateQuery($any($event.target).value)"
+		/></label>
+		<label
+			><span>{{ 'Topic' | t }}</span
+			><select class="ds-input" (change)="updateGroup($any($event.target).value)">
+				<option value="" [selected]="!group()">{{ 'All topics' | t }}</option>
+				@for (item of groups; track item.id) {
+					<option [value]="item.id" [selected]="group() === item.id">{{ pick(item.title, language()) }}</option>
+				}
+			</select></label
+		>
+	</div>
+	<div class="estate-theory-list-tools">
+		<p role="status">{{ '{count} of 283 lessons' | t: { count: count() } }}</p>
+	</div>
+	@for (item of results(); track item.id; let first = $first) {
+		<details class="estate-theory-topic" [open]="first || !!query() || !!group()">
+			<summary>
+				<span>{{ pick(item.title, language()) }}</span
+				><span class="estate-theory-topic-count">{{ item.lessons.length }}</span>
+			</summary>
+			<ol class="estate-theory-lesson-list">
+				@for (lesson of item.lessons; track lesson.id) {
+					<li>
+						<span class="estate-number">{{ lesson.id.toString().padStart(3, '0') }}</span>
+						<div>
+							<h2>
+								<a [routerLink]="['/theories', lesson.slug]">{{
+									pick(lesson.title, language())
+								}}</a>
+							</h2>
+							<p>{{ pick(lesson.summary, language()) }}</p>
+							@if (study.marked().includes(lesson.slug)) {
+								<span class="estate-theory-studied">{{ 'Studied' | t }}</span>
+							}
+						</div>
+					</li>
+				}
+			</ol>
+		</details>
+	} @empty {
+		<div class="ds-card estate-theory-empty">
+			<h2>{{ 'No lessons found' | t }}</h2>
+			<p>{{ 'Try another word or clear your filters.' | t }}</p>
+			<button class="ds-btn ds-btn-primary" type="button" (click)="clear()">
+				{{ 'Clear filters' | t }}
+			</button>
+		</div>
+	}
+	<p class="estate-theory-bottom-count">{{ '{count} of 283 lessons' | t: { count: count() } }}</p>
+</section>

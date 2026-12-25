@@ -1,0 +1,55 @@
+{
+  "id": 239,
+  "slug": "239-corporate-real-estate-and-workspace-strategy",
+  "group": "218",
+  "title": {
+    "en": "Corporate Real Estate and Workspace Strategy",
+    "ua": "Корпоративна нерухомість і стратегія робочого простору"
+  },
+  "en": {
+    "short": "Corporate real estate management aligns offices, stores and operating facilities with an organization's business goals. A company should choose locations and occupancy structures based on productivity, flexibility, service and total cost—not rent alone.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Decisions include own versus lease, consolidating sites, location choice, space standards, hybrid-work policy, workplace services, sustainability, resilience and exit options. A corporate user evaluates properties differently from an income-property investor: operational continuity, employee travel, customer access and business growth may dominate capital return. Total occupancy cost includes rent, operating charges, fit-out, furniture, travel, technology, maintenance and the opportunity cost of underused space. Portfolio decisions should also consider geographic concentration and business-critical dependencies."
+      },
+      {
+        "title": "How to apply",
+        "text": "Map the company's functions and headcount or capacity forecasts. Measure utilization using suitable privacy-respecting data and compare alternative locations with a transparent scorecard. Calculate multi-year occupancy cost for owned, leased and flexible space scenarios. Coordinate HR, finance, facilities, security and leadership, and pilot workspace changes before committing to large fit-outs."
+      },
+      {
+        "title": "Practical example",
+        "text": "A firm occupies 2,000 m² but regularly uses only 60% of workstations. Downsizing to 1,400 m² might reduce rent, yet costs of relocation, meeting rooms and future team expansion may offset savings. A flexible mix could be stronger."
+      },
+      {
+        "title": "Limits",
+        "text": "Occupancy sensors and staff analytics raise privacy concerns. A low cost per desk does not necessarily mean a productive or inclusive workplace."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Корпоративна нерухомість пов'язує офіси, магазини та виробничі приміщення з цілями компанії. Локації й форма користування повинні підтримувати продуктивність, гнучкість та безперервність роботи, а не лише мінімізувати оренду.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Рішення включають купівлю чи оренду, об'єднання майданчиків, вибір місця, норми площ, гібридну роботу, сервіси, стійкість і можливості виходу. Для компанії-користувача, на відміну від інвестора, важливіше може бути безперервне функціонування, дорога співробітників, доступ клієнтів і масштабування. Повна вартість користування охоплює оренду, сервісні платежі, ремонт, меблі, технології, переїзди та порожні площі. Портфельні рішення мають враховувати географічну концентрацію й критичні залежності."
+      },
+      {
+        "title": "Як застосувати",
+        "text": "Опишіть функції компанії та прогноз потреб у площі. Вимірюйте використання приміщень із дотриманням приватності, порівнюйте локації за прозорими критеріями. Розрахуйте багаторічну вартість власного, орендованого й гнучкого простору. Узгодьте рішення з фінансами, HR, безпекою й операційними командами."
+      },
+      {
+        "title": "Приклад",
+        "text": "Компанія орендує 2 000 м², але регулярно використовує лише 60% робочих місць. Перехід на 1 400 м² може заощадити оренду, проте переїзд, переговорні й майбутній ріст можуть звести вигоду нанівець."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Датчики присутності й аналітика співробітників створюють ризики приватності. Дешевший робочий стіл не обов'язково означає продуктивніше середовище."
+      }
+    ]
+  },
+  "references": [
+    "https://www.ccim.com/education/courses/ci-103-user-decision-analysis-commercial-investment-real-estate",
+    "https://boma.org/boma-standards/floor-measurement-standards/"
+  ]
+}

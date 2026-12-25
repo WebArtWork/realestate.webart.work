@@ -1,0 +1,237 @@
+@if (mode === 'home') {
+	<section class="estate-hero" aria-labelledby="estate-title">
+		<div class="estate-hero-copy">
+			<h1 id="estate-title">{{ 'Understand property. Build your knowledge.' | t }}</h1>
+			<p>
+				{{
+					'A learning platform for future agents, investors, property managers and developers.'
+						| t
+				}}
+			</p>
+			<a class="ds-btn ds-btn-primary" routerLink="/theories"
+				>{{ 'Explore learning paths' | t }} →</a
+			>
+			<p class="estate-release">
+				{{ '283 theories in English and Ukrainian, from property fundamentals to development.' | t }}
+			</p>
+		</div>
+		<figure class="estate-hero-image">
+			<img
+				ngSrc="/realestate-hero.webp"
+				width="1500"
+				height="1000"
+				priority
+				[alt]="'Contemporary residential buildings around a landscaped courtyard' | t"
+			/>
+			<figcaption>{{ 'Property, seen from every perspective.' | t }}</figcaption>
+		</figure>
+	</section>
+	<section class="estate-section" aria-labelledby="paths-title">
+		<div class="estate-section-heading">
+			<h2 id="paths-title">{{ 'One industry. Four learning paths.' | t }}</h2>
+			<p>{{ 'Connect the building, the transaction and the decisions behind them.' | t }}</p>
+		</div>
+		<div class="estate-path-grid">
+			@for (path of paths; track path.id) {
+				<a class="ds-card estate-path" routerLink="/theories" [queryParams]="{topic: path.topic}"
+					><span class="estate-path-number">{{ path.id }}</span>
+					<h3>{{ path.title | t }}</h3>
+					<p>{{ path.description | t }}</p>
+					<span class="estate-path-link">{{ 'Explore this path' | t }} →</span></a
+				>
+			}
+		</div>
+	</section>
+	<section class="estate-section estate-simulator-intro" aria-labelledby="simulator-title">
+		<div>
+			<h2 id="simulator-title">{{ 'Practice the property decision.' | t }}</h2>
+			<p>
+				{{
+					'The planned simulator connects property selection, negotiation, rental management, renovation and development.'
+						| t
+				}}
+			</p>
+			<a class="ds-btn ds-btn-outline" routerLink="/simulator">{{
+				'See the simulator plan' | t
+			}}</a>
+		</div>
+		<div class="estate-sequence">
+			<p>{{ 'From opportunity to operation' | t }}</p>
+			<ol>
+				<li>{{ 'Explore a property' | t }}</li>
+				<li>{{ 'Compare the options' | t }}</li>
+				<li>{{ 'Negotiate and plan' | t }}</li>
+				<li>{{ 'Manage the outcome' | t }}</li>
+			</ol>
+		</div>
+	</section>
+	<section class="estate-section estate-audience" aria-labelledby="audience-title">
+		<h2 id="audience-title">{{ 'Choose your perspective.' | t }}</h2>
+		<p>{{ 'For independent learners, students and professional training.' | t }}</p>
+		<ul>
+			<li>{{ 'Future agents' | t }}</li>
+			<li>{{ 'Property investors' | t }}</li>
+			<li>{{ 'Property managers' | t }}</li>
+			<li>{{ 'Developers' | t }}</li>
+		</ul>
+	</section>
+} @else if (mode === 'practices') {
+	<section class="estate-page">
+		<h1>{{ 'Put property knowledge to work.' | t }}</h1>
+		<p class="estate-page-intro">
+			{{
+				'Practice scenarios are planned alongside the lessons. Each will ask you to explain a decision, then learn from the result.'
+					| t
+			}}
+		</p>
+		<div class="estate-plan-list">
+			<section>
+				<h2>{{ 'Compare and evaluate' | t }}</h2>
+				<p>
+					{{
+						'Compare properties, assess financing choices and explain the assumptions behind a valuation.'
+							| t
+					}}
+				</p>
+			</section>
+			<section>
+				<h2>{{ 'Negotiate and manage' | t }}</h2>
+				<p>
+					{{
+						'Work through transactions, rental decisions and renovation plans in realistic scenarios.'
+							| t
+					}}
+				</p>
+			</section>
+			<section>
+				<h2>{{ 'Review and improve' | t }}</h2>
+				<p>
+					{{
+						'Daily challenges, mistake analysis and recommended study areas will support continued learning.'
+							| t
+					}}
+				</p>
+			</section>
+		</div>
+		<a class="ds-btn ds-btn-primary" routerLink="/theories">{{
+			'Explore learning paths' | t
+		}}</a>
+	</section>
+} @else if (mode === 'simulator') {
+	<article class="estate-page estate-article">
+		<h1>{{ 'The virtual real estate simulator' | t }}</h1>
+		<p class="estate-page-intro">
+			{{
+				'A planned learning environment for exploring the consequences of property decisions.'
+					| t
+			}}
+		</p>
+		<div class="ds-card estate-planning-note">
+			<h2>{{ 'In development planning' | t }}</h2>
+			<p>
+				{{
+					'The simulator is not available yet. This page outlines its intended learning experience.'
+						| t
+				}}
+			</p>
+		</div>
+		<h2>{{ 'Follow the complete property journey.' | t }}</h2>
+		<p>
+			{{
+				'Explore properties, evaluate investments, negotiate transactions, manage rental portfolios, plan renovations and develop construction projects.'
+					| t
+			}}
+		</p>
+		<h2>{{ 'See how decisions connect.' | t }}</h2>
+		<p>
+			{{
+				'Decisions will affect simulated property values, profitability, expenses and investment risks.'
+					| t
+			}}
+		</p>
+		<h2>{{ 'Learn from the outcome.' | t }}</h2>
+		<p>
+			{{
+				'Performance analysis will identify mistakes and recommend areas for improvement. Progress tracking and classrooms will support independent and group learning.'
+					| t
+			}}
+		</p>
+		<a class="ds-btn ds-btn-primary" routerLink="/theories">{{
+			'Explore learning paths' | t
+		}}</a>
+	</article>
+} @else if (mode === 'tools') {
+	<section class="estate-page">
+		<h1>{{ 'Tools for learning property' | t }}</h1>
+		<p class="estate-page-intro">
+			{{
+				'These tools and the simulator are planned for future releases.'
+					| t
+			}}
+		</p>
+		<div class="estate-tools-grid">
+			@for (tool of tools; track tool.title) {
+				<section class="ds-card estate-tool">
+					<h2>{{ tool.title | t }}</h2>
+					<p>{{ tool.description | t }}</p>
+					<span class="estate-status">{{ 'Planned' | t }}</span>
+				</section>
+			}
+		</div>
+	</section>
+} @else if (mode === 'glossary') {
+	<section class="estate-page">
+		<h1>{{ 'Property glossary' | t }}</h1>
+		<p class="estate-page-intro">
+			{{
+				'The glossary is being prepared with the lessons. It will explain property, investment and development terms in everyday language.'
+					| t
+			}}
+		</p>
+		<a class="ds-btn ds-btn-primary" routerLink="/theories">{{
+			'Explore learning paths' | t
+		}}</a>
+	</section>
+} @else if (mode === 'about') {
+	<article class="estate-page estate-article">
+		<h1>{{ 'Learn the complete property picture.' | t }}</h1>
+		<p class="estate-page-intro">
+			{{
+				'Real Estate brings property fundamentals, investment, valuation, sales, management and development into one educational platform.'
+					| t
+			}}
+		</p>
+		<h2>{{ 'Connect theory and practice.' | t }}</h2>
+		<p>
+			{{
+				'The 283 bilingual theories cover residential and commercial properties, market analysis, financing, legal regulations, negotiations, property management, architecture and construction fundamentals.'
+					| t
+			}}
+		</p>
+		<h2>{{ 'Build decision-making skills.' | t }}</h2>
+		<p>
+			{{
+				'Structured lessons, practical exercises and realistic simulations will help future agents, investors, managers and developers understand the industry from multiple perspectives.'
+					| t
+			}}
+		</p>
+		<h2>{{ 'Learn independently or together.' | t }}</h2>
+		<p>
+			{{
+				'Daily challenges, performance analysis, progress tracking and classrooms are part of the planned learning experience.'
+					| t
+			}}
+		</p>
+		<a class="ds-btn ds-btn-primary" routerLink="/theories">{{
+			'Explore learning paths' | t
+		}}</a>
+	</article>
+} @else {
+	<section class="estate-page">
+		<h1>{{ 'Page not found' | t }}</h1>
+		<p class="estate-page-intro">
+			{{ 'Return to Real Estate to explore the learning paths.' | t }}
+		</p>
+		<a class="ds-btn ds-btn-primary" routerLink="/">{{ 'Back to Real Estate' | t }}</a>
+	</section>
+}

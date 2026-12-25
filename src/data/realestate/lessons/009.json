@@ -1,0 +1,55 @@
+{
+  "id": 9,
+  "slug": "009-freehold-leasehold-and-other-tenure-systems",
+  "group": "001",
+  "title": {
+    "en": "Freehold, Leasehold and Other Tenure Systems",
+    "ua": "Повна власність, довгострокова оренда та інші режими користування"
+  },
+  "en": {
+    "short": "Tenure describes the legal basis on which a person owns, occupies or uses property. Freehold and leasehold are common-law concepts, while other countries use different ownership and land-use arrangements.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "In common-law markets, *freehold* generally represents a potentially indefinite ownership estate, whereas *leasehold* is an interest of specified duration governed by a lease. Other systems recognize ownership, long-term leases, usufruct, surface rights, concessions or customary tenure. Every arrangement has rights, restrictions, payment obligations and rules for expiry or transfer."
+      },
+      {
+        "title": "How to assess",
+        "text": "Read the recorded interest and underlying contract: remaining term, rent or service charges, permission for alterations, transfer restrictions, renewal rights and who owns the land and building. A long lease may feel like ownership during occupation yet lose value as its term expires. Check whether financing is available for the remaining period."
+      },
+      {
+        "title": "Practical example",
+        "text": "Two similar apartments are marketed at different prices. One transfers indefinite ownership; the other provides a long but expiring leasehold interest with ground rent. Compare their remaining rights, future payments and exit options rather than interpreting both as the same asset."
+      },
+      {
+        "title": "Limits",
+        "text": "Terminology is highly jurisdiction-dependent. A Ukrainian land-lease right is not automatically identical to an English leasehold estate; the specific law and instrument control."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Правовий режим володіння пояснює, на якій підставі людина володіє або користується нерухомістю. Англійські поняття freehold та leasehold не слід автоматично переносити на правові системи інших країн.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "У країнах загального права *freehold* зазвичай означає право власності без наперед визначеного кінцевого строку, а *leasehold* — обмежене строком майнове право за договором. В інших системах існують власність, оренда, узуфрукт, право забудови, концесії або традиційне землекористування. Кожен режим має дозволені дії, платежі та порядок припинення."
+      },
+      {
+        "title": "Як перевіряти",
+        "text": "Прочитайте документи на право: строк дії, орендну плату, сервісні внески, можливість перепланування, передачі, продовження та розподіл прав на землю й будівлю. Тривала оренда може забезпечувати стабільне користування, але її економічна цінність змінюється зі скороченням строку. Перевіряйте можливість кредитування."
+      },
+      {
+        "title": "Приклад",
+        "text": "Дві схожі квартири продають за різними цінами. Перша має право власності без визначеного строку, друга — довгострокове право, яке поступово завершується й передбачає додаткові платежі. Порівнюйте права та майбутні витрати, а не лише метри."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Терміни не мають універсального юридичного значення. Українська оренда землі не є автоматично еквівалентом англійського leasehold; вирішальними є закон і конкретні документи."
+      }
+    ]
+  },
+  "references": [
+    "https://www.fao.org/4/y4307e/y4307e09.htm",
+    "https://www.fao.org/in-action/herramienta-administracion-tierras/extras/glossary/en"
+  ]
+}

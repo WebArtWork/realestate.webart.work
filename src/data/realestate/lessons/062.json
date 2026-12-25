@@ -1,0 +1,55 @@
+{
+  "id": 62,
+  "slug": "062-net-present-value-and-discount-rates",
+  "group": "044",
+  "title": {
+    "en": "Net Present Value and Discount Rates",
+    "ua": "Чиста приведена вартість та ставки дисконтування"
+  },
+  "en": {
+    "short": "Net present value (NPV) converts future property cash flows into today's value using a required return or discount rate. A positive NPV means a project is expected to exceed that selected return requirement under the assumptions used.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "NPV equals the sum of each future net cash flow divided by (1 + discount rate) raised to its time period, minus the initial cash outlay. The discount rate reflects opportunity cost and risks appropriate to the cash flows. Nominal flows should be discounted with nominal rates, and real inflation-adjusted flows with real rates. Equity cash flows require a rate consistent with equity risk, while unlevered property flows require a rate aligned to the asset."
+      },
+      {
+        "title": "How to apply",
+        "text": "Forecast rents, expenses, vacancies, refurbishment, sale proceeds and transaction costs for each period. Choose and explain the discount rate, calculate NPV and rerun with lower rents, higher costs or different exit prices. Compare mutually exclusive deals on present value, not only percentage returns."
+      },
+      {
+        "title": "Practical example",
+        "text": "A €90,000 investment generates €12,000 at each year-end for three years and €100,000 sale proceeds at the end of year three. At a 10% discount rate, NPV ≈ −€90,000 + €12,000/1.10 + €12,000/1.10² + €112,000/1.10³ ≈ €15,000."
+      },
+      {
+        "title": "Limits",
+        "text": "NPV is sensitive to discount rate and terminal sale forecasts. A positive result is not a certain profit; comparing projects with different lives or capital restrictions may require additional analysis."
+      }
+    ]
+  },
+  "ua": {
+    "short": "NPV переводить майбутні грошові потоки від нерухомості у їхню вартість на сьогодні за обраною ставкою дисконтування. Додатне NPV означає, що за використаних припущень проєкт перевищує вимогу інвестора до дохідності.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "NPV — це сума майбутніх чистих потоків, поділених на (1 + ставка дисконту) у відповідному степені часу, мінус початкове вкладення. Ставка відображає альтернативну вартість капіталу та ризик потоків. Номінальні потоки дисконтують номінальною ставкою, а очищені від інфляції — реальною. Для потоків власника та потоків об’єкта без кредиту потрібні відповідні ставки ризику."
+      },
+      {
+        "title": "Як застосовувати",
+        "text": "Спрогнозуйте оренду, простої, витрати, ремонт, продаж і комісії за кожен період. Поясніть вибір ставки, розрахуйте NPV та перевірте гірші сценарії: нижчу оренду, дорожче утримання й продаж за меншою ціною. Для альтернативних проєктів порівнюйте також абсолютну створену вартість."
+      },
+      {
+        "title": "Приклад",
+        "text": "Проєкт потребує €90 000, приносить €12 000 наприкінці кожного з трьох років та €100 000 від продажу наприкінці третього. За ставки 10% NPV ≈ −€90 000 + €12 000/1,10 + €12 000/1,10² + €112 000/1,10³ ≈ €15 000."
+      },
+      {
+        "title": "Обмеження",
+        "text": "NPV сильно залежить від ставки й майбутньої ціни продажу. Додатна цифра не гарантує прибуток; для проєктів різної тривалості та бюджету потрібні додаткові критерії."
+      }
+    ]
+  },
+  "references": [
+    "https://www.ccim.com/education/courses/ci-101-financial-analysis-commercial-investment-real-estate",
+    "https://openstax.org/books/principles-finance-2e/pages/7-2-time-value-of-money-tvm-basics"
+  ]
+}

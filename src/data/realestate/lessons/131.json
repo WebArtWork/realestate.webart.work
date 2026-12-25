@@ -1,0 +1,55 @@
+{
+  "id": 131,
+  "slug": "131-site-yield-building-massing-and-layout",
+  "group": "123",
+  "title": {
+    "en": "Site Yield, Building Massing and Layout",
+    "ua": "Вихід площі, об’ємне моделювання та планування будівлі"
+  },
+  "en": {
+    "short": "Site yield translates abstract density controls into a workable mix of buildings, units, circulation and outdoor space. Massing studies test whether a financially attractive floor-area target can fit on the actual site.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Massing describes building volume and position, not a fully detailed architectural design. Site yield depends on floorplate depth, orientation, daylight, access, structural grid, core size, fire-vehicle movement and servicing. Efficiency can be expressed as net saleable or rentable area divided by gross constructed area, with precise measurement standards selected in advance."
+      },
+      {
+        "title": "How to apply",
+        "text": "Create schematic envelopes and typical floorplans. Test several layouts against sunlight, setbacks, ramps, pedestrian routes, landscape requirements and emergency access. Estimate unit count and average area, then pass the option to cost consultants and market analysts for cross-checking."
+      },
+      {
+        "title": "Practical example",
+        "text": "An initial massing shows 4,000 m² gross space. After allocating 850 m² to cores, walls and shared services, 3,150 m² remains for units: efficiency is 3,150/4,000 = 78.75%. A taller, slimmer mass may improve the courtyard while raising structural and lift costs."
+      },
+      {
+        "title": "Limits",
+        "text": "A concept massing is not an approved construction document. Attractive renderings may overlook plant rooms, utility easements or fire access. A high efficiency ratio is not always better if it reduces comfort, market appeal or compliance."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Вихід площі перетворює нормативні показники на реальне розташування будівель, квартир, проходів і відкритого простору. Об’ємне моделювання перевіряє, чи поміститься економічно привабливий задум на конкретній землі.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Об’ємна модель описує форму й розташування будівель, але ще не є робочим архітектурним проєктом. Вихід площі залежить від глибини корпусів, освітлення, сходів, ліфтів, конструктивної сітки, під’їздів пожежної техніки та обслуговування. Ефективність — співвідношення корисної або комерційної площі до загальної, визначеної за обраним стандартом."
+      },
+      {
+        "title": "Як діяти",
+        "text": "Побудуйте кілька варіантів об’єму з типовими поверхами. Перевірте сонячне освітлення, рампи, відступи, озеленення та евакуацію. Для кожного варіанта оцініть кількість приміщень, витрати та ринковий попит."
+      },
+      {
+        "title": "Приклад",
+        "text": "Із 4 000 м² загальної площі 850 м² займають коридори, стіни й інженерні зони. Залишається 3 150 м², або 78,75%. Вужчий високий корпус може звільнити двір, але потребувати дорожчих ліфтів і конструкцій."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Концептуальна схема не є дозволеним проєктом. Висока ефективність за площею іноді погіршує освітлення, комфорт або відповідність правилам."
+      }
+    ]
+  },
+  "references": [
+    "https://learning.uli.org/courses/foundations-of-the-development-process",
+    "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/valuation-standards/valuation-of-development-property"
+  ]
+}

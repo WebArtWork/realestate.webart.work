@@ -1,0 +1,56 @@
+{
+  "id": 274,
+  "slug": "274-digital-advertising-and-audience-targeting",
+  "group": "266",
+  "title": {
+    "en": "Digital Advertising and Audience Targeting",
+    "ua": "Цифрова реклама й вибір аудиторії"
+  },
+  "en": {
+    "short": "Paid search, display and social advertising can attract property enquiries on a measurable budget. Housing advertisements require particular care because some platforms restrict audience targeting to reduce discrimination.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Search campaigns respond to expressed intent, while social and display campaigns can reach people earlier in a decision process. Ad quality depends on truthful property information, matching landing pages and qualified audiences, not clicks alone. Relevant measures include impressions, click-through rate, cost per lead and completed transaction cost. Google restricts certain demographic and ZIP-code targeting for housing ads in the United States and Canada; Meta also applies housing-ad restrictions in covered markets."
+      },
+      {
+        "title": "How to apply",
+        "text": "Set a goal such as booked tours for one property type, then define geographic coverage, approved creatives, budget caps, tracking parameters and a landing page consistent with the ad. Check the current legal and platform policies in every destination market before selecting targeting. Evaluate the full path from click to qualified appointment and sale. Pause ads promptly when inventory status or price changes."
+      },
+      {
+        "title": "Practical example",
+        "text": "A rental agency spends €600 on a campaign and receives 40 form submissions: cost per raw lead is €15. If only 12 applicants meet the documented rental criteria, cost per qualified lead is €50. The second metric better reflects value."
+      },
+      {
+        "title": "Limits",
+        "text": "Platform targeting and reporting are imperfect, attribution may be incomplete, and ads can generate low-intent enquiries. It is unsafe to assume a technique permitted in one country is legal or available elsewhere. Do not select audiences to exclude protected groups."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Пошукова, банерна й соціальна реклама дає змогу отримувати звернення за контрольованого бюджету. Реклама житла потребує особливої уваги: платформи обмежують окремі способи націлювання, щоб зменшити дискримінацію.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Пошукова реклама відповідає на сформований запит, а соціальна й медійна можуть знайомити з об'єктом раніше. Результат залежить від правдивої пропозиції, відповідної цільової сторінки і якості звернень. Вимірюють покази, кліки, ціну ліда та витрати на реальну угоду. У США й Канаді Google обмежує для реклами житла окремі демографічні параметри та ZIP-коди; Meta має спеціальні правила для ринків, на які поширюються її обмеження."
+      },
+      {
+        "title": "Як застосувати",
+        "text": "Визначте одну ціль, наприклад записи на огляд, оберіть дозволену географію, бюджет, оголошення та систему вимірювання. Перед запуском перевірте правила країни й рекламної платформи. Стежте за переходом від кліка до кваліфікованого звернення і договору. Одразу зупиняйте рекламу після зміни статусу або ціни нерухомості."
+      },
+      {
+        "title": "Приклад",
+        "text": "Агенція витратила 600 євро й отримала 40 заявок: 15 євро за контакт. Проте лише 12 людей відповідають об'єктивним вимогам до оренди, тому ціна кваліфікованого звернення — 50 євро. Саме її доцільно враховувати у бюджеті."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Націлювання й атрибуція мають похибки; дешеві кліки не дорівнюють угодам. Обмеження залежать від держави та платформи. Не можна використовувати параметри аудиторії для дискримінаційного виключення людей із доступу до житла."
+      }
+    ]
+  },
+  "references": [
+    "https://support.google.com/adspolicy/answer/16701755?hl=en",
+    "https://about.fb.com/news/2019/03/protecting-against-discrimination-in-ads/",
+    "https://www.hud.gov/sites/dfiles/FHEO/documents/FHEO_Guidance_on_Advertising_through_Digital_Platforms.pdf"
+  ]
+}

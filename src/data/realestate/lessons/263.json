@@ -1,0 +1,56 @@
+{
+  "id": 263,
+  "slug": "263-market-forecasting-and-scenario-modeling",
+  "group": "241",
+  "title": {
+    "en": "Market Forecasting and Scenario Modeling",
+    "ua": "Прогнозування ринку та моделювання сценаріїв"
+  },
+  "en": {
+    "short": "Market forecasting estimates future demand, supply, rents and prices using explicit assumptions. Scenarios show a range of plausible outcomes rather than pretending one number is a guaranteed future.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Forecasts can combine household formation, jobs, completed stock, projects in the pipeline, financing conditions and historic absorption. A baseline reflects central assumptions, while downside and upside scenarios test weaker or stronger drivers. Backtesting compares past forecasts with actual outcomes and helps detect systematic errors."
+      },
+      {
+        "title": "How to apply",
+        "text": "Select a forecast horizon matched to the decision—monthly for short leasing plans, years for development. Define starting stock and calculate expected additions, removals and absorption consistently. Model rents and vacancy as linked outcomes, document assumptions and vary them together when economically connected."
+      },
+      {
+        "title": "Practical example",
+        "text": "A city has 1,000 vacant rental units and plans to add 600 next year. If net absorption ranges from 400 to 900 units, the year-end vacant stock could range approximately from 1,200 to 700 units, before other stock changes."
+      },
+      {
+        "title": "Limits",
+        "text": "Relationships can break after policy changes, disasters or migration shocks. Probabilities are meaningful only when estimated with suitable evidence; scenario labels are not probabilities."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Прогнозування оцінює майбутні попит, пропозицію, оренду та ціни на основі відкритих припущень. Сценарії показують діапазон можливих результатів, а не удавано точну єдину цифру.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Модель може поєднувати домогосподарства, зайнятість, наявний фонд, майбутні проєкти, кредити та поглинання площ. Базовий сценарій описує основний набір припущень, негативний і позитивний перевіряють відхилення. Бектестинг порівнює старі прогнози з реальною історією."
+      },
+      {
+        "title": "Як застосувати",
+        "text": "Виберіть горизонт відповідно до рішення. Почніть із наявного фонду, послідовно додавайте введення, виведення й поглинання. Пов’язуйте прогноз оренди з вакантністю та економікою, фіксуйте джерела і одночасно змінюйте залежні припущення."
+      },
+      {
+        "title": "Приклад",
+        "text": "На ринку 1000 порожніх орендних квартир, наступного року додається 600. Якщо чисте поглинання становитиме від 400 до 900 квартир, вакантний залишок буде приблизно від 1200 до 700 одиниць."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Війна, регуляторні зміни, стихійні явища та міграція можуть зламати історичні зв’язки. Слова «позитивний» і «негативний» не дорівнюють установленим імовірностям."
+      }
+    ]
+  },
+  "references": [
+    "https://urbanplan.uli.org/wp-content/uploads/2022/09/Development-for-Nondevelopers.pdf",
+    "https://www.fhfa.gov/faqs/hpi",
+    "https://www.census.gov/construction/bps/index.html"
+  ]
+}

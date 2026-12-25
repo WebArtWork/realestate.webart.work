@@ -1,0 +1,55 @@
+{
+  "id": 281,
+  "slug": "281-conversion-rate-optimization-and-a-b-testing",
+  "group": "266",
+  "title": {
+    "en": "Conversion Rate Optimization and A/B Testing",
+    "ua": "Оптимізація конверсії та A/B-тестування"
+  },
+  "en": {
+    "short": "Conversion rate optimization (CRO) improves the share of visitors who complete a useful action without misleading them. A/B testing compares alternatives under controlled conditions to distinguish evidence from guesswork.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Conversion rate equals the chosen number of conversions divided by eligible visits or users; the denominator must be stated. A/B tests randomly allocate comparable traffic to a control and a changed version, ideally modifying one major variable at a time. Examples include a different listing summary, clearer viewing button or shorter enquiry form. Decisions should account for sample size, statistical uncertainty and downstream lead quality, not only the apparent winner after a few days."
+      },
+      {
+        "title": "How to apply",
+        "text": "Identify a real obstacle through user feedback and funnel data. Form a specific hypothesis, choose a primary measure such as qualified appointments per unique visitor, and set guardrails like cancellation rate or lead quality. Run a balanced experiment across meaningful traffic patterns, check technical tracking, and document results even when inconclusive. Verify that both variants satisfy property-advertising requirements and accessibility standards."
+      },
+      {
+        "title": "Practical example",
+        "text": "Version A of a listing has 120 qualified enquiries from 3,000 visitors (4%). Version B has 144 from 3,000 (4.8%). The observed lift is 0.8 percentage points or 20% relative, but statistical confidence and actual viewing outcomes must be evaluated before concluding B is better."
+      },
+      {
+        "title": "Limits",
+        "text": "Small samples and repeated peeking can exaggerate apparent lifts. A form that obtains more clicks may attract less suitable leads or omit important disclosures. Changing prices or inventory mid-test can invalidate a simple interpretation."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Оптимізація конверсії збільшує частку відвідувачів, які виконують корисну дію, без маніпуляцій. A/B-тестування порівнює альтернативи за контрольованих умов і дозволяє перевіряти припущення даними.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Коефіцієнт конверсії — кількість визначених цільових дій, поділена на кількість відповідних відвідувань або користувачів; основу розрахунку потрібно вказувати. У A/B-тесті схожий трафік випадково розподіляють між базовою й зміненою версією. Можна перевіряти заголовок оголошення, кнопку запису чи довжину форми. Для висновку потрібні достатня вибірка, оцінка невизначеності й якість подальших звернень."
+      },
+      {
+        "title": "Як застосувати",
+        "text": "Знайдіть конкретну проблему через відгуки та дані воронки. Сформулюйте гіпотезу, оберіть головний показник, наприклад кількість кваліфікованих записів на одного відвідувача, і захисні метрики — відмови або якість лідів. Проведіть рівномірний тест у типові дні, перевірте збір даних і зафіксуйте висновок, навіть якщо він непевний. Обидва варіанти мають відповідати рекламним і безпековим вимогам."
+      },
+      {
+        "title": "Приклад",
+        "text": "Варіант А отримав 120 якісних заявок із 3000 відвідувачів (4%), а Б — 144 із 3000 (4,8%). Різниця становить 0,8 відсоткового пункта, або 20% відносного приросту. Проте без оцінки статистичної впевненості та результатів оглядів рано оголошувати переможця."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Мала вибірка та багаторазові перевірки можуть перебільшувати ефект. Простіша форма інколи збільшує випадкові звернення або приховує важливу інформацію. Зміна ціни чи доступності об'єкта під час тесту ускладнює висновки."
+      }
+    ]
+  },
+  "references": [
+    "https://developers.google.com/google-ads/api/docs/experiments/overview",
+    "https://developers.google.com/google-ads/api/docs/experiments/reporting"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": 54,
+  "slug": "054-vacancy-concessions-and-credit-losses",
+  "group": "044",
+  "title": {
+    "en": "Vacancy, Concessions and Credit Losses",
+    "ua": "Вакантність, орендні пільги та втрати від неплатежів"
+  },
+  "en": {
+    "short": "A property rarely collects every possible rent payment. Vacancy, rent concessions and tenant nonpayment reduce income and should be modeled separately where data allows.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Physical vacancy measures unoccupied area or units; economic vacancy reflects lost rent, including the effect of below-market leases or concessions under a chosen definition. Credit loss covers uncollectible billed rent. Free rent, leasing incentives, tenant turnover and collection delays affect cash flow differently, even if they produce similar headline income reductions."
+      },
+      {
+        "title": "How to apply",
+        "text": "Calculate historical vacancy by month, season and unit type. Distinguish temporary turnover from chronic demand weakness. Stress test prolonged leasing periods, rent-free months and bad debts; incorporate marketing and turnover costs separately. Avoid applying a generic market average without considering the property’s condition and location."
+      },
+      {
+        "title": "Practical example",
+        "text": "A building offers one free month on a 12-month lease at €1,000 advertised rent. If the tenant pays only 11 months, first-year cash rent is €11,000, equivalent to roughly €917 per month before other losses and operating costs."
+      },
+      {
+        "title": "Limits",
+        "text": "A low physical vacancy rate does not guarantee good collections. Lease incentives may be recognized differently for accounting purposes; underwriting should clearly show actual cash timing."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Нерухомість рідко приносить усю теоретично можливу оренду. Простіюючі приміщення, пільгові умови та неплатежі зменшують надходження; за наявності даних їх варто моделювати окремо.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Фізична вакантність показує частку порожніх приміщень; економічна — втрату доходу за певним визначенням. Кредитні втрати означають нараховану, але не отриману оренду. Безоплатні місяці, знижки, зміна орендарів і затримка оплат впливають на потік по-різному, навіть коли загальна втрата доходу однакова."
+      },
+      {
+        "title": "Як застосовувати",
+        "text": "Проаналізуйте вакантність помісячно, за сезонами й типами приміщень. Відрізняйте короткий період між орендарями від слабкого попиту. Перевіряйте сценарії довгого пошуку, орендних канікул і боргів, окремо враховуйте рекламу й підготовку приміщення. Не застосовуйте середній ринковий відсоток без урахування стану й локації."
+      },
+      {
+        "title": "Приклад",
+        "text": "За договором із рекламною орендою €1 000 на місяць орендар отримує перший місяць без оплати. За 12 місяців надходить €11 000, що відповідає приблизно €917 на місяць до інших втрат і витрат."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Низька фізична вакантність не гарантує вчасної оплати. Облік пільг у бухгалтерії може відрізнятися від грошового потоку; дату фактичного надходження потрібно показувати явно."
+      }
+    ]
+  },
+  "references": [
+    "https://www.ccim.com/education/courses/ci-101-financial-analysis-commercial-investment-real-estate",
+    "https://www.rics.org/consumer-guides/letting-a-property"
+  ]
+}

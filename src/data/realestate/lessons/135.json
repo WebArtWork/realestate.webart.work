@@ -1,0 +1,56 @@
+{
+  "id": 135,
+  "slug": "135-entitlements-permits-and-planning-approvals",
+  "group": "123",
+  "title": {
+    "en": "Entitlements, Permits and Planning Approvals",
+    "ua": "Містобудівні погодження, дозволи та права на реалізацію"
+  },
+  "en": {
+    "short": "Entitlements and permits translate a development concept into permissions that government authorities may lawfully grant. They affect what can be built, when construction can start and which conditions the developer must satisfy.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Approval pathways may include land-use or zoning decisions, environmental assessment, heritage review, subdivision approval, technical design review, utility consents, building permits, inspections and occupancy certificates. Some steps run concurrently, while others require earlier approvals. Decisions can carry conditions such as affordable housing, road upgrades, landscaping or financial contributions."
+      },
+      {
+        "title": "How to apply",
+        "text": "Ask the competent authority for a verified permit matrix: application, document owner, prerequisite, review period, statutory decision and potential appeal. Allow time for revisions, public hearings and conditions. Distinguish pre-application feedback, formal decisions, permits to construct and permission to occupy."
+      },
+      {
+        "title": "Practical example",
+        "text": "A mixed-use project receives preliminary design feedback but still requires a traffic study and official planning consent. The pro forma includes a six-month approval contingency. Buying land as though feedback were a final permit would misstate both cost and risk."
+      },
+      {
+        "title": "Limits",
+        "text": "Named permissions and legal effects differ greatly by country and municipality. Submission does not guarantee approval; approval may expire or be challenged. Only current official records and licensed local advisers can establish an actual right to build."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Містобудівні погодження та дозволи визначають, що законно можна збудувати, коли починати роботи й які умови необхідно виконати. Вони безпосередньо впливають на графік, бюджет і ризики проєкту.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Процедури можуть включати відповідність цільовому призначенню, оцінку впливу на довкілля, погодження охоронних зон, поділ ділянки, технічну експертизу, підключення мереж, будівельний дозвіл, перевірки та введення в експлуатацію. Частина етапів паралельна, інші мають сувору послідовність. Погодження можуть містити додаткові умови."
+      },
+      {
+        "title": "Як діяти",
+        "text": "Складіть карту дозволів із переліком документів, відповідальними, строками та умовами отримання. Закладайте час на доопрацювання і громадські слухання. Відрізняйте попередню консультацію від офіційного рішення, дозвіл на початок будівництва — від права заселення."
+      },
+      {
+        "title": "Приклад",
+        "text": "Для житлово-комерційного комплексу архітектори отримали позитивний попередній відгук, але ще потрібні транспортне дослідження й формальне погодження. У фінансовій моделі передбачають резерв часу на дозволи."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Назви, правові наслідки й строки дозволів різні у кожній країні. Подана заявка не гарантує позитивного рішення, а дозвіл може мати строк дії або бути оскарженим."
+      }
+    ]
+  },
+  "references": [
+    "https://learning.uli.org/courses/foundations-of-the-development-process",
+    "https://knowledge.uli.org/-/media/files/research-reports/2025/development-for-nondevelopers.pdf",
+    "https://www.ifc.org/en/insights-reports/2012/ifc-performance-standard-1"
+  ]
+}

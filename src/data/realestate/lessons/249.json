@@ -1,0 +1,55 @@
+{
+  "id": 249,
+  "slug": "249-zoning-capacity-and-land-availability-analysis",
+  "group": "241",
+  "title": {
+    "en": "Zoning Capacity and Land Availability Analysis",
+    "ua": "Містобудівна місткість та доступність земель"
+  },
+  "en": {
+    "short": "Theoretical zoning capacity is the amount of development that rules could allow, not the amount the market can immediately build. Land analysis must combine planning permissions with ownership, physical constraints and financial feasibility.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Allowed uses, height limits, floor-area ratios, setbacks, parking and density shape maximum permitted floor space. Gross land area differs from net buildable land after access routes, public facilities and setbacks. Practical capacity also depends on utility connections, ground conditions, easements and whether multiple owners must agree."
+      },
+      {
+        "title": "How to apply",
+        "text": "Overlay parcel boundaries with zoning, infrastructure, slope, flood zones and protected areas. Estimate buildable footprint and allowable floor area, then deduct circulation and non-lettable functions if assessing useful space. Test whether construction costs, land prices and achievable rents justify using the theoretical capacity."
+      },
+      {
+        "title": "Practical example",
+        "text": "A 2,000 m² parcel with a floor-area ratio of 2.0 could theoretically support 4,000 m² of relevant counted floor area. But setbacks, protected trees, parking, utilities and design controls may prevent that configuration."
+      },
+      {
+        "title": "Limits",
+        "text": "Definitions of floor area, zoning rights and approval procedures vary widely. Planning capacity does not create an automatic entitlement or prove project viability."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Містобудівна місткість показує, що правила потенційно дозволяють спорудити на ділянці, але не що реально можна швидко побудувати. Потрібно поєднувати містобудівні умови, власність, обмеження та економіку.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Дозволене використання, висота, щільність, відступи та паркування обмежують забудову. Загальна площа ділянки відрізняється від площі, доступної під будівлю. Рельєф, мережі, сервітути й кілька власників також можуть звузити фактичний потенціал."
+      },
+      {
+        "title": "Як застосувати",
+        "text": "Поєднайте кадастрову мапу із зонуванням, інженерними мережами, ухилами, небезпечними та заповідними територіями. Розрахуйте можливу пляму забудови і сумарну площу поверхів, а для корисної площі врахуйте сходи, коридори й технічні зони. Перевірте фінансову доцільність."
+      },
+      {
+        "title": "Приклад",
+        "text": "Ділянка 2000 м² із коефіцієнтом інтенсивності забудови 2,0 теоретично допускає 4000 м² врахованої площі. Відступи, дерева, паркування і мережі можуть зробити таку схему неможливою."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Способи обчислення площі та дозвільні процедури залежать від місцевого права. Містобудівний потенціал не дорівнює автоматичному дозволу."
+      }
+    ]
+  },
+  "references": [
+    "https://urbanplan.uli.org/wp-content/uploads/2022/09/Development-for-Nondevelopers.pdf",
+    "https://www.epa.gov/smartgrowth/smart-location-mapping"
+  ]
+}

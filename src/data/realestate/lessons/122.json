@@ -1,0 +1,55 @@
+{
+  "id": 122,
+  "slug": "122-property-management-software-and-performance-kpis",
+  "group": "099",
+  "title": {
+    "en": "Property Management Software and Performance KPIs",
+    "ua": "Програмне забезпечення для управління нерухомістю та KPI"
+  },
+  "en": {
+    "short": "Property management software connects leases, payments, maintenance and communications in one operational record. Performance indicators help owners evaluate service quality and financial results rather than relying only on anecdotal complaints.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "A management platform typically stores units, occupants, lease dates, charges, invoices, work orders, documents and permissions. Common KPIs are physical occupancy (occupied units ÷ rentable units), economic occupancy (actual or collected rent relative to potential rent, depending on definition), collection rate, arrears, work-order resolution time, maintenance spend per unit and tenant turnover. Every metric needs a precise numerator, denominator and date range."
+      },
+      {
+        "title": "How to apply",
+        "text": "Map a workflow from event to accountable owner: tenant request → ticket → priority → vendor → approval → completion → feedback. Establish a single source of truth, data validation, role-based access, backups and audit trails. Build a monthly dashboard that compares trends and flags exceptions; pair metrics with documented action plans."
+      },
+      {
+        "title": "Practical example",
+        "text": "A building has 40 rentable units and 36 occupied: physical occupancy is 36/40 = 90%. If 30 of 40 maintenance tickets were resolved within a 48-hour service target, the on-time rate is 75%. The manager should examine delayed-ticket causes, not simply declare performance good or bad."
+      },
+      {
+        "title": "Limits",
+        "text": "Dashboards amplify inaccurate source data. Fast ticket closure does not prove correct repairs, and high occupancy can coexist with unpaid rent. Privacy, cybersecurity and accessibility obligations vary by location."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Програмна система управління об’єднує договори, платежі, заявки на ремонт і спілкування з орендарями. Показники ефективності дозволяють оцінювати не лише прибутковість, а й якість обслуговування.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Система зберігає квартири або приміщення, орендарів, договори, рахунки, заявки, документи та історію дій. KPI включають фізичну заповненість, частку зібраної оренди, борги, плинність орендарів, середній час ремонту й витрати на одиницю площі. Для кожного показника слід фіксувати точне визначення та період."
+      },
+      {
+        "title": "Практичний порядок",
+        "text": "Опишіть послідовність: звернення орендаря → завдання → виконавець → погодження → ремонт → перевірка. Призначте відповідальних, налаштуйте права доступу, резервні копії та журнал змін. Порівнюйте динаміку щомісяця й ухвалюйте рішення на основі причин відхилень."
+      },
+      {
+        "title": "Приклад",
+        "text": "Із 40 приміщень зайняті 36: заповненість становить 90%. Із 40 заявок 30 виконали протягом 48 годин: своєчасність — 75%. Корисний наступний крок — з’ясувати, які саме роботи затрималися та чому."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Помилкові вихідні дані роблять KPI оманливими. Швидко закрита заявка не обов’язково означає якісний ремонт; заповнені приміщення можуть мати борги. Необхідно захищати персональні дані."
+      }
+    ]
+  },
+  "references": [
+    "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/real-estate-standards/commercial-property-management-in-england-and-wales",
+    "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/real-estate-standards/service-charges-in-commercial-property"
+  ]
+}

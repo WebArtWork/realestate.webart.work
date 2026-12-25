@@ -1,0 +1,56 @@
+{
+  "id": 99,
+  "slug": "099-property-asset-and-facilities-management-roles",
+  "group": "099",
+  "title": {
+    "en": "Property, Asset and Facilities Management Roles",
+    "ua": "Ролі управління нерухомістю, активами та експлуатацією будівель"
+  },
+  "en": {
+    "short": "Property managers operate leased assets and relationships with occupants, asset managers optimize ownership-level performance, and facilities managers maintain the built environment for the people using it. Understanding the different mandates prevents gaps and duplicate decisions.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Property management covers rent collection, leasing operations, vendors, inspections, tenant service and owner reporting. Asset management sets hold/sell strategy, capital allocation, risk tolerance and return targets across assets. Facilities management emphasizes safe, comfortable, efficient technical operation of buildings and services. In small organizations one person may handle more than one role."
+      },
+      {
+        "title": "How to apply",
+        "text": "Map each responsibility to a named decision-maker: owner approves major capital spending, property manager monitors leases, facility specialist schedules lift checks, and asset manager evaluates portfolio returns. Define reporting lines and escalation thresholds instead of relying on informal assumptions."
+      },
+      {
+        "title": "Practical example",
+        "text": "For a 40-unit rental building, a property manager oversees residents and rents; a building technician arranges boiler servicing; the asset manager decides whether renovating units improves long-term cash flow more than selling the property."
+      },
+      {
+        "title": "Limits",
+        "text": "Job titles and licenses differ by country and organization. Property managers should not authorize unlimited expenditure or provide regulated legal advice beyond their remit. A clear management agreement is essential."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Менеджер нерухомості керує орендними процесами та відносинами з мешканцями, менеджер активів — інвестиційними рішеннями власника, а фахівець із facility management — технічним і комфортним функціонуванням будівлі.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Управління нерухомістю охоплює платежі, оренду, підрядників, огляди та звітність. Управління активом визначає стратегію утримання чи продажу, капітальні вкладення та цільову дохідність. Експлуатаційне управління забезпечує безпеку, працездатність систем і сервіс для користувачів. У невеликій компанії ролі можуть поєднуватися."
+      },
+      {
+        "title": "Як застосовувати",
+        "text": "Закріпіть рішення за конкретними відповідальними: власник погоджує капітальні витрати, менеджер відстежує договори, технічний фахівець контролює обслуговування ліфтів, а менеджер активу аналізує ефективність портфеля. Заздалегідь визначте пороги погодження й звітність."
+      },
+      {
+        "title": "Приклад",
+        "text": "У будинку на 40 квартир менеджер веде платежі та звернення, технік організовує сервіс котельні, а менеджер активу вирішує, чи вигідніше модернізувати квартири, ніж продати будівлю."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Назви посад і ліцензії різняться між країнами. Менеджер не повинен без погодження витрачати необмежені суми або надавати юридичні послуги поза компетенцією. Обсяг повноважень слід закріпити договором."
+      }
+    ]
+  },
+  "references": [
+    "https://www.ifma.org/about/what-is-fm/",
+    "https://www.iremlearning.org/local/catalog/view/product.php?productid=17",
+    "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/real-estate-standards/commercial-property-management-in-england-and-wales"
+  ]
+}

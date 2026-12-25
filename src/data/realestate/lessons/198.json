@@ -1,0 +1,56 @@
+{
+  "id": 198,
+  "slug": "198-restrictive-covenants-liens-and-encumbrances",
+  "group": "194",
+  "title": {
+    "en": "Restrictive Covenants, Liens and Encumbrances",
+    "ua": "Обмежувальні зобов’язання, застави та обтяження"
+  },
+  "en": {
+    "short": "An encumbrance is a claim, restriction or third-party interest that affects property ownership or use. Liens may secure unpaid debts, while restrictive covenants may limit building or operating activities even after the property is sold.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Encumbrances include mortgages, certain liens, easements, restrictive covenants, rights of occupation and legal charges, depending on the system. A lien can secure a creditor's claim, but its priority and enforcement vary. A covenant that runs with the land may bind subsequent owners, unlike a purely personal promise. A cloud on title signals uncertainty or potential adverse claim. The effect of a registered claim depends on its legal status, rank and any applicable release mechanism."
+      },
+      {
+        "title": "How to apply",
+        "text": "Obtain a current encumbrance search and supporting instruments rather than only a summary checkbox. Classify each item by holder, amount or scope, priority, expiration and release requirements. Ask whether the planned renovation, refinance or sale would breach the restriction. Get documented discharges or permissions as conditions of closing."
+      },
+      {
+        "title": "Practical example",
+        "text": "A buyer plans to convert a townhouse into retail use, but an enforceable recorded restriction permits residential use only. The project may be impossible without a lawful modification, even if zoning otherwise allows a shop."
+      },
+      {
+        "title": "Limits",
+        "text": "The words lien, charge, mortgage and covenant are not exact synonyms across legal systems. Not all restrictions are registered, and enforcement or removal requires legal review."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Обтяження — це вимога, обмеження чи право третьої особи щодо нерухомості. Застава або інше забезпечення може гарантувати борг, а обмежувальне зобов’язання — забороняти певне використання навіть після продажу.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Обтяження можуть включати іпотеку, інші забезпечувальні права, сервітути, права користування та договірні обмеження. Забезпечення захищає вимогу кредитора; черговість і порядок стягнення різняться. Зобов’язання, яке пов’язане із землею, іноді поширюється на наступних власників на відміну від суто особистої обіцянки. «Дефект титулу» або спірний запис сигналізує про невизначеність. Наслідки залежать від чинності, пріоритету та механізму припинення права."
+      },
+      {
+        "title": "Як застосувати",
+        "text": "Замовте актуальну перевірку й повні документи, а не лише короткий витяг. Для кожного обтяження встановіть носія права, суму чи обсяг, пріоритет, строк і порядок зняття. Перевірте вплив на перепланування, кредитування й продаж; отримайте необхідні згоди або підтвердження припинення до закриття угоди."
+      },
+      {
+        "title": "Приклад",
+        "text": "Покупець хоче перетворити таунхаус на магазин, але чинне обмеження дозволяє тільки проживання. Навіть якщо містобудівні правила допускають торгівлю, може знадобитися законна зміна обтяження."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Терміни «застава», «іпотека», «обтяження» й «ковенант» не є повними відповідниками в усіх правових системах. Частина обмежень може бути незареєстрованою."
+      }
+    ]
+  },
+  "references": [
+    "https://www.law.cornell.edu/wex/covenant_that_runs_with_the_land",
+    "https://www.law.cornell.edu/wex/cloud_on_title",
+    "https://www.gov.uk/search-property-information-land-registry"
+  ]
+}

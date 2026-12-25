@@ -1,0 +1,55 @@
+{
+  "id": 217,
+  "slug": "217-legal-due-diligence-and-red-flag-reports",
+  "group": "194",
+  "title": {
+    "en": "Legal Due Diligence and Red-Flag Reports",
+    "ua": "Юридична перевірка нерухомості та звіти про ризики"
+  },
+  "en": {
+    "short": "Legal due diligence identifies legal defects and obligations before buying, leasing or financing property. A red-flag report highlights issues capable of changing the price, contract terms or decision to proceed.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Reviews may cover title and chain of ownership, liens, easements, boundaries, permits, zoning, existing leases, litigation, taxes, environmental notices, corporate authority and required consents. A comprehensive review separates confirmed facts from documents not received and from legal uncertainties. Each issue should be assessed for severity, remedy, cost, responsible party and transaction deadline. Due diligence can support contractual protections such as conditions precedent, warranties, indemnities or escrow; none guarantees that a hidden defect will be discovered."
+      },
+      {
+        "title": "How to apply",
+        "text": "Create a document request list and data room. Compare ownership registry details with seller identity and physical use. Request missing approvals and lease schedules; check that obligations survive the sale. Record risks in a matrix with evidence, likelihood, impact and proposed action. Escalate critical title or legal issues to qualified local counsel before signing or transferring funds."
+      },
+      {
+        "title": "Practical example",
+        "text": "A buyer plans to acquire a retail unit with street access, but a title review reveals the access passage is on neighboring land with no documented right of way. The report recommends confirmation of access rights or a deal condition before closing."
+      },
+      {
+        "title": "Limits",
+        "text": "Public records can be incomplete or outdated. The scope, reliance and legal effect of a report depend on engagement terms and local law; it cannot certify absolute absence of risk."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Юридичний due diligence виявляє правові дефекти й зобов'язання до купівлі, оренди або фінансування об'єкта. Звіт про критичні ризики показує обставини, що впливають на ціну, умови договору чи можливість угоди.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Перевіряють титул та історію права, обтяження, сервітути, межі, дозволи, цільове використання, орендні договори, судові спори, податки, екологічні обмеження, повноваження компанії і необхідні згоди. Якісна перевірка розділяє підтверджені факти, відсутні документи та юридичну невизначеність. Кожен ризик оцінюють за наслідками, вартістю виправлення, відповідальною особою й строком. Результат може вплинути на попередні умови угоди, гарантії, відшкодування чи депозитний механізм."
+      },
+      {
+        "title": "Як застосувати",
+        "text": "Створіть перелік документів і електронну кімнату даних. Зіставте реєстр, особу продавця й фактичне використання; запросіть дозволи й реєстр оренди. Ведіть матрицю ризиків із доказами, впливом, заходами й відповідальними. Критичні проблеми права власності перевіряйте з місцевим юристом до платежів."
+      },
+      {
+        "title": "Приклад",
+        "text": "Покупець торгового приміщення вважає, що має безперешкодний під'їзд, але проїзд проходить чужою ділянкою без підтвердженого права користування. У звіті пропонують з'ясувати право доступу до закриття угоди."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Реєстри можуть бути неповними або застарілими. Навіть глибока перевірка не гарантує відсутності прихованих ризиків."
+      }
+    ]
+  },
+  "references": [
+    "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/real-estate-standards",
+    "https://www.law.cornell.edu/wex/real_estate_transactions"
+  ]
+}

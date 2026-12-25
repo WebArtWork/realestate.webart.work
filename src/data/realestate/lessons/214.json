@@ -1,0 +1,55 @@
+{
+  "id": 214,
+  "slug": "214-fair-housing-and-anti-discrimination-law",
+  "group": "194",
+  "title": {
+    "en": "Fair Housing and Anti-Discrimination Law",
+    "ua": "Рівний доступ до житла та заборона дискримінації"
+  },
+  "en": {
+    "short": "Fair housing principles aim to prevent unfair exclusion from housing transactions because of protected personal characteristics. Agents, landlords and lenders need consistent, documented decisions rather than subjective stereotypes.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Anti-discrimination rules can apply to advertising, property viewings, tenant selection, sale, rent, lending and reasonable accommodation. Protected grounds vary by jurisdiction; for example, the US Fair Housing Act lists race, color, national origin, religion, sex, familial status and disability. Other legal systems may protect additional attributes or apply different exceptions. Discrimination can be overt, such as refusing an applicant for a protected reason, or arise through policies that have an unjustified exclusionary effect where local law recognizes such claims."
+      },
+      {
+        "title": "How to apply",
+        "text": "Set objective property and affordability criteria in advance. Use the same screening workflow for comparable applicants, retain relevant records and review marketing language. Provide accessible communication and handle accommodation requests using applicable requirements. Train staff to avoid neighborhood steering and to distinguish legitimate property facts from assumptions about people."
+      },
+      {
+        "title": "Practical example",
+        "text": "An agent presents only certain neighborhoods to a family because of a stereotype about their background. Even if the agent calls it helpful advice, it can be prohibited steering. A better approach is to present choices matching the family's stated budget, commute and housing needs."
+      },
+      {
+        "title": "Limits",
+        "text": "Protected classes, permitted screening, exemptions and enforcement differ by country and sometimes city. This lesson illustrates the framework rather than promising a universal legal checklist."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Принцип рівного доступу до житла захищає людей від необґрунтованого виключення з угод через охоронювані законом ознаки. Агентам, орендодавцям і кредиторам потрібні послідовні та документовані критерії, а не стереотипи.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Антидискримінаційні правила можуть стосуватися реклами, показів, вибору орендарів, продажу, оренди, кредитування та розумного пристосування потреб людей. Перелік захищених ознак залежить від країни: американський Fair Housing Act, наприклад, охоплює расу, колір шкіри, національне походження, релігію, стать, сімейний статус та інвалідність. Інші правові системи можуть мати додаткові ознаки й винятки. Порушення буває прямим, коли людині відмовляють через захищену ознаку, або пов'язаним із правилами, що без належного виправдання створюють виключення."
+      },
+      {
+        "title": "Як застосувати",
+        "text": "Встановіть об'єктивні критерії підбору об'єкта й перевірки платоспроможності. Застосовуйте однакову процедуру для співставних кандидатів, зберігайте потрібні записи та перевіряйте рекламні формулювання. Враховуйте доступність інформації і запити на адаптацію, не нав'язуйте райони за уявленнями про походження людей."
+      },
+      {
+        "title": "Приклад",
+        "text": "Агент показує родині лише певні райони через стереотип про її походження. Навіть під виглядом допомоги це може бути забороненим спрямуванням клієнта. Правильно пропонувати варіанти за бюджетом, транспортом та висловленими потребами."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Захищені ознаки, дозволені перевірки й винятки відрізняються залежно від країни та місцевості. Це навчальні принципи, не універсальна правова інструкція."
+      }
+    ]
+  },
+  "references": [
+    "https://www.hud.gov/helping-americans/fair-housing-act-overview",
+    "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/real-estate-standards/real-estate-agency-and-brokerage"
+  ]
+}

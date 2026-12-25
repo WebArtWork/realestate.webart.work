@@ -1,0 +1,55 @@
+{
+  "id": 102,
+  "slug": "102-tenant-applications-and-screening",
+  "group": "099",
+  "title": {
+    "en": "Tenant Applications and Screening",
+    "ua": "Заявки орендарів та перевірка кандидатів"
+  },
+  "en": {
+    "short": "Tenant screening evaluates whether an applicant can reasonably meet lease obligations using lawful, consistent and relevant criteria. A defensible process protects the owner while respecting applicants’ privacy and equal treatment.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Potential inputs include verified identity, stated income, reasonable affordability, rental references and legally permitted credit or tenancy history. Criteria should be published or consistently documented and assessed against actual rental obligations. Automated checks need accuracy review and a way to correct mistakes; prohibited discrimination rules vary by location."
+      },
+      {
+        "title": "How to apply",
+        "text": "Use the same application form and decision rules for comparable applicants. Ask only for necessary information, verify documents through authorized methods, obtain consent where required, limit retention and restrict staff access. Record objective reasons for acceptance or rejection, and provide required notices or appeals under local law."
+      },
+      {
+        "title": "Practical example",
+        "text": "An applicant has verified monthly income of €2,100 and rent would be €650, about 31% of income. This ratio is one affordability signal, not an automatic legal rule; debts, household circumstances and local protections also matter."
+      },
+      {
+        "title": "Limits",
+        "text": "No screening method predicts behavior reliably. Credit files and automated matching can contain errors, and overly broad criminal-history rules may be unlawful or discriminatory. US fair-housing guidance is an example, not a global mandate."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Перевірка кандидата допомагає оцінити здатність виконувати договір оренди за законними, послідовними й доречними критеріями. Процес має водночас захищати власника, приватність людини та рівне ставлення.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Можна перевіряти особу, підтверджений дохід, спроможність платити, рекомендації та дозволені законом відомості про орендну чи кредитну історію. Критерії слід застосовувати однаково до співставних заявників. Автоматичні перевірки потребують контролю помилок і способу їх виправлення; антидискримінаційні норми різні в кожній країні."
+      },
+      {
+        "title": "Як застосовувати",
+        "text": "Використовуйте спільну форму заявки та письмові правила рішення. Збирайте тільки потрібні дані, перевіряйте їх законно, отримуйте необхідні згоди, обмежуйте строки зберігання й доступ співробітників. Фіксуйте об’єктивні причини відмови та надавайте повідомлення, якщо цього вимагає закон."
+      },
+      {
+        "title": "Приклад",
+        "text": "Кандидат має підтверджений дохід €2 100, а оренда коштує €650, тобто близько 31% доходу. Це лише один показник, а не універсальна юридична межа; важливі також борги, обставини домогосподарства й захищені права."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Жодна перевірка не гарантує поведінку орендаря. Кредитні дані та автоматичний пошук помиляються, а надто широкі обмеження можуть бути дискримінаційними. Настанови США — приклад, не правило для всіх країн."
+      }
+    ]
+  },
+  "references": [
+    "https://www.iremlearning.org/local/catalog/view/product.php?productid=17",
+    "https://www.hud.gov/sites/dfiles/FHEO/documents/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf"
+  ]
+}

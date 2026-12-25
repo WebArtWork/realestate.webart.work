@@ -1,0 +1,62 @@
+{
+  "_id": "",
+  "name": "Real Estate",
+  "title": "Real Estate | Learn Property, Investment and Development",
+  "description": "Learn property, investment and development through 283 English and Ukrainian theories, with short explanations, detailed lessons and source links.",
+  "image": "https://realestate.webart.work/seo/realestate.jpg",
+  "siteUrl": "https://realestate.webart.work",
+  "defaultSeo": {
+    "title": "Real Estate | Learn Property, Investment and Development",
+    "description": "Learn property, investment and development through 283 English and Ukrainian theories, with short explanations, detailed lessons and source links.",
+    "image": "/seo/realestate.jpg",
+    "author": "Real Estate"
+  },
+  "pageSeo": {
+    "/": {
+      "title": "Real Estate | Learn Property, Investment and Development",
+      "description": "Learn property, investment and development through 283 English and Ukrainian theories, with short explanations, detailed lessons and source links.",
+      "image": "/seo/realestate.jpg"
+    },
+    "/theories": {
+      "title": "Real Estate theories",
+      "description": "Browse 283 bilingual Real Estate theories in 12 topics: property, brokerage, investment, valuation, management, development, architecture, construction, law, commercial property, markets and marketing.",
+      "image": "/seo/realestate.jpg"
+    },
+    "/practices": {
+      "title": "Real estate practice",
+      "description": "Discover the planned property decision exercises, negotiation scenarios and learning challenges.",
+      "image": "/seo/realestate.jpg"
+    },
+    "/simulator": {
+      "title": "Virtual real estate simulator",
+      "description": "Explore the plan for a simulator connecting property selection, investment, rental management, renovations and development.",
+      "image": "/seo/realestate.jpg"
+    },
+    "/tools": {
+      "title": "Real estate learning tools",
+      "description": "Planned valuation calculators, mortgage simulations, market maps, contract reviews, floor plans and portfolio tools.",
+      "image": "/seo/realestate.jpg"
+    },
+    "/about": {
+      "title": "About Real Estate",
+      "description": "A property learning platform for aspiring agents, investors, managers, developers and students.",
+      "image": "/seo/realestate.jpg"
+    },
+    "/privacy": {
+      "title": "Privacy",
+      "description": "How Real Estate handles accounts and preferences.",
+      "image": "/seo/realestate.jpg"
+    },
+    "/licenses": {
+      "title": "Licenses and credits",
+      "description": "Software, design and image credits for the Real Estate learning platform.",
+      "image": "/seo/realestate.jpg"
+    },
+    "/glossary": {
+      "title": "Property glossary",
+      "description": "A planned glossary of property, investment and development terms for the Real Estate learning platform.",
+      "image": "/seo/realestate.jpg"
+    }
+  },
+  "logo": "/logo.png"
+}

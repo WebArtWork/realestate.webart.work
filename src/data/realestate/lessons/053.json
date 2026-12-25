@@ -1,0 +1,55 @@
+{
+  "id": 53,
+  "slug": "053-gross-rental-income-and-effective-gross-income",
+  "group": "044",
+  "title": {
+    "en": "Gross Rental Income and Effective Gross Income",
+    "ua": "Валовий потенційний та ефективний дохід від оренди"
+  },
+  "en": {
+    "short": "Potential gross income represents the rent a property could earn at full occupancy under stated assumptions. Effective gross income adjusts for vacancy and nonpayment and adds other operating income.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Potential gross rental income often starts with the rent roll or market rent for all rentable units at 100% occupancy. Effective gross income (EGI) = potential gross income − vacancy and credit loss + other property income, with concessions treated consistently in the model. Other income might include parking, storage or laundry. Collections and contractual rent should not be confused."
+      },
+      {
+        "title": "How to apply",
+        "text": "Verify leased space, rent commencement dates, free-rent periods, arrears, deposits and parking income. Convert all assumptions to the same annual basis and disclose whether rent figures include taxes or service charges. Build a bridge from potential to effective income before subtracting operating expenses."
+      },
+      {
+        "title": "Practical example",
+        "text": "Ten flats could each rent for €600 monthly, so potential annual rental income is €72,000. At an estimated 5% vacancy and collection loss, and with €2,000 annual parking income, EGI is €72,000 − €3,600 + €2,000 = €70,400."
+      },
+      {
+        "title": "Limits",
+        "text": "Market rent is an estimate; some units may be legally rent-controlled or unlettable. Concessions, reimbursements and vacancy treatment vary, so model definitions must be explicit."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Потенційний валовий дохід показує, скільки оренди міг би приносити об’єкт за повної зайнятості. Ефективний валовий дохід враховує простої, неплатежі та додаткові надходження.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Потенційний орендний дохід зазвичай розраховують за договорами або ринковими ставками для всіх придатних до оренди площ за 100% заповненості. Ефективний валовий дохід (EGI) = потенційний дохід − втрати від вакантності й неплатежів + інші доходи. Пільгові періоди й знижки треба враховувати послідовно. Додаткові надходження можуть включати паркування, комори чи пральню."
+      },
+      {
+        "title": "Як застосовувати",
+        "text": "Перевірте орендний реєстр, дати початку платежів, безоплатні періоди, заборгованість і додаткові послуги. Приведіть усе до річного періоду та зазначте, чи включено податки або експлуатаційні платежі. Спершу переходьте від потенційного доходу до EGI, а вже потім віднімайте операційні витрати."
+      },
+      {
+        "title": "Приклад",
+        "text": "Десять квартир можуть здаватися по €600 щомісяця: потенційний дохід — €72 000 на рік. За втрат 5% і додаткових €2 000 від паркування EGI = €72 000 − €3 600 + €2 000 = €70 400."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Ринкова оренда — прогноз, а фактичні ставки можуть обмежуватися законом або станом житла. Знижки, компенсації витрат і простої потрібно визначати в моделі однаково."
+      }
+    ]
+  },
+  "references": [
+    "https://www.ccim.com/education/courses/ci-101-financial-analysis-commercial-investment-real-estate",
+    "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/real-estate-standards/property-agency-and-management"
+  ]
+}

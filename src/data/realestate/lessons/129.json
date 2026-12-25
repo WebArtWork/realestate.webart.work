@@ -1,0 +1,55 @@
+{
+  "id": 129,
+  "slug": "129-development-rights-and-planning-constraints",
+  "group": "123",
+  "title": {
+    "en": "Development Rights and Planning Constraints",
+    "ua": "Права на забудову та містобудівні обмеження"
+  },
+  "en": {
+    "short": "Development rights define what uses and forms of construction may be permitted on a parcel. Constraints such as setbacks, height, heritage protection or infrastructure obligations can materially change a project before design begins.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Relevant controls can include permitted uses, maximum height, setbacks, lot coverage, floor-area limits, parking, loading, open space, protected views, heritage restrictions, environmental buffers and public access. Some development is allowed as of right if requirements are met; other proposals need discretionary decisions, variances or plan changes. Approval is separate from land ownership."
+      },
+      {
+        "title": "How to apply",
+        "text": "Obtain official zoning maps, land-use designations and applicable development plans; confirm interpretations with the relevant authority and planning professional. Overlay the constraints on a surveyed site and produce at least two test-fit schemes. Identify approvals that are uncertain, their expected costs and plausible decision timelines."
+      },
+      {
+        "title": "Practical example",
+        "text": "A developer proposes a five-storey building, but a 12-metre height limit permits only three or four workable levels. The revised rentable area reduces forecast revenue; an exception request might be possible but should not be assumed in the base financial case."
+      },
+      {
+        "title": "Limits",
+        "text": "Planning maps, guidance and policies can change. Public support does not replace formal approval, and preliminary conversations may be nonbinding. Jurisdiction-specific permits must be verified locally rather than inferred from international examples."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Права на забудову визначають можливі види використання та параметри будівництва на ділянці. Відступи, висотність, охоронні зони й інфраструктурні вимоги можуть змінити проєкт ще до початку проєктування.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Містобудівні правила можуть визначати цільове призначення, висоту, відступи від меж, відсоток забудови, паркування, озеленення, охоронні зони й умови доступу. Одні проєкти відповідають правилам без винятків, інші потребують окремих погоджень чи змін документації. Власність на землю сама по собі не дає права на будь-яке будівництво."
+      },
+      {
+        "title": "Як діяти",
+        "text": "Отримайте чинні офіційні плани й обмеження, перевірте їх тлумачення з фахівцем та органом влади. Нанесіть правила на геодезичну основу і змоделюйте щонайменше два допустимі варіанти. Невизначені дозволи врахуйте як окремий ризик."
+      },
+      {
+        "title": "Приклад",
+        "text": "Запланували п’ятиповерхову будівлю, але висотне обмеження 12 м допускає лише три-чотири повноцінні рівні. Менша площа знижує прогнозний дохід. Можливість винятку не варто закладати в базовий сценарій."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Карти та правила змінюються, а попередні консультації не завжди юридично зобов’язують орган влади. Реальні дозволи перевіряються в конкретній юрисдикції."
+      }
+    ]
+  },
+  "references": [
+    "https://learning.uli.org/courses/foundations-of-the-development-process",
+    "https://knowledge.uli.org/-/media/files/research-reports/2025/development-for-nondevelopers.pdf"
+  ]
+}

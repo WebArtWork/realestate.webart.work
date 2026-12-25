@@ -1,0 +1,851 @@
+[
+  {
+    "slug": "001-introduction-to-the-real-estate-industry"
+  },
+  {
+    "slug": "002-land-buildings-improvements-and-fixtures"
+  },
+  {
+    "slug": "003-residential-property-types"
+  },
+  {
+    "slug": "004-commercial-and-industrial-property-types"
+  },
+  {
+    "slug": "005-agricultural-and-rural-properties"
+  },
+  {
+    "slug": "006-special-purpose-properties"
+  },
+  {
+    "slug": "007-real-property-vs-personal-property"
+  },
+  {
+    "slug": "008-property-ownership-structures"
+  },
+  {
+    "slug": "009-freehold-leasehold-and-other-tenure-systems"
+  },
+  {
+    "slug": "010-co-ownership-and-condominium-structures"
+  },
+  {
+    "slug": "011-land-parcels-and-cadastral-systems"
+  },
+  {
+    "slug": "012-land-surveying-and-property-boundaries"
+  },
+  {
+    "slug": "013-property-measurement-and-area-standards"
+  },
+  {
+    "slug": "014-property-identification-and-public-records"
+  },
+  {
+    "slug": "015-location-accessibility-and-amenities"
+  },
+  {
+    "slug": "016-buildings-and-their-life-cycles"
+  },
+  {
+    "slug": "017-property-condition-and-physical-defects"
+  },
+  {
+    "slug": "018-property-infrastructure-and-utilities"
+  },
+  {
+    "slug": "019-real-estate-transaction-life-cycle"
+  },
+  {
+    "slug": "020-property-hazards-insurance-and-risk-basics"
+  },
+  {
+    "slug": "021-real-estate-brokerage-business-models"
+  },
+  {
+    "slug": "022-agency-relationships-and-fiduciary-duties"
+  },
+  {
+    "slug": "023-client-prospecting-and-qualification"
+  },
+  {
+    "slug": "024-buyer-needs-assessment"
+  },
+  {
+    "slug": "025-seller-needs-assessment"
+  },
+  {
+    "slug": "026-comparative-market-analysis-for-listing-prices"
+  },
+  {
+    "slug": "027-listing-and-representation-agreements"
+  },
+  {
+    "slug": "028-preparing-properties-for-sale"
+  },
+  {
+    "slug": "029-property-search-and-buyer-matching"
+  },
+  {
+    "slug": "030-property-showings-and-open-houses"
+  },
+  {
+    "slug": "031-buyer-affordability-and-mortgage-preapproval"
+  },
+  {
+    "slug": "032-purchase-offers-and-offer-evaluation"
+  },
+  {
+    "slug": "033-counteroffers-and-negotiation-sequences"
+  },
+  {
+    "slug": "034-negotiation-strategies-and-batna"
+  },
+  {
+    "slug": "035-handling-objections-and-concessions"
+  },
+  {
+    "slug": "036-contract-contingencies-and-conditions"
+  },
+  {
+    "slug": "037-earnest-money-and-transaction-deposits"
+  },
+  {
+    "slug": "038-property-inspection-and-appraisal-coordination"
+  },
+  {
+    "slug": "039-coordination-with-lenders-and-closing-professionals"
+  },
+  {
+    "slug": "040-closing-procedures-and-transaction-costs"
+  },
+  {
+    "slug": "041-property-handover-and-post-sale-support"
+  },
+  {
+    "slug": "042-rental-brokerage-and-tenant-representation"
+  },
+  {
+    "slug": "043-agent-ethics-conflicts-of-interest-and-client-confidentiality"
+  },
+  {
+    "slug": "044-real-estate-investment-objectives-and-strategies"
+  },
+  {
+    "slug": "045-investment-risk-return-and-liquidity"
+  },
+  {
+    "slug": "046-time-value-of-money"
+  },
+  {
+    "slug": "047-real-estate-investment-underwriting"
+  },
+  {
+    "slug": "048-acquisition-costs-and-initial-equity"
+  },
+  {
+    "slug": "049-mortgage-types-and-financing-options"
+  },
+  {
+    "slug": "050-loan-amortization-and-repayment-schedules"
+  },
+  {
+    "slug": "051-fixed-variable-and-refinancing-interest-rates"
+  },
+  {
+    "slug": "052-ltv-dti-and-debt-service-coverage-ratios"
+  },
+  {
+    "slug": "053-gross-rental-income-and-effective-gross-income"
+  },
+  {
+    "slug": "054-vacancy-concessions-and-credit-losses"
+  },
+  {
+    "slug": "055-operating-expenses-and-net-operating-income"
+  },
+  {
+    "slug": "056-capital-expenditures-and-replacement-reserves"
+  },
+  {
+    "slug": "057-levered-and-unlevered-cash-flow"
+  },
+  {
+    "slug": "058-gross-and-net-rental-yield"
+  },
+  {
+    "slug": "059-capitalization-rates-in-investment-analysis"
+  },
+  {
+    "slug": "060-cash-on-cash-return"
+  },
+  {
+    "slug": "061-return-on-investment-and-internal-rate-of-return"
+  },
+  {
+    "slug": "062-net-present-value-and-discount-rates"
+  },
+  {
+    "slug": "063-financial-leverage-and-equity-growth"
+  },
+  {
+    "slug": "064-investment-taxation-and-depreciation"
+  },
+  {
+    "slug": "065-buy-to-let-and-long-term-rental-strategies"
+  },
+  {
+    "slug": "066-fix-and-flip-investment-strategy"
+  },
+  {
+    "slug": "067-brrrr-real-estate-investment-strategy"
+  },
+  {
+    "slug": "068-short-term-rental-investment-models"
+  },
+  {
+    "slug": "069-portfolio-diversification-and-asset-allocation"
+  },
+  {
+    "slug": "070-investment-sensitivity-and-stress-testing"
+  },
+  {
+    "slug": "071-interest-rate-inflation-and-currency-risk"
+  },
+  {
+    "slug": "072-investment-exit-strategies-and-selling-costs"
+  },
+  {
+    "slug": "073-investment-due-diligence-and-risk-controls"
+  },
+  {
+    "slug": "074-purposes-and-bases-of-property-value"
+  },
+  {
+    "slug": "075-valuation-scope-ethics-and-independence"
+  },
+  {
+    "slug": "076-principles-of-substitution-anticipation-and-contribution"
+  },
+  {
+    "slug": "077-valuation-data-collection-and-verification"
+  },
+  {
+    "slug": "078-property-inspection-for-valuation"
+  },
+  {
+    "slug": "079-comparable-property-selection"
+  },
+  {
+    "slug": "080-sales-comparison-valuation-approach"
+  },
+  {
+    "slug": "081-comparable-sales-adjustments"
+  },
+  {
+    "slug": "082-unit-price-and-area-based-valuation"
+  },
+  {
+    "slug": "083-highest-and-best-use-analysis"
+  },
+  {
+    "slug": "084-income-approach-to-property-valuation"
+  },
+  {
+    "slug": "085-gross-rent-multiplier-method"
+  },
+  {
+    "slug": "086-direct-capitalization-method"
+  },
+  {
+    "slug": "087-stabilized-net-operating-income-for-valuation"
+  },
+  {
+    "slug": "088-discounted-cash-flow-valuation"
+  },
+  {
+    "slug": "089-terminal-values-and-reversion-assumptions"
+  },
+  {
+    "slug": "090-cost-approach-to-property-valuation"
+  },
+  {
+    "slug": "091-replacement-and-reproduction-costs"
+  },
+  {
+    "slug": "092-physical-functional-and-external-depreciation"
+  },
+  {
+    "slug": "093-residual-land-valuation"
+  },
+  {
+    "slug": "094-land-sales-extraction-and-allocation-methods"
+  },
+  {
+    "slug": "095-development-property-appraisal"
+  },
+  {
+    "slug": "096-specialized-and-unusual-property-valuation"
+  },
+  {
+    "slug": "097-automated-valuation-models-and-statistical-methods"
+  },
+  {
+    "slug": "098-valuation-reconciliation-uncertainty-and-reporting"
+  },
+  {
+    "slug": "099-property-asset-and-facilities-management-roles"
+  },
+  {
+    "slug": "100-property-management-agreements-and-owner-responsibilities"
+  },
+  {
+    "slug": "101-property-onboarding-and-operational-audits"
+  },
+  {
+    "slug": "102-tenant-applications-and-screening"
+  },
+  {
+    "slug": "103-lease-administration-and-recordkeeping"
+  },
+  {
+    "slug": "104-rent-setting-reviews-and-renewals"
+  },
+  {
+    "slug": "105-move-in-procedures-and-security-deposits"
+  },
+  {
+    "slug": "106-rent-collection-and-arrears-management"
+  },
+  {
+    "slug": "107-late-payments-complaints-and-tenant-disputes"
+  },
+  {
+    "slug": "108-tenant-communication-and-service-standards"
+  },
+  {
+    "slug": "109-tenant-retention-turnover-and-vacancy-management"
+  },
+  {
+    "slug": "110-routine-property-inspections"
+  },
+  {
+    "slug": "111-preventive-maintenance-planning"
+  },
+  {
+    "slug": "112-corrective-maintenance-and-work-orders"
+  },
+  {
+    "slug": "113-long-term-maintenance-and-capital-planning"
+  },
+  {
+    "slug": "114-contractor-procurement-and-vendor-performance"
+  },
+  {
+    "slug": "115-utility-metering-and-expense-allocation"
+  },
+  {
+    "slug": "116-energy-water-and-operational-efficiency"
+  },
+  {
+    "slug": "117-building-safety-and-compliance-inspections"
+  },
+  {
+    "slug": "118-incident-response-and-emergency-planning"
+  },
+  {
+    "slug": "119-property-insurance-and-claims-handling"
+  },
+  {
+    "slug": "120-property-operating-budgets-and-forecasts"
+  },
+  {
+    "slug": "121-property-accounting-and-financial-reporting"
+  },
+  {
+    "slug": "122-property-management-software-and-performance-kpis"
+  },
+  {
+    "slug": "123-real-estate-development-roles-and-life-cycle"
+  },
+  {
+    "slug": "124-development-strategy-and-product-market-fit"
+  },
+  {
+    "slug": "125-site-identification-and-location-selection"
+  },
+  {
+    "slug": "126-land-acquisition-options-and-site-control"
+  },
+  {
+    "slug": "127-development-site-due-diligence"
+  },
+  {
+    "slug": "128-geotechnical-and-environmental-site-assessments"
+  },
+  {
+    "slug": "129-development-rights-and-planning-constraints"
+  },
+  {
+    "slug": "130-building-density-and-development-capacity"
+  },
+  {
+    "slug": "131-site-yield-building-massing-and-layout"
+  },
+  {
+    "slug": "132-market-feasibility-and-absorption-studies"
+  },
+  {
+    "slug": "133-concept-development-and-project-briefs"
+  },
+  {
+    "slug": "134-stakeholder-and-community-engagement"
+  },
+  {
+    "slug": "135-entitlements-permits-and-planning-approvals"
+  },
+  {
+    "slug": "136-master-planning-and-infrastructure-requirements"
+  },
+  {
+    "slug": "137-development-cost-estimation-and-budgets"
+  },
+  {
+    "slug": "138-hard-costs-soft-costs-and-contingencies"
+  },
+  {
+    "slug": "139-development-pro-forma-and-return-analysis"
+  },
+  {
+    "slug": "140-feasibility-sensitivity-and-scenario-testing"
+  },
+  {
+    "slug": "141-development-financing-and-capital-stacks"
+  },
+  {
+    "slug": "142-construction-loans-and-draw-schedules"
+  },
+  {
+    "slug": "143-joint-ventures-and-development-profit-sharing"
+  },
+  {
+    "slug": "144-development-procurement-and-delivery-models"
+  },
+  {
+    "slug": "145-design-coordination-and-value-engineering"
+  },
+  {
+    "slug": "146-development-project-monitoring-and-governance"
+  },
+  {
+    "slug": "147-affordable-housing-and-inclusionary-development"
+  },
+  {
+    "slug": "148-pre-sales-pre-leasing-and-market-absorption"
+  },
+  {
+    "slug": "149-development-completion-and-asset-handover"
+  },
+  {
+    "slug": "150-development-exit-stabilization-and-refinancing"
+  },
+  {
+    "slug": "151-architectural-design-process-and-constraints"
+  },
+  {
+    "slug": "152-site-context-orientation-and-climate"
+  },
+  {
+    "slug": "153-building-typologies-and-functional-relationships"
+  },
+  {
+    "slug": "154-space-programming-and-room-requirements"
+  },
+  {
+    "slug": "155-spatial-zoning-adjacency-and-circulation"
+  },
+  {
+    "slug": "156-human-dimensions-and-ergonomics"
+  },
+  {
+    "slug": "157-universal-design-and-accessibility"
+  },
+  {
+    "slug": "158-floor-plan-symbols-scale-and-drawings"
+  },
+  {
+    "slug": "159-residential-floor-plan-design"
+  },
+  {
+    "slug": "160-commercial-space-planning"
+  },
+  {
+    "slug": "161-stairs-elevators-and-vertical-circulation"
+  },
+  {
+    "slug": "162-structural-grids-and-load-bearing-layouts"
+  },
+  {
+    "slug": "163-building-form-envelope-and-facades"
+  },
+  {
+    "slug": "164-natural-lighting-windows-and-shading"
+  },
+  {
+    "slug": "165-ventilation-and-thermal-comfort"
+  },
+  {
+    "slug": "166-mechanical-electrical-and-plumbing-space-planning"
+  },
+  {
+    "slug": "167-fire-safety-and-emergency-egress-design"
+  },
+  {
+    "slug": "168-building-information-modeling-and-digital-floor-plans"
+  },
+  {
+    "slug": "169-sustainable-design-and-adaptive-reuse"
+  },
+  {
+    "slug": "170-construction-project-phases-and-management"
+  },
+  {
+    "slug": "171-site-preparation-and-earthworks"
+  },
+  {
+    "slug": "172-ground-conditions-and-soil-properties"
+  },
+  {
+    "slug": "173-foundation-types-and-construction"
+  },
+  {
+    "slug": "174-concrete-steel-and-timber-structural-systems"
+  },
+  {
+    "slug": "175-masonry-walls-and-internal-partitions"
+  },
+  {
+    "slug": "176-roof-construction-and-waterproofing"
+  },
+  {
+    "slug": "177-building-insulation-and-moisture-protection"
+  },
+  {
+    "slug": "178-windows-doors-and-glazing-systems"
+  },
+  {
+    "slug": "179-mechanical-electrical-and-plumbing-installation"
+  },
+  {
+    "slug": "180-building-controls-and-automation-systems"
+  },
+  {
+    "slug": "181-interior-finishes-and-fit-out-works"
+  },
+  {
+    "slug": "182-building-material-selection-and-specifications"
+  },
+  {
+    "slug": "183-quantity-takeoff-and-bills-of-quantities"
+  },
+  {
+    "slug": "184-construction-cost-estimation-and-unit-rates"
+  },
+  {
+    "slug": "185-contractor-procurement-and-construction-contracts"
+  },
+  {
+    "slug": "186-work-breakdown-structures-gantt-charts-and-critical-path"
+  },
+  {
+    "slug": "187-labor-equipment-and-site-logistics"
+  },
+  {
+    "slug": "188-construction-site-health-and-safety"
+  },
+  {
+    "slug": "189-construction-quality-assurance-and-inspections"
+  },
+  {
+    "slug": "190-change-orders-and-contract-claims"
+  },
+  {
+    "slug": "191-construction-progress-payments-and-cost-control"
+  },
+  {
+    "slug": "192-construction-delays-risk-and-contingencies"
+  },
+  {
+    "slug": "193-building-commissioning-defects-and-warranties"
+  },
+  {
+    "slug": "194-real-property-rights-and-the-bundle-of-rights"
+  },
+  {
+    "slug": "195-title-registration-and-ownership-verification"
+  },
+  {
+    "slug": "196-deeds-conveyancing-and-property-transfers"
+  },
+  {
+    "slug": "197-easements-servitudes-and-encroachments"
+  },
+  {
+    "slug": "198-restrictive-covenants-liens-and-encumbrances"
+  },
+  {
+    "slug": "199-purchase-and-sale-contract-essentials"
+  },
+  {
+    "slug": "200-mortgage-security-and-property-finance-law"
+  },
+  {
+    "slug": "201-consumer-protection-and-seller-disclosures"
+  },
+  {
+    "slug": "202-landlord-and-tenant-legal-obligations"
+  },
+  {
+    "slug": "203-security-deposits-evictions-and-tenancy-disputes"
+  },
+  {
+    "slug": "204-co-ownership-condominium-and-association-law"
+  },
+  {
+    "slug": "205-zoning-and-land-use-regulations"
+  },
+  {
+    "slug": "206-building-permits-and-construction-codes"
+  },
+  {
+    "slug": "207-environmental-regulations-and-contaminated-land"
+  },
+  {
+    "slug": "208-heritage-protection-and-restricted-properties"
+  },
+  {
+    "slug": "209-property-taxes-and-transaction-taxation"
+  },
+  {
+    "slug": "210-inheritance-gifts-and-marital-property-rights"
+  },
+  {
+    "slug": "211-mortgage-default-foreclosure-and-insolvency"
+  },
+  {
+    "slug": "212-property-liability-and-insurance-law"
+  },
+  {
+    "slug": "213-agency-law-fiduciary-duties-and-data-protection"
+  },
+  {
+    "slug": "214-fair-housing-and-anti-discrimination-law"
+  },
+  {
+    "slug": "215-anti-money-laundering-and-know-your-customer-rules"
+  },
+  {
+    "slug": "216-real-estate-licensing-and-professional-regulation"
+  },
+  {
+    "slug": "217-legal-due-diligence-and-red-flag-reports"
+  },
+  {
+    "slug": "218-commercial-real-estate-asset-classes"
+  },
+  {
+    "slug": "219-office-real-estate-economics"
+  },
+  {
+    "slug": "220-retail-property-and-shopping-center-economics"
+  },
+  {
+    "slug": "221-industrial-and-logistics-property-economics"
+  },
+  {
+    "slug": "222-multifamily-residential-investments"
+  },
+  {
+    "slug": "223-hotels-and-hospitality-real-estate"
+  },
+  {
+    "slug": "224-mixed-use-commercial-developments"
+  },
+  {
+    "slug": "225-healthcare-education-and-data-center-properties"
+  },
+  {
+    "slug": "226-agricultural-and-other-specialized-investment-assets"
+  },
+  {
+    "slug": "227-gross-net-and-triple-net-commercial-leases"
+  },
+  {
+    "slug": "228-rentable-area-usable-area-and-rent-calculation"
+  },
+  {
+    "slug": "229-commercial-rent-escalations-and-indexation"
+  },
+  {
+    "slug": "230-tenant-improvements-and-leasing-allowances"
+  },
+  {
+    "slug": "231-leasing-incentives-and-commercial-commissions"
+  },
+  {
+    "slug": "232-commercial-rent-rolls-and-lease-abstracts"
+  },
+  {
+    "slug": "233-occupancy-absorption-and-tenant-retention"
+  },
+  {
+    "slug": "234-common-area-maintenance-and-expense-recoveries"
+  },
+  {
+    "slug": "235-tenant-creditworthiness-and-concentration-risk"
+  },
+  {
+    "slug": "236-weighted-average-lease-term-and-lease-expiry-analysis"
+  },
+  {
+    "slug": "237-commercial-lease-negotiation-and-deal-structuring"
+  },
+  {
+    "slug": "238-commercial-property-repositioning-and-adaptive-reuse"
+  },
+  {
+    "slug": "239-corporate-real-estate-and-workspace-strategy"
+  },
+  {
+    "slug": "240-real-estate-investment-trusts-and-property-funds"
+  },
+  {
+    "slug": "241-real-estate-markets-and-submarkets"
+  },
+  {
+    "slug": "242-geographic-market-boundaries-and-trade-areas"
+  },
+  {
+    "slug": "243-real-estate-market-cycles"
+  },
+  {
+    "slug": "244-employment-and-economic-demand-drivers"
+  },
+  {
+    "slug": "245-population-demographics-and-household-formation"
+  },
+  {
+    "slug": "246-housing-affordability-and-income-analysis"
+  },
+  {
+    "slug": "247-property-supply-and-inventory-analysis"
+  },
+  {
+    "slug": "248-development-pipelines-and-future-supply"
+  },
+  {
+    "slug": "249-zoning-capacity-and-land-availability-analysis"
+  },
+  {
+    "slug": "250-vacancy-rates-and-net-absorption"
+  },
+  {
+    "slug": "251-rental-price-trends-and-market-rent-analysis"
+  },
+  {
+    "slug": "252-transaction-volume-and-market-liquidity"
+  },
+  {
+    "slug": "253-days-on-market-and-months-of-supply"
+  },
+  {
+    "slug": "254-property-price-indices-and-median-prices"
+  },
+  {
+    "slug": "255-interest-rates-inflation-and-exchange-rate-effects"
+  },
+  {
+    "slug": "256-migration-and-population-mobility"
+  },
+  {
+    "slug": "257-transportation-infrastructure-and-walkability"
+  },
+  {
+    "slug": "258-geographic-information-systems-for-real-estate"
+  },
+  {
+    "slug": "259-neighborhood-segmentation-and-spatial-comparisons"
+  },
+  {
+    "slug": "260-location-scoring-and-property-heatmaps"
+  },
+  {
+    "slug": "261-competitive-property-supply-and-market-positioning"
+  },
+  {
+    "slug": "262-climate-flood-and-environmental-risk-mapping"
+  },
+  {
+    "slug": "263-market-forecasting-and-scenario-modeling"
+  },
+  {
+    "slug": "264-real-estate-data-quality-bias-and-limitations"
+  },
+  {
+    "slug": "265-market-research-reports-and-analytical-dashboards"
+  },
+  {
+    "slug": "266-real-estate-marketing-strategy-and-positioning"
+  },
+  {
+    "slug": "267-target-audiences-and-buyer-personas"
+  },
+  {
+    "slug": "268-property-value-propositions-and-marketing-messages"
+  },
+  {
+    "slug": "269-property-listing-copywriting"
+  },
+  {
+    "slug": "270-property-photography-styling-and-home-staging"
+  },
+  {
+    "slug": "271-video-marketing-floor-plans-and-virtual-tours"
+  },
+  {
+    "slug": "272-real-estate-portals-and-listing-syndication"
+  },
+  {
+    "slug": "273-real-estate-websites-and-local-seo"
+  },
+  {
+    "slug": "274-digital-advertising-and-audience-targeting"
+  },
+  {
+    "slug": "275-social-media-and-content-marketing"
+  },
+  {
+    "slug": "276-offline-advertising-and-property-marketing-events"
+  },
+  {
+    "slug": "277-landing-pages-and-lead-generation-funnels"
+  },
+  {
+    "slug": "278-real-estate-crm-and-sales-pipelines"
+  },
+  {
+    "slug": "279-lead-qualification-nurturing-and-automation"
+  },
+  {
+    "slug": "280-marketing-attribution-and-performance-metrics"
+  },
+  {
+    "slug": "281-conversion-rate-optimization-and-a-b-testing"
+  },
+  {
+    "slug": "282-marketing-budgets-and-campaign-roi"
+  },
+  {
+    "slug": "283-ethical-advertising-ai-media-and-representation"
+  }
+]

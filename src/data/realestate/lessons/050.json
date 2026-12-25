@@ -1,0 +1,56 @@
+{
+  "id": 50,
+  "slug": "050-loan-amortization-and-repayment-schedules",
+  "group": "044",
+  "title": {
+    "en": "Loan Amortization and Repayment Schedules",
+    "ua": "Амортизація кредиту та графіки погашення"
+  },
+  "en": {
+    "short": "Loan amortization describes how a debt is repaid over time through principal and interest payments. Understanding the schedule is essential for evaluating cash flow and the speed of equity accumulation.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "In a standard fully amortizing fixed-rate loan, the scheduled payment is often constant while interest is calculated on the outstanding balance; early payments contain more interest and later payments repay more principal. An annuity payment can be modeled as A = P × r / [1 − (1+r)^−n], where P is principal, r the periodic interest rate and n the number of payments. Other products use different schedules."
+      },
+      {
+        "title": "How to apply",
+        "text": "Build an amortization table with period, opening principal, interest, principal repayment, payment and closing balance. Align payment frequency with rate conventions; include extra repayments, fees or rate changes separately. For investment calculations, treat principal repayment as financing cash outflow, not as an operating expense used in NOI."
+      },
+      {
+        "title": "Practical example",
+        "text": "On a €100,000 loan at 6% nominal annual interest with monthly compounding and 20 years of monthly payments, the monthly principal-and-interest payment is approximately €716.43. The first month’s interest is €500 and principal repayment about €216.43."
+      },
+      {
+        "title": "Limits",
+        "text": "Actual bank calculations can use different day-count rules, rate resets, insurance and fees. APR differs from the nominal interest rate; early payoff and penalties must be reviewed in the loan contract."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Амортизація кредиту показує, як протягом строку позики сплачуються відсотки й повертається основний борг. Графік потрібний для прогнозу грошового потоку та накопичення власного капіталу в об’єкті.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "За стандартним кредитом із повним погашенням і фіксованою ставкою платіж часто однаковий, а відсотки нараховують на залишок боргу. На початку більша частка платежу — відсотки, пізніше — тіло кредиту. Ануїтетний платіж можна розрахувати як A = P × r / [1 − (1+r)^−n], де P — сума позики, r — ставка за період, n — кількість платежів. Інші продукти мають інші графіки."
+      },
+      {
+        "title": "Як застосовувати",
+        "text": "Складіть таблицю з початковим боргом, відсотками, погашенням тіла, загальним платежем і кінцевим залишком для кожного місяця. Узгодьте періоди зі ставкою, окремо врахуйте дострокові платежі, комісії й перегляд ставки. Для інвестицій погашення тіла кредиту не включають до операційних витрат під час розрахунку NOI."
+      },
+      {
+        "title": "Приклад",
+        "text": "За позики €100 000 під 6% річних із щомісячним нарахуванням і строком 20 років платіж за тілом та відсотками становить приблизно €716,43. У перший місяць відсотки — €500, а зменшення боргу — близько €216,43."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Банки можуть застосовувати іншу методику підрахунку днів, змінні ставки, страхування й комісії. Повна річна вартість кредиту відрізняється від номінальної ставки; дострокове погашення слід перевіряти за договором."
+      }
+    ]
+  },
+  "references": [
+    "https://openstax.org/books/principles-finance-2e/pages/8-2-annuities",
+    "https://guide-selling.fanniemae.com/sel/b2-1/mortgage-eligibility",
+    "https://www.consumerfinance.gov/owning-a-home/closing-disclosure/"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": 64,
+  "slug": "064-investment-taxation-and-depreciation",
+  "group": "044",
+  "title": {
+    "en": "Investment Taxation and Depreciation",
+    "ua": "Оподаткування інвестицій та амортизація нерухомості"
+  },
+  "en": {
+    "short": "Tax rules change the after-tax profitability of owning, renting and selling real estate. Tax depreciation allocates eligible building costs across defined periods, even though it is not itself a cash payment.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Potential taxes include property tax, income tax on rent, transaction duties, capital gains tax and, in some systems, VAT or sales tax. Tax depreciation generally concerns depreciable improvements rather than land, with legal eligibility and schedules set locally. Accounting depreciation, tax depreciation and actual cash spent on repairs are distinct. The US IRS, for example, specifies cost basis and recovery rules for eligible rental buildings; these rules must not be assumed to apply elsewhere."
+      },
+      {
+        "title": "How to apply",
+        "text": "Identify tax residence, ownership vehicle, property use and location. Track purchase allocations between land and buildings, deductible costs, capital improvements, loan interest, depreciation and potential tax on sale. Prepare both before-tax and after-tax cash-flow scenarios and seek qualified local advice before filing or structuring transactions."
+      },
+      {
+        "title": "Practical example",
+        "text": "An investor pays €250,000 for a rented property, of which €50,000 is reasonably attributed to land and €200,000 to a building. In a jurisdiction permitting building depreciation, the eligible base may start from the building portion subject to legal adjustments; the €50,000 land allocation is not automatically depreciable."
+      },
+      {
+        "title": "Limits",
+        "text": "Rates, exemptions, loss offsets, depreciation periods and reporting deadlines differ significantly. Tax deductions do not guarantee tax refunds, and an aggressive allocation can be challenged by authorities."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Податки змінюють дохідність нерухомості після обов’язкових платежів державі. Податкова амортизація розподіляє допустиму вартість будівлі між періодами та не є фактичною грошовою виплатою.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Можуть застосовуватися податок на майно, на орендний дохід, платежі при переході права, податок на приріст капіталу, а іноді ПДВ. Амортизації зазвичай підлягають певні поліпшення, а не земля; дозволені строки встановлює конкретна правова система. Бухгалтерська амортизація, податкова амортизація та реальні витрати на ремонт — різні поняття. Наприклад, IRS у США має власні правила податкової бази та строків списання орендного житла, але вони не універсальні."
+      },
+      {
+        "title": "Як застосовувати",
+        "text": "Уточніть країну, статус власника, призначення об’єкта та форму володіння. Ведіть облік розподілу ціни між землею й будівлею, дозволених витрат, капітальних поліпшень, процентів, амортизації та можливого податку при продажу. Порівнюйте грошові потоки до й після податків та консультуйтеся з місцевим фахівцем."
+      },
+      {
+        "title": "Приклад",
+        "text": "Інвестор придбав орендний об’єкт за €250 000: €50 000 припадає на землю, €200 000 — на будівлю. Там, де дозволена амортизація будівель, базою може бути відповідна частина з урахуванням законодавчих коригувань; землю не можна автоматично включати до амортизації."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Ставки, пільги, правила врахування збитків, строки амортизації та звітність суттєво різняться. Податкове вирахування не гарантує повернення коштів, а необґрунтований розподіл вартості можуть оскаржити."
+      }
+    ]
+  },
+  "references": [
+    "https://www.irs.gov/publications/p527",
+    "https://www.ccim.com/education/courses/ci-101-financial-analysis-commercial-investment-real-estate"
+  ]
+}

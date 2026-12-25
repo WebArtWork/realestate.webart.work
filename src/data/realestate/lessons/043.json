@@ -1,0 +1,56 @@
+{
+  "id": 43,
+  "slug": "043-agent-ethics-conflicts-of-interest-and-client-confidentiality",
+  "group": "021",
+  "title": {
+    "en": "Agent Ethics, Conflicts of Interest and Client Confidentiality",
+    "ua": "Етика агента, конфлікти інтересів і конфіденційність клієнта"
+  },
+  "en": {
+    "short": "Professional agency requires honesty, fair dealing and protection of confidential client information. Conflicts of interest must be identified and appropriately managed rather than hidden.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "An agent may face competing duties when representing multiple clients, receiving referral fees or owning an interest in a property. Confidential information can include negotiating limits, health or family details, finances and non-public commercial plans. Ethical practice distinguishes advocating a client’s lawful interests from deceiving another party or concealing material facts that must be disclosed."
+      },
+      {
+        "title": "How to apply",
+        "text": "Check for conflicts before accepting work and when circumstances change. Explain scope, fee arrangements and who is represented; seek legally valid consent where appropriate, or decline the appointment when impartial service is impossible. Restrict CRM access, obtain lawful grounds for collecting data and avoid sharing private negotiations without authorization."
+      },
+      {
+        "title": "Practical example",
+        "text": "An agent lists a house and learns that their sibling wants to buy it. The personal connection should be disclosed and managed before offers are handled; the agent must not secretly advantage the sibling or leak the seller’s minimum price."
+      },
+      {
+        "title": "Limits",
+        "text": "Duties depend on law, agency agreement and professional membership. Consent alone does not always resolve a conflict, and confidentiality does not authorize a failure to make legally required disclosures."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Професійна робота агента ґрунтується на чесності, справедливому ставленні та захисті даних клієнта. Конфлікти інтересів потрібно виявляти й належно врегульовувати, а не приховувати.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Проблеми виникають, коли агент одночасно працює на кількох клієнтів, отримує сторонню винагороду або має власну зацікавленість в об’єкті. Конфіденційними можуть бути межа ціни, особисті обставини, фінанси та непублічні плани. Відстоювати законні інтереси клієнта не означає обманювати іншу сторону чи приховувати обов’язкові до розкриття факти."
+      },
+      {
+        "title": "Як застосовувати",
+        "text": "Перевіряйте конфлікти до початку роботи й після змін обставин. Роз’яснюйте обсяг послуг, оплату та сторону представництва; за можливості отримуйте належну згоду або відмовляйтеся від доручення. Обмежуйте доступ до CRM, збирайте дані на законних підставах і не розкривайте приватні деталі переговорів без дозволу."
+      },
+      {
+        "title": "Приклад",
+        "text": "Агент продає будинок, і його родич хоче його придбати. Особистий зв’язок слід розкрити й врегулювати до розгляду пропозицій. Не можна таємно давати родичеві перевагу або передавати мінімальну ціну продавця."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Конкретні обов’язки залежать від права, договору та професійних стандартів. Згода не завжди усуває конфлікт, а конфіденційність не звільняє від обов’язкового повідомлення істотних відомостей."
+      }
+    ]
+  },
+  "references": [
+    "https://www.rics.org/profession-standards/rics-standards-and-guidance/conduct-competence/conflicts-of-interest",
+    "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/real-estate-standards/real-estate-agency-and-brokerage",
+    "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/real-estate-standards/property-agency-and-management"
+  ]
+}

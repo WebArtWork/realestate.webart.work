@@ -1,0 +1,55 @@
+{
+  "id": 73,
+  "slug": "073-investment-due-diligence-and-risk-controls",
+  "group": "044",
+  "title": {
+    "en": "Investment Due Diligence and Risk Controls",
+    "ua": "Інвестиційна перевірка та контроль ризиків"
+  },
+  "en": {
+    "short": "Investment due diligence is the structured verification of legal, physical, financial, operational and market assumptions before committing capital. Effective controls turn discovered risks into a decision, protective contract term or budget provision.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "A review normally covers ownership and encumbrances, zoning, leases and tenant payments, structural condition, maintenance records, environmental issues, taxes, service contracts, insurance, financing and local demand. Evidence has different reliability: independently verified records and inspections generally carry more weight than seller projections. Red flags may require a specialist report or a decision not to proceed."
+      },
+      {
+        "title": "How to apply",
+        "text": "Create a risk register with likelihood, impact, evidence source, owner and mitigation. Reconcile advertised rent with bank receipts and lease agreements, confirm title through appropriate local professionals, inspect major systems and budget required repairs. Set clear go/no-go thresholds, deadlines and contingencies; record unresolved issues in the investment committee or personal decision log."
+      },
+      {
+        "title": "Practical example",
+        "text": "A listing claims €24,000 annual rent, but leases and receipts substantiate €18,000 and show an overdue utility bill. The buyer revises NOI, calculates a lower acceptable price and requires arrears or liabilities to be resolved before closing."
+      },
+      {
+        "title": "Limits",
+        "text": "No checklist eliminates hidden defects, fraud or future shocks. Access to public records, inspection rights and liability rules differs by jurisdiction; professional legal and engineering work may be necessary."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Due diligence — системна перевірка юридичних, технічних, фінансових, операційних і ринкових припущень до вкладення грошей. Контроль ризиків перетворює виявлені проблеми на рішення, умову договору або додатковий резерв.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Перевіряють право власності й обтяження, зонування, договори та платежі орендарів, конструкції, ремонти, екологічні ризики, податки, сервісні договори, страхування, кредит і попит. Джерела різняться за достовірністю: незалежний реєстр або технічний висновок зазвичай надійніший за прогноз продавця. Значні сигнали небезпеки потребують фахівця або відмови від угоди."
+      },
+      {
+        "title": "Як застосовувати",
+        "text": "Створіть реєстр ризиків із ймовірністю, впливом, джерелом, відповідальним та заходом. Зіставте заявлену оренду з договорами та платежами, перевірте право власності з місцевим юристом, огляньте системи й заплануйте ремонт. Визначте умови «купувати / не купувати», строки та відкриті питання."
+      },
+      {
+        "title": "Приклад",
+        "text": "Оголошення обіцяє €24 000 оренди на рік, але договори та надходження підтверджують лише €18 000 і борг за комунальні послуги. Покупець переглядає NOI, знижує максимально допустиму ціну та ставить умову врегулювати борги до завершення угоди."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Жоден перелік перевірок не усуває прихованих дефектів, шахрайства чи майбутніх криз. Доступність реєстрів, право на огляд і відповідальність різняться; потрібні юристи та інженери."
+      }
+    ]
+  },
+  "references": [
+    "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/valuation-standards/red-book/red-book-global",
+    "https://www.ccim.com/education/courses/ci-101-financial-analysis-commercial-investment-real-estate"
+  ]
+}

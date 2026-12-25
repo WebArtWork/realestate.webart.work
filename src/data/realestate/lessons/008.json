@@ -1,0 +1,55 @@
+{
+  "id": 8,
+  "slug": "008-property-ownership-structures",
+  "group": "001",
+  "title": {
+    "en": "Property Ownership Structures",
+    "ua": "Форми та структури власності на нерухомість"
+  },
+  "en": {
+    "short": "A property can be held by an individual, several co-owners, a company, a trust or another legal arrangement. The ownership structure determines who controls decisions, receives income and bears obligations.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Ownership may be direct or indirect. A person can own a registered interest directly, while shareholders may own an entity that owns the property. Co-ownership can grant proportional shares or other rights depending on the system; some structures separate management authority from economic benefits. Title documents, company records and agreements should be read together."
+      },
+      {
+        "title": "How to assess",
+        "text": "Identify the registered owner, beneficial or economic interests where relevant, decision-making authority, restrictions on sale, mortgages, inheritance and transfer. Determine who must approve a lease or renovation and who pays taxes and shared expenses. A minority co-owner may not have unilateral power to sell an entire building."
+      },
+      {
+        "title": "Practical example",
+        "text": "Three investors buy a small property through a company. One manages it, two provide capital. Their ownership percentages alone do not settle how repairs, disputes or future sale decisions are handled; a governance agreement should assign these rules."
+      },
+      {
+        "title": "Limits",
+        "text": "Trusts, marital property regimes, partnerships and corporate structures are jurisdiction-specific. Do not assume that holding company shares is legally identical to being listed as owner of the land."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Нерухомість може належати фізичній особі, співвласникам, компанії або іншій правовій структурі. Форма володіння впливає на прийняття рішень, розподіл доходів і відповідальність.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Володіння буває прямим та опосередкованим. Фізична особа може бути зареєстрованим власником, а учасники компанії — володіти частками в юридичній особі, якій належить об’єкт. Співвласність іноді передбачає частки, а іноді — інший порядок розподілу прав. Реєстраційні дані слід аналізувати разом з установчими документами та угодами."
+      },
+      {
+        "title": "Як перевіряти",
+        "text": "Встановіть зареєстрованого власника, економічні інтереси, повноваження керівництва, обмеження на продаж і заставу, правила спадкування та передачі. З’ясуйте, хто погоджує оренду, ремонти, податки й спільні витрати. Співвласник із невеликою часткою зазвичай не може самостійно продати всю будівлю."
+      },
+      {
+        "title": "Приклад",
+        "text": "Троє інвесторів придбали будинок через компанію: один керує, інші фінансують. Відсотки власності не визначають автоматично правила ремонтів, голосування та виходу з інвестиції. Це слід закріпити окремою угодою."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Правила трастів, шлюбного майна, товариств і компаній залежать від юрисдикції. Володіння часткою компанії не тотожне особистому запису в земельному реєстрі."
+      }
+    ]
+  },
+  "references": [
+    "https://www.fao.org/4/y4307e/y4307e09.htm",
+    "https://www.nar.realtor/the-facts/consumer-guide-agency-and-non-agency-relationships"
+  ]
+}

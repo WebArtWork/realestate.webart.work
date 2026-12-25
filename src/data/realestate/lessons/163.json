@@ -1,0 +1,56 @@
+{
+  "id": 163,
+  "slug": "163-building-form-envelope-and-facades",
+  "group": "151",
+  "title": {
+    "en": "Building Form, Envelope and Facades",
+    "ua": "Форма будівлі, огороджувальні конструкції та фасади"
+  },
+  "en": {
+    "short": "The building envelope separates indoors from outdoors while controlling weather, heat, air, moisture, noise and light. Facade and massing choices affect not just appearance but long-term energy bills and repair costs.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "The envelope includes roof, exterior walls, glazing, doors and contact with ground. Performance depends on continuous thermal insulation, air barriers, water drainage, vapor management and careful connection details. Building form changes the amount of exterior surface per unit of interior floor area; complex geometry can create thermal bridges and waterproofing challenges. The facade must reconcile aesthetics, maintainability, fire behavior, climate exposure and replacement of components."
+      },
+      {
+        "title": "How to apply",
+        "text": "Compare compact and articulated massing for solar exposure, material use and maintenance access. Trace uninterrupted thermal, air and water control layers across corners, windows, roofs and foundation junctions. Specify tested materials and coordinate installers' responsibilities for each joint. Consider life-cycle cost and planned inspection access, not just facade price."
+      },
+      {
+        "title": "Practical example",
+        "text": "Two apartment designs have the same interior floor area. One has numerous projecting balconies and corners. The second is more compact; it may be cheaper to enclose and heat, while the first offers more private outdoor space. The decision requires a whole-project comparison."
+      },
+      {
+        "title": "Limits",
+        "text": "No facade product works by itself: poorly detailed junctions can defeat good materials. U-values, fire ratings and weatherproofing details must be checked against climate, use and local regulations."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Огороджувальні конструкції відділяють приміщення від зовнішнього середовища та контролюють тепло, повітря, вологу, шум і світло. Фасадні рішення визначають не лише вигляд, а й експлуатаційні витрати.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "До оболонки входять дах, зовнішні стіни, вікна, двері та частини будівлі, що контактують із ґрунтом. Її робота залежить від безперервності утеплення, повітронепроникності, відведення води, контролю пари та правильних вузлів. Складна форма збільшує кількість стиків, теплових мостів і місць можливого протікання. Фасад має бути не лише красивим, а й безпечним, ремонтопридатним та довговічним."
+      },
+      {
+        "title": "Як діяти",
+        "text": "Порівняйте компактний і складний об’єми за сонцем, витратою матеріалів і доступом для ремонту. Простежте безперервність теплового, повітряного та водозахисного контурів біля вікон, кутів, даху й фундаменту. Визначте відповідальних за стики між системами."
+      },
+      {
+        "title": "Приклад",
+        "text": "Два будинки мають однакову внутрішню площу. В одному багато виступів і балконів, інший компактний. Перший пропонує більше приватного зовнішнього простору, але може мати дорожчу оболонку й опалення."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Якісний матеріал не компенсує поганого монтажу вузлів. Теплотехнічні параметри, пожежні класи й захист від опадів залежать від конкретної системи та нормативів."
+      }
+    ]
+  },
+  "references": [
+    "https://legacy.wbdg.org/resources/hvac-integration-building-envelope",
+    "https://bsesc.energy.gov/energy-basics/types-insulation-0",
+    "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": 11,
+  "slug": "011-land-parcels-and-cadastral-systems",
+  "group": "001",
+  "title": {
+    "en": "Land Parcels and Cadastral Systems",
+    "ua": "Земельні ділянки та кадастрові системи"
+  },
+  "en": {
+    "short": "A cadastre organizes information about land parcels, such as identifiers, boundaries, area and sometimes use or value. It supports land administration but must not be confused with definitive proof of every property right.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "A land parcel is a defined unit in the land administration system. A cadastral map normally shows parcel geometry and identifiers; a land register may separately record owners, mortgages and other legal interests. Some jurisdictions integrate these systems, while others keep separate registries. Mapping information is essential to identification, but geometry and legal rights answer different questions."
+      },
+      {
+        "title": "How to assess",
+        "text": "Obtain the parcel identifier, compare its official map with survey plans, inspect recorded area and permitted land use, and reconcile it with title or property-right records. Pay attention to subdivision, merger and historic parcel changes. A building address, postal code or marketing map is not a substitute for a formal parcel identifier."
+      },
+      {
+        "title": "Practical example",
+        "text": "An advertisement lists a 1,200 m² plot with a house. The official parcel map suggests 1,050 m² and shows a separate narrow strip beside the driveway. Determine whether the strip belongs to the seller, is shared, or requires an access right before treating all 1,200 m² as transferable."
+      },
+      {
+        "title": "Limits",
+        "text": "Digital maps may be generalized or out of date. Legal boundaries, registered rights and actual fences can disagree; resolving discrepancies may require a licensed surveyor and legal review."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Кадастр систематизує відомості про ділянки: ідентифікатори, межі, площі, а іноді й використання чи вартість. Він допомагає управляти землею, проте не завжди самостійно доводить усі права на неї.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Земельна ділянка — визначена одиниця системи обліку землі. Кадастрова карта зазвичай показує контури та ідентифікатори, тоді як реєстр речових прав може окремо містити власників, застави та обмеження. У деяких країнах ці дані об’єднані, в інших — зберігаються в різних системах. Геометрія і юридичні права відповідають на різні питання."
+      },
+      {
+        "title": "Як перевіряти",
+        "text": "Знайдіть ідентифікатор ділянки, зіставте офіційну карту з планом геодезиста, перевірте площу, цільове призначення та записи про права. Враховуйте поділ, об’єднання й старі номери ділянок. Поштова адреса або схема з оголошення не замінює кадастрові відомості."
+      },
+      {
+        "title": "Приклад",
+        "text": "Оголошення обіцяє 1 200 м² із будинком. Офіційна карта показує 1 050 м² і окрему вузьку смугу біля під’їзду. Потрібно з’ясувати, кому належить смуга та чи має покупець право проїзду, перш ніж рахувати всю землю складовою угоди."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Електронні карти бувають приблизними або застарілими. Паркан, кадастрова лінія та юридична межа можуть не збігатися; питання вирішують геодезичні й правові документи."
+      }
+    ]
+  },
+  "references": [
+    "https://www.fao.org/in-action/herramienta-administracion-tierras/extras/glossary/en",
+    "https://www.fao.org/4/y4307e/y4307e09.htm"
+  ]
+}

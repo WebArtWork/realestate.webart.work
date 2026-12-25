@@ -1,0 +1,55 @@
+{
+  "id": 12,
+  "slug": "012-land-surveying-and-property-boundaries",
+  "group": "001",
+  "title": {
+    "en": "Land Surveying and Property Boundaries",
+    "ua": "Геодезія та межі нерухомості"
+  },
+  "en": {
+    "short": "Land surveying establishes the position, dimensions and physical context of a site. Accurate boundary information reduces disputes about fences, buildings, access and the land available for development.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Boundary surveys identify or re-establish parcel limits using official records, monuments, coordinates and professional measurements. Topographic surveys describe terrain and features such as trees, slopes, roads and buildings. A building-location survey can reveal encroachment across a property line. Physical fences are evidence of occupation, not automatically proof of the legal boundary."
+      },
+      {
+        "title": "How to assess",
+        "text": "Determine which survey is needed: boundaries for purchase, topography for design, or as-built conditions after construction. Check the survey date, coordinate reference system, accuracy, scale and any qualifications. Compare parcel plans with site observations, especially where a garage, retaining wall or utility corridor lies close to the boundary."
+      },
+      {
+        "title": "Practical example",
+        "text": "A planned extension appears to fit behind a house, but a new survey shows the neighbor’s fence is inside the buyer’s parcel and the extension would violate a required setback. The correct decision depends on surveyed lines and planning constraints, not the apparent open space."
+      },
+      {
+        "title": "Limits",
+        "text": "A survey does not necessarily resolve disputed title or determine legal rights of access. Specialists and courts may be needed where historic evidence conflicts."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Геодезична зйомка визначає положення, розміри та особливості ділянки. Точні межі допомагають уникати спорів щодо огорож, будівель, під’їздів і можливості забудови.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Геодезичні роботи встановлюють межі за документами, знаками, координатами та вимірюваннями. Топографічна зйомка показує рельєф, дороги, дерева й споруди, а виконавча — фактичне розташування збудованого. Паркан свідчить про користування, але не обов’язково проходить точно по юридичній межі."
+      },
+      {
+        "title": "Як перевіряти",
+        "text": "Визначте тип зйомки: межова потрібна для угоди, топографічна — для проєктування, виконавча — після будівництва. Зверніть увагу на дату, систему координат, точність, масштаб і застереження спеціаліста. Порівняйте план із реальною ділянкою, особливо біля гаража, підпірної стіни та інженерних мереж."
+      },
+      {
+        "title": "Приклад",
+        "text": "Власник планує прибудову: візуально місця достатньо. Однак зйомка показує іншу межу й порушення мінімального відступу від сусідньої ділянки. Рішення слід ухвалювати за результатами геодезії та містобудівними обмеженнями."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Зйомка не завжди вирішує спір про право власності чи сервітут. Коли історичні документи суперечать одне одному, потрібні юристи та уповноважені фахівці."
+      }
+    ]
+  },
+  "references": [
+    "https://www.fao.org/in-action/herramienta-administracion-tierras/extras/glossary/en",
+    "https://www.fao.org/4/y4307e/y4307e09.htm"
+  ]
+}

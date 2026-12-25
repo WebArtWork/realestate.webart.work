@@ -1,0 +1,55 @@
+{
+  "id": 21,
+  "slug": "021-real-estate-brokerage-business-models",
+  "group": "021",
+  "title": {
+    "en": "Real Estate Brokerage Business Models",
+    "ua": "Бізнес-моделі агентств нерухомості"
+  },
+  "en": {
+    "short": "Brokerages connect property buyers, sellers, landlords and tenants through professional services. Their revenue, staffing and risk structures influence how agents are paid and how client service is delivered.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "A brokerage may employ agents, work with independent contractors or operate a digital platform. Services can include listing preparation, market analysis, property discovery, showing coordination, negotiations and transaction assistance. Revenue models include negotiated commissions, fixed fees, retainers and service subscriptions; actual permitted forms depend on local law."
+      },
+      {
+        "title": "How to assess",
+        "text": "Draw the brokerage value chain: client acquisition, intake, property sourcing, marketing, showings, offers, closing and aftercare. Identify which work creates value and which costs money. Track conversion rates, average revenue per transaction, client acquisition costs, compliance responsibilities and how agent and brokerage compensation are split."
+      },
+      {
+        "title": "Practical example",
+        "text": "A firm considers charging a fixed fee instead of a percentage of sale price. Its revenue per transaction becomes predictable but may be insufficient for difficult, slow-moving properties. Model different sales volumes and service levels before choosing the pricing structure."
+      },
+      {
+        "title": "Limits",
+        "text": "Agent licensing, commission rules and fee disclosures vary by jurisdiction. No single payment model is best for every property or client; compensation should be transparent and negotiated where permitted."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Агентства нерухомості допомагають продавцям, покупцям, орендодавцям і орендарям укладати угоди. Їхня модель доходів, команда й відповідальність визначають якість сервісу та спосіб оплати роботи.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Агентство може наймати співробітників, співпрацювати з незалежними агентами або працювати як цифрова платформа. Послуги включають підготовку об’єктів, аналіз ринку, підбір нерухомості, покази, переговори та супровід угод. Дохід можливий через погоджену комісію, фіксовану оплату, аванс чи підписку — залежно від місцевого права."
+      },
+      {
+        "title": "Як аналізувати",
+        "text": "Побудуйте ланцюг роботи: пошук клієнта, визначення потреб, отримання об’єкта, реклама, перегляди, пропозиції, завершення угоди та підтримка. Визначте витрати й цінність кожного етапу. Відстежуйте конверсію, дохід з угоди, вартість залучення клієнта, регуляторні обов’язки та розподіл винагороди."
+      },
+      {
+        "title": "Приклад",
+        "text": "Агентство вирішує перейти від відсотка продажу до фіксованого тарифу. Дохід з угоди стає прогнозованим, але складні об’єкти можуть потребувати значно більше часу. Порівняйте економіку моделей за різного обсягу продажів."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Ліцензування й оплата послуг регулюються по-різному. Не існує однієї найкращої моделі; умови винагороди мають бути прозорими та погодженими відповідно до закону."
+      }
+    ]
+  },
+  "references": [
+    "https://www.nar.realtor/the-facts/consumer-guide-agency-and-non-agency-relationships",
+    "https://www.nar.realtor/the-facts/consumer-guide-to-written-buyer-agreements"
+  ]
+}

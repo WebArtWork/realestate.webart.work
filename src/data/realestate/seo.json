@@ -1,0 +1,1417 @@
+{
+  "/theories/001-introduction-to-the-real-estate-industry": {
+    "title": "Introduction to the Real Estate Industry",
+    "description": "Real estate connects land and buildings with people who use, finance, trade and maintain them. Understanding the actors and market stages helps learners distinguish a property asset from the services and legal rights surrounding it.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/002-land-buildings-improvements-and-fixtures": {
+    "title": "Land, Buildings, Improvements and Fixtures",
+    "description": "A property consists of more than a visible building: land, permanently attached improvements and installed equipment can have different legal treatment. Correctly identifying these components affects contracts, valuation and what a buyer actually receives.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/003-residential-property-types": {
+    "title": "Residential Property Types",
+    "description": "Residential property includes detached homes, attached homes, apartments and purpose-built rental housing. Each type has distinct ownership, maintenance, privacy and financing characteristics that shape market demand.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/004-commercial-and-industrial-property-types": {
+    "title": "Commercial and Industrial Property Types",
+    "description": "Offices, shops, warehouses, factories and service premises support business activity rather than primarily providing housing. Their usefulness depends on tenant operations, planning permissions, loading access and technical specifications.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/005-agricultural-and-rural-properties": {
+    "title": "Agricultural and Rural Properties",
+    "description": "Rural property may include farmland, pasture, orchards, forests and agricultural structures. Its productivity and value depend on soils, water, access, land-use rights and operational constraints as much as on area.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/006-special-purpose-properties": {
+    "title": "Special-Purpose Properties",
+    "description": "Special-purpose real estate is designed for a narrow activity, such as a hospital, school, stadium or utility plant. Because alternative uses and comparable transactions may be scarce, evaluation requires close attention to functionality and conversion costs.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/007-real-property-vs-personal-property": {
+    "title": "Real Property vs. Personal Property",
+    "description": "Real property generally concerns legally recognized interests in land and attached improvements, while personal property covers movable assets. The distinction matters when preparing inventories, transferring ownership and calculating secured lending.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/008-property-ownership-structures": {
+    "title": "Property Ownership Structures",
+    "description": "A property can be held by an individual, several co-owners, a company, a trust or another legal arrangement. The ownership structure determines who controls decisions, receives income and bears obligations.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/009-freehold-leasehold-and-other-tenure-systems": {
+    "title": "Freehold, Leasehold and Other Tenure Systems",
+    "description": "Tenure describes the legal basis on which a person owns, occupies or uses property. Freehold and leasehold are common-law concepts, while other countries use different ownership and land-use arrangements.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/010-co-ownership-and-condominium-structures": {
+    "title": "Co-Ownership and Condominium Structures",
+    "description": "Many properties combine individually controlled units with shared roofs, corridors, land or equipment. Co-ownership arrangements establish how common property is managed, funded and repaired.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/011-land-parcels-and-cadastral-systems": {
+    "title": "Land Parcels and Cadastral Systems",
+    "description": "A cadastre organizes information about land parcels, such as identifiers, boundaries, area and sometimes use or value. It supports land administration but must not be confused with definitive proof of every property right.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/012-land-surveying-and-property-boundaries": {
+    "title": "Land Surveying and Property Boundaries",
+    "description": "Land surveying establishes the position, dimensions and physical context of a site. Accurate boundary information reduces disputes about fences, buildings, access and the land available for development.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/013-property-measurement-and-area-standards": {
+    "title": "Property Measurement and Area Standards",
+    "description": "Floor area may be measured using external walls, internal dimensions or usable space, producing different numbers for the same building. Measurement standards make prices and rents comparable only when the basis is identified.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/014-property-identification-and-public-records": {
+    "title": "Property Identification and Public Records",
+    "description": "Addresses, parcel numbers, unit identifiers and official registers help establish exactly which asset is being discussed. Reliable identification is a prerequisite for checking ownership, charges, permits and transaction history.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/015-location-accessibility-and-amenities": {
+    "title": "Location, Accessibility and Amenities",
+    "description": "Location influences property demand through travel times, services, safety and neighborhood characteristics. A useful location analysis measures the needs of the intended occupant rather than assuming one universal “best” area.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/016-buildings-and-their-life-cycles": {
+    "title": "Buildings and Their Life Cycles",
+    "description": "Buildings move through design, construction, use, maintenance, renovation and eventual replacement or conversion. Life-cycle thinking shifts attention from initial purchase price to total long-term cost and performance.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/017-property-condition-and-physical-defects": {
+    "title": "Property Condition and Physical Defects",
+    "description": "A property condition review identifies visible damage, likely causes and issues requiring specialist investigation. Knowing the difference between symptoms and causes prevents buyers from underestimating repairs.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/018-property-infrastructure-and-utilities": {
+    "title": "Property Infrastructure and Utilities",
+    "description": "Water, sewage, electricity, heating, internet and access roads often determine whether a property can serve its intended use. Connection availability must be distinguished from installed capacity, reliability and legal rights.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/019-real-estate-transaction-life-cycle": {
+    "title": "Real Estate Transaction Life Cycle",
+    "description": "A property transaction progresses from preparation and marketing to due diligence, agreement, payment, registration and handover. Mapping these stages helps identify dependencies, risks and the documents needed at each step.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/020-property-hazards-insurance-and-risk-basics": {
+    "title": "Property Hazards, Insurance and Risk Basics",
+    "description": "Flooding, fire, structural faults, weather, environmental contamination and liability can produce large losses. Risk management combines prevention, inspection, financial reserves and appropriate insurance rather than relying on a policy alone.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/021-real-estate-brokerage-business-models": {
+    "title": "Real Estate Brokerage Business Models",
+    "description": "Brokerages connect property buyers, sellers, landlords and tenants through professional services. Their revenue, staffing and risk structures influence how agents are paid and how client service is delivered.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/022-agency-relationships-and-fiduciary-duties": {
+    "title": "Agency Relationships and Fiduciary Duties",
+    "description": "Agency determines whom a real estate professional represents and which duties they owe. Understanding buyer agency, seller agency, conflicts and disclosure reduces misunderstandings during negotiations.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/023-client-prospecting-and-qualification": {
+    "title": "Client Prospecting and Qualification",
+    "description": "Prospecting identifies people who may need real estate services, while qualification clarifies their goals, timing and readiness. Effective agents prioritize useful conversations over collecting the largest possible contact list.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/024-buyer-needs-assessment": {
+    "title": "Buyer Needs Assessment",
+    "description": "A buyer needs assessment converts vague preferences into a prioritized, testable property brief. Separating non-negotiable needs from desirable extras helps agents search efficiently and avoid unsuitable recommendations.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/025-seller-needs-assessment": {
+    "title": "Seller Needs Assessment",
+    "description": "Sellers differ in urgency, desired net proceeds, flexibility and tolerance for uncertainty. Understanding these goals allows an agent to design a realistic pricing, preparation and marketing plan.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/026-comparative-market-analysis-for-listing-prices": {
+    "title": "Comparative Market Analysis for Listing Prices",
+    "description": "A comparative market analysis (CMA) compares similar properties to recommend a plausible asking price. It connects property characteristics, recent sales and current competition without replacing a formal appraisal.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/027-listing-and-representation-agreements": {
+    "title": "Listing and Representation Agreements",
+    "description": "Listing and representation agreements document the services an agent provides, whose interests they represent and how compensation works. Clear scope and termination terms reduce costly disputes between agents and clients.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/028-preparing-properties-for-sale": {
+    "title": "Preparing Properties for Sale",
+    "description": "Preparing a listing means making a property accurately documented, safe to show and appealing to its intended buyers. Good preparation balances cleaning, repairs, presentation and disclosure against their cost and expected benefit.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/029-property-search-and-buyer-matching": {
+    "title": "Property Search and Buyer Matching",
+    "description": "Property matching connects the buyer brief with available listings and off-market possibilities where lawful. A disciplined search process filters hard constraints first, then compares trade-offs transparently.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/030-property-showings-and-open-houses": {
+    "title": "Property Showings and Open Houses",
+    "description": "Property viewings help buyers test a listing against real spaces, condition and neighborhood context. A well-organized showing balances informative presentation, safety, privacy and accurate follow-up.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/031-buyer-affordability-and-mortgage-preapproval": {
+    "title": "Buyer Affordability and Mortgage Preapproval",
+    "description": "Buyer affordability compares the full cost of ownership with a household’s reliable income and existing obligations. Mortgage preapproval can indicate a plausible borrowing range but is not a final loan commitment.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/032-purchase-offers-and-offer-evaluation": {
+    "title": "Purchase Offers and Offer Evaluation",
+    "description": "A purchase offer expresses the price and transaction terms a buyer is willing to accept. Evaluating it means comparing certainty, timing and risk—not simply choosing the highest number.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/033-counteroffers-and-negotiation-sequences": {
+    "title": "Counteroffers and Negotiation Sequences",
+    "description": "A counteroffer changes one or more terms of an existing proposal and can start a new round of negotiation. Tracking versions and deadlines prevents misunderstandings and accidental commitments.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/034-negotiation-strategies-and-batna": {
+    "title": "Negotiation Strategies and BATNA",
+    "description": "BATNA is the best alternative to a negotiated agreement: what a party can do if a deal fails. Knowing alternatives, priorities and limits helps agents negotiate without manipulation or reckless concessions.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/035-handling-objections-and-concessions": {
+    "title": "Handling Objections and Concessions",
+    "description": "A buyer’s objection may signal missing information, genuine risk or a mismatch with priorities. Effective responses clarify the concern and trade concessions transparently rather than dismissing it.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/036-contract-contingencies-and-conditions": {
+    "title": "Contract Contingencies and Conditions",
+    "description": "A contingency makes completion of a real estate deal dependent on a defined event or test. Properly written conditions allocate risk and specify what happens if a requirement is not met.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/037-earnest-money-and-transaction-deposits": {
+    "title": "Earnest Money and Transaction Deposits",
+    "description": "Transaction deposits demonstrate seriousness and may help secure the purchase process. Their classification, custody and refundability must be understood before money changes hands.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/038-property-inspection-and-appraisal-coordination": {
+    "title": "Property Inspection and Appraisal Coordination",
+    "description": "Inspection investigates physical condition while appraisal estimates value for a defined purpose. Agents coordinate these independent processes without presenting either as a guarantee.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/039-coordination-with-lenders-and-closing-professionals": {
+    "title": "Coordination with Lenders and Closing Professionals",
+    "description": "A property purchase involves multiple specialists whose tasks depend on one another. Coordination reduces missed documents and deadlines while preserving each professional’s independent role.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/040-closing-procedures-and-transaction-costs": {
+    "title": "Closing Procedures and Transaction Costs",
+    "description": "Closing is the point at which required documents, payment and transfer formalities are completed. The total cash needed differs from the stated price because fees, taxes and adjustments may apply.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/041-property-handover-and-post-sale-support": {
+    "title": "Property Handover and Post-Sale Support",
+    "description": "Property handover transfers practical control of the premises after the transaction requirements are satisfied. A documented handover prevents disputes about condition, access, meters and outstanding obligations.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/042-rental-brokerage-and-tenant-representation": {
+    "title": "Rental Brokerage and Tenant Representation",
+    "description": "Rental brokerage matches available premises with prospective tenants and helps negotiate lease terms. Good representation considers affordability, suitability, lawful screening and responsibilities after move-in.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/043-agent-ethics-conflicts-of-interest-and-client-confidentiality": {
+    "title": "Agent Ethics, Conflicts of Interest and Client Confidentiality",
+    "description": "Professional agency requires honesty, fair dealing and protection of confidential client information. Conflicts of interest must be identified and appropriately managed rather than hidden.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/044-real-estate-investment-objectives-and-strategies": {
+    "title": "Real Estate Investment Objectives and Strategies",
+    "description": "Real estate investing starts with a defined goal: recurring income, capital appreciation, development profit or diversification. A strategy links that goal to a property type, time horizon, financing and operating plan.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/045-investment-risk-return-and-liquidity": {
+    "title": "Investment Risk, Return and Liquidity",
+    "description": "Expected return is compensation investors seek for committing money and taking risk. Real estate is often illiquid: a seemingly valuable asset may take time and money to sell.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/046-time-value-of-money": {
+    "title": "Time Value of Money",
+    "description": "Money received today can be worth more than the same nominal amount received later because it can be invested and is exposed to inflation and risk. The time value of money lets investors compare cash flows at different dates.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/047-real-estate-investment-underwriting": {
+    "title": "Real Estate Investment Underwriting",
+    "description": "Investment underwriting is a structured review of a property’s income, costs, financing, condition and risks before committing capital. It tests whether a deal still works under credible assumptions.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/048-acquisition-costs-and-initial-equity": {
+    "title": "Acquisition Costs and Initial Equity",
+    "description": "The purchase price is only one part of the cash needed to acquire an investment property. Initial equity includes the owner’s contribution plus any transaction or project costs not funded by debt.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/049-mortgage-types-and-financing-options": {
+    "title": "Mortgage Types and Financing Options",
+    "description": "Real estate financing can combine investor equity with secured loans and other capital. Mortgage structures differ in interest calculation, repayment timing, collateral and borrower risk.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/050-loan-amortization-and-repayment-schedules": {
+    "title": "Loan Amortization and Repayment Schedules",
+    "description": "Loan amortization describes how a debt is repaid over time through principal and interest payments. Understanding the schedule is essential for evaluating cash flow and the speed of equity accumulation.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/051-fixed-variable-and-refinancing-interest-rates": {
+    "title": "Fixed, Variable and Refinancing Interest Rates",
+    "description": "A fixed interest rate provides payment-rate predictability for its agreed term, while a variable rate changes according to a contract-defined mechanism. Refinancing replaces existing debt with new financing, sometimes at a different cost or term.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/052-ltv-dti-and-debt-service-coverage-ratios": {
+    "title": "LTV, DTI and Debt Service Coverage Ratios",
+    "description": "LTV measures debt relative to property value, DTI measures borrower obligations relative to income, and DSCR measures property income relative to required debt payments. These ratios answer different financing-risk questions.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/053-gross-rental-income-and-effective-gross-income": {
+    "title": "Gross Rental Income and Effective Gross Income",
+    "description": "Potential gross income represents the rent a property could earn at full occupancy under stated assumptions. Effective gross income adjusts for vacancy and nonpayment and adds other operating income.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/054-vacancy-concessions-and-credit-losses": {
+    "title": "Vacancy, Concessions and Credit Losses",
+    "description": "A property rarely collects every possible rent payment. Vacancy, rent concessions and tenant nonpayment reduce income and should be modeled separately where data allows.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/055-operating-expenses-and-net-operating-income": {
+    "title": "Operating Expenses and Net Operating Income",
+    "description": "Net operating income (NOI) measures property income after normal operating expenses but before financing and income taxes. It is a core metric for comparing income-producing real estate.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/056-capital-expenditures-and-replacement-reserves": {
+    "title": "Capital Expenditures and Replacement Reserves",
+    "description": "Capital expenditures (CapEx) are substantial investments that restore, replace or improve long-lived property components. Replacement reserves spread anticipated future spending into a disciplined savings plan.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/057-levered-and-unlevered-cash-flow": {
+    "title": "Levered and Unlevered Cash Flow",
+    "description": "Unlevered cash flow shows property performance before financing; levered cash flow shows what remains for equity after debt payments. Comparing both separates asset quality from financing effects.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/058-gross-and-net-rental-yield": {
+    "title": "Gross and Net Rental Yield",
+    "description": "Rental yield expresses annual income relative to a property’s price or invested cost. Gross yield is a quick screening figure; net yield reflects some operating realities but must be defined carefully.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/059-capitalization-rates-in-investment-analysis": {
+    "title": "Capitalization Rates in Investment Analysis",
+    "description": "The capitalization rate (cap rate) relates stabilized annual net operating income to the asset price or value. It provides a compact comparison of income pricing but is not a complete forecast of returns.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/060-cash-on-cash-return": {
+    "title": "Cash-on-Cash Return",
+    "description": "Cash-on-cash return measures annual pre-tax cash flow to the equity investor relative to the investor’s initial cash investment. It reveals how financing changes cash income from the same property.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/061-return-on-investment-and-internal-rate-of-return": {
+    "title": "Return on Investment and Internal Rate of Return",
+    "description": "Return on investment (ROI) compares a defined gain with a defined investment amount. Internal rate of return (IRR) instead considers the size and timing of all modeled cash flows, making it useful for comparing multi-year real estate investments.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/062-net-present-value-and-discount-rates": {
+    "title": "Net Present Value and Discount Rates",
+    "description": "Net present value (NPV) converts future property cash flows into today's value using a required return or discount rate. A positive NPV means a project is expected to exceed that selected return requirement under the assumptions used.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/063-financial-leverage-and-equity-growth": {
+    "title": "Financial Leverage and Equity Growth",
+    "description": "Financial leverage uses borrowed funds to control a property with less initial equity. It can magnify equity returns when an asset performs well, but it also magnifies losses and pressure from required loan payments.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/064-investment-taxation-and-depreciation": {
+    "title": "Investment Taxation and Depreciation",
+    "description": "Tax rules change the after-tax profitability of owning, renting and selling real estate. Tax depreciation allocates eligible building costs across defined periods, even though it is not itself a cash payment.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/065-buy-to-let-and-long-term-rental-strategies": {
+    "title": "Buy-to-Let and Long-Term Rental Strategies",
+    "description": "Buy-to-let is a strategy of acquiring property mainly to earn recurring long-term rent, with possible later appreciation. Success depends on tenant demand, ongoing operating performance and disciplined financing.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/066-fix-and-flip-investment-strategy": {
+    "title": "Fix-and-Flip Investment Strategy",
+    "description": "Fix-and-flip seeks profit by buying a property, improving its condition or market positioning and reselling it within a relatively short period. The result depends on the full acquisition-to-sale budget, not the price gap alone.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/067-brrrr-real-estate-investment-strategy": {
+    "title": "BRRRR Real Estate Investment Strategy",
+    "description": "BRRRR stands for Buy, Rehab, Rent, Refinance and Repeat. The investor attempts to create value through renovation, stabilize rental income and release some invested capital by refinancing, while keeping ownership.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/068-short-term-rental-investment-models": {
+    "title": "Short-Term Rental Investment Models",
+    "description": "Short-term rentals generate income from nightly or weekly stays rather than a conventional long-term tenant. Performance depends on occupancy, nightly price, operating intensity, seasonality and local permission to host guests.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/069-portfolio-diversification-and-asset-allocation": {
+    "title": "Portfolio Diversification and Asset Allocation",
+    "description": "Diversification spreads real estate exposure across locations, property types, tenants and financing structures rather than relying on a single source of return. Asset allocation also asks how much overall wealth should be committed to property versus other investments.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/070-investment-sensitivity-and-stress-testing": {
+    "title": "Investment Sensitivity and Stress Testing",
+    "description": "Sensitivity analysis shows how changing one assumption affects a property's return. Stress testing combines adverse conditions to test whether the investment can survive rather than merely remain profitable in an optimistic forecast.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/071-interest-rate-inflation-and-currency-risk": {
+    "title": "Interest Rate, Inflation and Currency Risk",
+    "description": "Interest rates, inflation and currency movements affect acquisition costs, rents, borrowing, property values and the real purchasing power of income. An investment that looks profitable in nominal terms may disappoint after financing and inflation effects.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/072-investment-exit-strategies-and-selling-costs": {
+    "title": "Investment Exit Strategies and Selling Costs",
+    "description": "An exit strategy explains when and how an investor expects to realize value—by selling, refinancing, transferring or holding a property. Selling costs, taxes, debt payoff and market liquidity can materially change expected net proceeds.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/073-investment-due-diligence-and-risk-controls": {
+    "title": "Investment Due Diligence and Risk Controls",
+    "description": "Investment due diligence is the structured verification of legal, physical, financial, operational and market assumptions before committing capital. Effective controls turn discovered risks into a decision, protective contract term or budget provision.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/074-purposes-and-bases-of-property-value": {
+    "title": "Purposes and Bases of Property Value",
+    "description": "A property's value is not a single universal number: the appropriate basis depends on the purpose of the valuation. Market value, investment value and other bases answer different questions for different users and assumptions.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/075-valuation-scope-ethics-and-independence": {
+    "title": "Valuation Scope, Ethics and Independence",
+    "description": "A credible valuation begins with clear instructions and an unbiased appraiser. Scope, competence, evidence and disclosure of conflicts influence whether a resulting value opinion can be relied upon.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/076-principles-of-substitution-anticipation-and-contribution": {
+    "title": "Principles of Substitution, Anticipation and Contribution",
+    "description": "Three appraisal principles explain much of property pricing: substitution compares available alternatives, anticipation looks at expected future benefits, and contribution tests how much a feature changes the whole property's value.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/077-valuation-data-collection-and-verification": {
+    "title": "Valuation Data Collection and Verification",
+    "description": "A valuation is only as reliable as the evidence behind it. Data collection identifies relevant transactions, leases, physical facts and market conditions, while verification tests whether that information is accurate and comparable.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/078-property-inspection-for-valuation": {
+    "title": "Property Inspection for Valuation",
+    "description": "A property inspection gathers physical evidence relevant to value, including construction, layout, condition, use and defects. It helps reconcile documents and photographs with what actually exists at a particular date.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/079-comparable-property-selection": {
+    "title": "Comparable Property Selection",
+    "description": "Selecting comparables means finding transactions that compete for the same likely buyers as the property being valued. Good evidence is recent, verifiable and similar in location, use, size, legal rights and condition.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/080-sales-comparison-valuation-approach": {
+    "title": "Sales Comparison Valuation Approach",
+    "description": "The sales comparison approach estimates value from prices paid for similar property interests, adjusted for meaningful differences. It is especially useful where an active, transparent market provides verified comparable transactions.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/081-comparable-sales-adjustments": {
+    "title": "Comparable Sales Adjustments",
+    "description": "Comparable adjustments convert a sold property's transaction price into an indication for the subject property by accounting for proven differences. The direction and amount of each adjustment should follow market evidence rather than a universal price list.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/082-unit-price-and-area-based-valuation": {
+    "title": "Unit Price and Area-Based Valuation",
+    "description": "Unit-price analysis compares real estate using a standardized measure such as price per square meter, per square foot, per apartment or per hectare. It offers a fast benchmark but works only when the underlying area and property characteristics are truly comparable.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/083-highest-and-best-use-analysis": {
+    "title": "Highest and Best Use Analysis",
+    "description": "Highest and best use identifies the reasonably probable property use that produces the highest value while meeting physical, legal and financial constraints. The current use is not automatically the most valuable one.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/084-income-approach-to-property-valuation": {
+    "title": "Income Approach to Property Valuation",
+    "description": "The income approach estimates property value from the future economic benefits it can generate. It is especially relevant to rented or investment property where market participants price the expected income stream.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/085-gross-rent-multiplier-method": {
+    "title": "Gross Rent Multiplier Method",
+    "description": "Gross rent multiplier (GRM) is a quick income-based comparison using property prices relative to gross rent. It is simple for preliminary screening but does not directly reflect vacancies, operating expenses or financing.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/086-direct-capitalization-method": {
+    "title": "Direct Capitalization Method",
+    "description": "Direct capitalization converts a representative annual income level into a value using a market-derived capitalization rate. It is best suited to properties whose income is reasonably stable or can be credibly normalized.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/087-stabilized-net-operating-income-for-valuation": {
+    "title": "Stabilized Net Operating Income for Valuation",
+    "description": "Stabilized net operating income (NOI) estimates the recurring income a property could reasonably sustain in normal market conditions. It reduces distortion from temporary vacancy, one-off repairs or unusual rent concessions when applying an income valuation.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/088-discounted-cash-flow-valuation": {
+    "title": "Discounted Cash Flow Valuation",
+    "description": "Discounted cash flow (DCF) valuation models property income, expenditure and sale proceeds over time, then discounts those future amounts to an effective valuation date. It handles changing leases and investment plans more explicitly than a single stabilized-income multiple.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/089-terminal-values-and-reversion-assumptions": {
+    "title": "Terminal Values and Reversion Assumptions",
+    "description": "Terminal value represents the expected property value at the end of an explicit investment or appraisal forecast. Because it often contributes a large part of total DCF value, its calculation must be carefully supported and stress-tested.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/090-cost-approach-to-property-valuation": {
+    "title": "Cost Approach to Property Valuation",
+    "description": "The cost approach estimates value from the economic cost of replacing or reproducing property improvements, adjusted for depreciation and combined with land value where appropriate. It can be important when comparable sales and income evidence are scarce.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/091-replacement-and-reproduction-costs": {
+    "title": "Replacement and Reproduction Costs",
+    "description": "Replacement cost estimates what it would cost today to create a property with equivalent utility. Reproduction cost estimates the cost of making a close replica; the distinction matters when estimating value using the cost approach.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/092-physical-functional-and-external-depreciation": {
+    "title": "Physical, Functional and External Depreciation",
+    "description": "Three forms of depreciation explain why an existing building may be worth less than the cost of a new equivalent. They separate wear and damage, outdated usefulness, and adverse conditions outside the property.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/093-residual-land-valuation": {
+    "title": "Residual Land Valuation",
+    "description": "Residual land valuation estimates how much a rational developer could pay for a site after allowing for the completed project value, all development costs, finance, time and a required profit. It helps assess land with development potential.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/094-land-sales-extraction-and-allocation-methods": {
+    "title": "Land Sales, Extraction and Allocation Methods",
+    "description": "Land can be valued directly from comparable vacant-site sales or indirectly by separating land value from improved property value. The chosen method depends on available evidence and how similar the properties are.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/095-development-property-appraisal": {
+    "title": "Development Property Appraisal",
+    "description": "Development property valuation addresses an unfinished or proposed scheme whose value depends on future completion, approvals, financing and sales or leasing. It is not the same as treating the property as already finished.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/096-specialized-and-unusual-property-valuation": {
+    "title": "Specialized and Unusual Property Valuation",
+    "description": "Schools, hospitals, heritage buildings, utilities and unique industrial facilities often lack directly comparable transactions. Their valuation demands extra attention to legal use, alternative uses and specialized equipment.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/097-automated-valuation-models-and-statistical-methods": {
+    "title": "Automated Valuation Models and Statistical Methods",
+    "description": "Automated valuation models (AVMs) estimate property prices from transaction data, characteristics and statistical or machine-learning relationships. They can support rapid screening but are not automatically equivalent to a professional inspection-based appraisal.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/098-valuation-reconciliation-uncertainty-and-reporting": {
+    "title": "Valuation Reconciliation, Uncertainty and Reporting",
+    "description": "Valuation reconciliation forms a reasoned conclusion from one or more approaches rather than mechanically averaging them. A useful report explains the value basis, evidence, methods, assumptions and uncertainty so readers can understand the result.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/099-property-asset-and-facilities-management-roles": {
+    "title": "Property, Asset and Facilities Management Roles",
+    "description": "Property managers operate leased assets and relationships with occupants, asset managers optimize ownership-level performance, and facilities managers maintain the built environment for the people using it. Understanding the different mandates prevents gaps and duplicate decisions.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/100-property-management-agreements-and-owner-responsibilities": {
+    "title": "Property Management Agreements and Owner Responsibilities",
+    "description": "A management agreement defines what a property manager may do for an owner, how compensation works and who carries financial and legal responsibility. It is the operating boundary for leasing, repairs, records and decisions.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/101-property-onboarding-and-operational-audits": {
+    "title": "Property Onboarding and Operational Audits",
+    "description": "Property onboarding establishes a verified starting point when a manager takes responsibility for a building. An operational audit tests whether leases, finances, systems, safety records and vendor contracts are complete and reliable.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/102-tenant-applications-and-screening": {
+    "title": "Tenant Applications and Screening",
+    "description": "Tenant screening evaluates whether an applicant can reasonably meet lease obligations using lawful, consistent and relevant criteria. A defensible process protects the owner while respecting applicants’ privacy and equal treatment.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/103-lease-administration-and-recordkeeping": {
+    "title": "Lease Administration and Recordkeeping",
+    "description": "Lease administration transforms signed contracts into a reliable calendar of rents, deposits, notices, options and responsibilities. Accurate records reduce missed obligations and make disputes easier to investigate.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/104-rent-setting-reviews-and-renewals": {
+    "title": "Rent Setting, Reviews and Renewals",
+    "description": "Rent setting balances market evidence, building quality, occupancy goals and the cost of vacancy. Rent reviews and lease renewals must follow the contract and applicable local rules rather than relying only on a manager’s desired increase.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/105-move-in-procedures-and-security-deposits": {
+    "title": "Move-In Procedures and Security Deposits",
+    "description": "A documented move-in process establishes initial property condition, keys, meter readings and tenant responsibilities. Security deposits provide limited financial protection but are often subject to strict local handling and refund rules.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/106-rent-collection-and-arrears-management": {
+    "title": "Rent Collection and Arrears Management",
+    "description": "Rent collection combines predictable invoicing, secure receipt processing and accurate reconciliation. Arrears management tracks overdue balances early and applies a documented, lawful response rather than allowing debt to accumulate unnoticed.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/107-late-payments-complaints-and-tenant-disputes": {
+    "title": "Late Payments, Complaints and Tenant Disputes",
+    "description": "Effective dispute handling separates facts, contractual rights and communication from frustration. A consistent complaint process can resolve many issues before they become expensive legal conflicts.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/108-tenant-communication-and-service-standards": {
+    "title": "Tenant Communication and Service Standards",
+    "description": "Clear communication helps occupants understand how to report problems, pay rent, receive notices and find updates. Measurable service standards make property management more predictable and easier to improve.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/109-tenant-retention-turnover-and-vacancy-management": {
+    "title": "Tenant Retention, Turnover and Vacancy Management",
+    "description": "Retaining suitable occupants can reduce lost rent, marketing costs and renovation between tenancies. Vacancy management evaluates turnover economics instead of treating maximum asking rent as the only goal.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/110-routine-property-inspections": {
+    "title": "Routine Property Inspections",
+    "description": "Routine inspections monitor building condition, safety and contract compliance before small defects grow expensive. A documented inspection schedule helps distinguish preventive observations from emergency response and technical statutory checks.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/111-preventive-maintenance-planning": {
+    "title": "Preventive Maintenance Planning",
+    "description": "Preventive maintenance schedules inspections and servicing before equipment fails. It helps protect safety, building reliability and useful life while balancing planned costs against the risk of unplanned outages.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/112-corrective-maintenance-and-work-orders": {
+    "title": "Corrective Maintenance and Work Orders",
+    "description": "Corrective maintenance restores a failed or degraded component after a problem is discovered. A work-order system turns occupant reports and inspection findings into assigned, traceable repairs.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/113-long-term-maintenance-and-capital-planning": {
+    "title": "Long-Term Maintenance and Capital Planning",
+    "description": "Long-term capital planning anticipates major replacements and upgrades over the building life cycle. It differs from daily repairs because roofs, lifts and mechanical systems require large infrequent payments that can destabilize cash flow.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/114-contractor-procurement-and-vendor-performance": {
+    "title": "Contractor Procurement and Vendor Performance",
+    "description": "Vendor management selects competent suppliers, defines deliverables and checks performance against price, quality, safety and service expectations. Competitive procurement can improve value but the cheapest bid is not always the best choice.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/115-utility-metering-and-expense-allocation": {
+    "title": "Utility Metering and Expense Allocation",
+    "description": "Utility management measures electricity, water, heat and other services and assigns costs using transparent rules. Reliable metering helps detect leaks, explain charges and identify operational savings.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/116-energy-water-and-operational-efficiency": {
+    "title": "Energy, Water and Operational Efficiency",
+    "description": "Operational efficiency reduces resource use and running costs without sacrificing safety or occupant comfort. Measurement and verification matter because advertised savings may differ from actual building performance.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/117-building-safety-and-compliance-inspections": {
+    "title": "Building Safety and Compliance Inspections",
+    "description": "Building safety management identifies hazards and verifies that required systems, procedures and inspections remain effective. It combines daily vigilance with legally mandated professional checks.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/118-incident-response-and-emergency-planning": {
+    "title": "Incident Response and Emergency Planning",
+    "description": "Emergency planning prepares a property team to protect people, communicate decisions and restore essential services after incidents such as fire, flooding, power failure or severe weather. Preparedness reduces confusion when normal procedures are too slow.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/119-property-insurance-and-claims-handling": {
+    "title": "Property Insurance and Claims Handling",
+    "description": "Property insurance transfers certain defined financial risks to an insurer in exchange for premiums. Proper claims handling preserves evidence, prevents further avoidable loss and tests what the policy actually covers.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/120-property-operating-budgets-and-forecasts": {
+    "title": "Property Operating Budgets and Forecasts",
+    "description": "An operating budget translates leasing assumptions and service responsibilities into a forecast of income and recurring expenses. Comparing budget with actual results helps owners detect problems and decide what to change.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/121-property-accounting-and-financial-reporting": {
+    "title": "Property Accounting and Financial Reporting",
+    "description": "Property accounting tracks money earned, billed, collected and spent on an asset. Clear reporting lets owners distinguish operating performance from cash movements and understand the financial obligations of each building.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/122-property-management-software-and-performance-kpis": {
+    "title": "Property Management Software and Performance KPIs",
+    "description": "Property management software connects leases, payments, maintenance and communications in one operational record. Performance indicators help owners evaluate service quality and financial results rather than relying only on anecdotal complaints.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/123-real-estate-development-roles-and-life-cycle": {
+    "title": "Real Estate Development Roles and Life Cycle",
+    "description": "Real estate development converts a land or building opportunity into usable and financeable space. It requires coordinating site control, market demand, approvals, design, construction, capital and eventual occupation or sale.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/124-development-strategy-and-product-market-fit": {
+    "title": "Development Strategy and Product-Market Fit",
+    "description": "A development strategy selects what to build, for whom, where, and how value will be realized. Product-market fit exists when the planned mix, price and quality meet verified local demand at financially sustainable costs.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/125-site-identification-and-location-selection": {
+    "title": "Site Identification and Location Selection",
+    "description": "Site selection matches a proposed use to physical, market, legal and infrastructure conditions. A cheap parcel can become an expensive mistake if access, utility capacity or surrounding demand is poor.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/126-land-acquisition-options-and-site-control": {
+    "title": "Land Acquisition, Options and Site Control",
+    "description": "Site control means securing sufficient contractual rights to investigate or develop a parcel before taking full ownership. Options and conditional agreements can reduce early capital exposure but introduce deadlines and legal obligations.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/127-development-site-due-diligence": {
+    "title": "Development Site Due Diligence",
+    "description": "Development due diligence investigates whether a proposed project can legally, physically and commercially proceed. It converts hidden assumptions about the land into evidence, unresolved questions and price adjustments.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/128-geotechnical-and-environmental-site-assessments": {
+    "title": "Geotechnical and Environmental Site Assessments",
+    "description": "Geotechnical studies investigate ground behavior, while environmental assessments investigate contamination and other environmental constraints. Together they inform foundation design, remediation, safety and project costs.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/129-development-rights-and-planning-constraints": {
+    "title": "Development Rights and Planning Constraints",
+    "description": "Development rights define what uses and forms of construction may be permitted on a parcel. Constraints such as setbacks, height, heritage protection or infrastructure obligations can materially change a project before design begins.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/130-building-density-and-development-capacity": {
+    "title": "Building Density and Development Capacity",
+    "description": "Development capacity estimates how much floor area or how many units a parcel can accommodate under both regulation and design constraints. It is essential for assessing land value, infrastructure demand and feasibility.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/131-site-yield-building-massing-and-layout": {
+    "title": "Site Yield, Building Massing and Layout",
+    "description": "Site yield translates abstract density controls into a workable mix of buildings, units, circulation and outdoor space. Massing studies test whether a financially attractive floor-area target can fit on the actual site.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/132-market-feasibility-and-absorption-studies": {
+    "title": "Market Feasibility and Absorption Studies",
+    "description": "Market feasibility asks whether enough customers will buy or lease the proposed space at target prices. Absorption measures how quickly the market can take up new supply and is crucial for scheduling sales, rent and debt repayment.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/133-concept-development-and-project-briefs": {
+    "title": "Concept Development and Project Briefs",
+    "description": "A project brief turns the market hypothesis and site constraints into clear instructions for a design team. A good brief links customer needs, measurable performance requirements, cost ceilings and approval constraints.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/134-stakeholder-and-community-engagement": {
+    "title": "Stakeholder and Community Engagement",
+    "description": "Stakeholder engagement identifies how development affects residents, public agencies, neighbors, investors and future occupants. Timely, documented consultation can uncover design conflicts and improve trust before costly commitments.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/135-entitlements-permits-and-planning-approvals": {
+    "title": "Entitlements, Permits and Planning Approvals",
+    "description": "Entitlements and permits translate a development concept into permissions that government authorities may lawfully grant. They affect what can be built, when construction can start and which conditions the developer must satisfy.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/136-master-planning-and-infrastructure-requirements": {
+    "title": "Master Planning and Infrastructure Requirements",
+    "description": "Master planning coordinates buildings, streets, public space, utilities and development phases across a site. Infrastructure capacity and delivery responsibility often determine whether a project can proceed at its intended scale.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/137-development-cost-estimation-and-budgets": {
+    "title": "Development Cost Estimation and Budgets",
+    "description": "A development budget estimates the total cost of delivering and bringing a project into operation or sale. Early estimates evolve from broad benchmarks into measured quantities and contractor prices as the design becomes clearer.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/138-hard-costs-soft-costs-and-contingencies": {
+    "title": "Hard Costs, Soft Costs and Contingencies",
+    "description": "Development budgets distinguish physical construction costs from professional and transaction-related costs. Contingencies explicitly account for uncertainty without disguising known scope gaps or predictable expenses.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/139-development-pro-forma-and-return-analysis": {
+    "title": "Development Pro Forma and Return Analysis",
+    "description": "A development pro forma combines expected revenues, costs and their timing into a financial test of a project. It helps distinguish a scheme that can be built from one that produces an acceptable risk-adjusted return.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/140-feasibility-sensitivity-and-scenario-testing": {
+    "title": "Feasibility Sensitivity and Scenario Testing",
+    "description": "Sensitivity testing shows how a development outcome changes when one assumption moves. Scenario analysis changes several related assumptions together to examine downside resilience and funding needs.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/141-development-financing-and-capital-stacks": {
+    "title": "Development Financing and Capital Stacks",
+    "description": "A capital stack describes which sources fund a development and who receives repayment first. The mix of equity and debt changes control, financing cost, risk allocation and the return available to each investor.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/142-construction-loans-and-draw-schedules": {
+    "title": "Construction Loans and Draw Schedules",
+    "description": "Construction loans commonly release funds in stages as eligible work progresses rather than paying the full amount upfront. The draw schedule must align certified construction progress, borrower equity and the amount needed to finish the project.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/143-joint-ventures-and-development-profit-sharing": {
+    "title": "Joint Ventures and Development Profit Sharing",
+    "description": "A joint venture combines land, capital, expertise or development services from multiple partners. The agreement must explain control, funding obligations and how profits and losses are distributed under different outcomes.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/144-development-procurement-and-delivery-models": {
+    "title": "Development Procurement and Delivery Models",
+    "description": "Procurement determines how the developer selects and contracts design and construction teams. Delivery models allocate responsibility and coordination risk differently, changing schedule flexibility, price certainty and control.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/145-design-coordination-and-value-engineering": {
+    "title": "Design Coordination and Value Engineering",
+    "description": "Design coordination aligns architectural, structural and building-system decisions before they cause expensive clashes on site. Value engineering searches for lower life-cycle cost while preserving required function, safety and quality.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/146-development-project-monitoring-and-governance": {
+    "title": "Development Project Monitoring and Governance",
+    "description": "Project governance establishes who approves spending, design changes and strategic decisions. Monitoring compares actual schedule, cost, risks and sales against an agreed baseline so problems are addressed early.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/147-affordable-housing-and-inclusionary-development": {
+    "title": "Affordable Housing and Inclusionary Development",
+    "description": "Affordable housing development seeks to deliver homes within specified household cost limits. Inclusionary policies may require or encourage below-market units in otherwise market-rate projects, reshaping revenue and financing assumptions.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/148-pre-sales-pre-leasing-and-market-absorption": {
+    "title": "Pre-Sales, Pre-Leasing and Market Absorption",
+    "description": "Pre-sales and pre-leasing seek buyer or tenant commitments before a building is finished. They can validate demand, support lender confidence and reduce post-completion vacancy, but not every reservation becomes binding revenue.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/149-development-completion-and-asset-handover": {
+    "title": "Development Completion and Asset Handover",
+    "description": "Completion is not just the end of construction: a building must be tested, documented, legally ready for its intended use and accepted by its operator or buyers. Structured handover reduces defects and operating disruption.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/150-development-exit-stabilization-and-refinancing": {
+    "title": "Development Exit, Stabilization and Refinancing",
+    "description": "An exit plan determines how the developer realizes value after delivery: sell units, sell a completed investment, retain rental income or refinance. Stabilization means reaching a reasonably predictable operating performance, not simply opening the doors.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/151-architectural-design-process-and-constraints": {
+    "title": "Architectural Design Process and Constraints",
+    "description": "Architectural design transforms a client’s needs into a buildable and approvable building proposal. The design develops through successive levels of detail while balancing use, budget, site conditions, safety and regulations.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/152-site-context-orientation-and-climate": {
+    "title": "Site Context, Orientation and Climate",
+    "description": "Site analysis examines the surrounding environment before the building footprint is fixed. Terrain, access, sunlight, wind, noise and climate can change what is comfortable, legal and financially feasible.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/153-building-typologies-and-functional-relationships": {
+    "title": "Building Typologies and Functional Relationships",
+    "description": "Building typology links an asset’s use to its likely layout, circulation, services and operating model. A hotel, apartment block, shop and clinic may occupy similar areas but require very different spatial relationships.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/154-space-programming-and-room-requirements": {
+    "title": "Space Programming and Room Requirements",
+    "description": "Space programming translates activities and occupancy expectations into a list of required rooms, areas and performance conditions. It provides a testable brief before the designer begins arranging floor plans.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/155-spatial-zoning-adjacency-and-circulation": {
+    "title": "Spatial Zoning, Adjacency and Circulation",
+    "description": "Spatial zoning groups activities according to privacy, noise, access and service needs. Circulation design then connects these zones so people and goods can move safely without wasting excessive space.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/156-human-dimensions-and-ergonomics": {
+    "title": "Human Dimensions and Ergonomics",
+    "description": "Ergonomics designs spaces and work positions around human abilities and comfortable movement. Correct clearances, reach zones and furniture layout improve everyday usability and prevent expensive post-occupancy changes.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/157-universal-design-and-accessibility": {
+    "title": "Universal Design and Accessibility",
+    "description": "Universal design aims to make buildings usable by as many people as possible without unnecessary barriers. Accessibility includes continuous routes, usable entrances, facilities and information—not merely adding a ramp at the front door.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/158-floor-plan-symbols-scale-and-drawings": {
+    "title": "Floor Plan Symbols, Scale and Drawings",
+    "description": "Floor plans are scaled representations of a building viewed from above, showing spaces, walls, openings and equipment. Reading drawing conventions helps buyers and project teams identify what is designed and what remains uncertain.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/159-residential-floor-plan-design": {
+    "title": "Residential Floor Plan Design",
+    "description": "Residential planning organizes daily activities such as sleeping, cooking, bathing, working and storage within a safe, comfortable home. Good layouts balance privacy, daylight, flexibility and construction efficiency rather than maximizing room count alone.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/160-commercial-space-planning": {
+    "title": "Commercial Space Planning",
+    "description": "Commercial space planning turns business operations into usable floor space for employees, customers, inventory and services. It influences revenue potential, occupant experience, maintenance and the flexibility to accommodate new tenants.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/161-stairs-elevators-and-vertical-circulation": {
+    "title": "Stairs, Elevators and Vertical Circulation",
+    "description": "Vertical circulation connects floors through stairs, lifts and other permitted movement systems. Its placement affects accessibility, evacuation, service flows, rentable area and the structural layout.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/162-structural-grids-and-load-bearing-layouts": {
+    "title": "Structural Grids and Load-Bearing Layouts",
+    "description": "A structural grid organizes columns, walls and spans so a building can carry loads efficiently. Early alignment between architecture and engineering determines how flexible rooms can be and how costly the structure becomes.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/163-building-form-envelope-and-facades": {
+    "title": "Building Form, Envelope and Facades",
+    "description": "The building envelope separates indoors from outdoors while controlling weather, heat, air, moisture, noise and light. Facade and massing choices affect not just appearance but long-term energy bills and repair costs.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/164-natural-lighting-windows-and-shading": {
+    "title": "Natural Lighting, Windows and Shading",
+    "description": "Daylight design uses windows, roof openings and interior surfaces to illuminate occupied space naturally. The goal is useful light and views without excessive glare, overheating or winter heat loss.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/165-ventilation-and-thermal-comfort": {
+    "title": "Ventilation and Thermal Comfort",
+    "description": "Indoor comfort depends on suitable fresh air and control of temperature, humidity, radiant heat and air movement. Ventilation and heating or cooling must be designed together with the building envelope and occupancy patterns.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/166-mechanical-electrical-and-plumbing-space-planning": {
+    "title": "Mechanical, Electrical and Plumbing Space Planning",
+    "description": "Building services need physical room for equipment, ducts, cables, piping, maintenance and replacement. If these requirements are ignored until late design, they consume usable area and create costly clashes.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/167-fire-safety-and-emergency-egress-design": {
+    "title": "Fire Safety and Emergency Egress Design",
+    "description": "Fire-safe design limits the spread of smoke and flame and allows occupants to reach a place of safety. Egress, fire compartments, alarms and suppression systems must be integrated into the floor plan from the beginning.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/168-building-information-modeling-and-digital-floor-plans": {
+    "title": "Building Information Modeling and Digital Floor Plans",
+    "description": "Building Information Modeling (BIM) links three-dimensional building elements to useful data about geometry, materials and systems. Coordinated information helps teams detect conflicts, document decisions and prepare an asset for operation.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/169-sustainable-design-and-adaptive-reuse": {
+    "title": "Sustainable Design and Adaptive Reuse",
+    "description": "Sustainable design evaluates how a building uses energy, water, materials and land over its life cycle. Adaptive reuse asks whether an existing structure can be transformed for new purposes instead of demolished and replaced.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/170-construction-project-phases-and-management": {
+    "title": "Construction Project Phases and Management",
+    "description": "Construction management coordinates people, materials, time, quality and cost to transform approved designs into a functioning asset. The project runs through mobilization, site works, structure, enclosure, services, fit-out, testing and handover.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/171-site-preparation-and-earthworks": {
+    "title": "Site Preparation and Earthworks",
+    "description": "Site preparation makes land safe and workable for construction through surveying, clearing, temporary access, utility checks, drainage and earthmoving. Poor planning can destabilize neighboring property and create major safety hazards.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/172-ground-conditions-and-soil-properties": {
+    "title": "Ground Conditions and Soil Properties",
+    "description": "Soil is part of the structural system because it must support foundation loads without excessive settlement or instability. Ground investigation helps a developer anticipate construction cost, water problems and long-term defects.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/173-foundation-types-and-construction": {
+    "title": "Foundation Types and Construction",
+    "description": "Foundations transfer the weight and lateral effects of a building into the ground. Choosing between shallow foundations, rafts and piles depends on soil, structural loads, groundwater and adjacent property risks.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/174-concrete-steel-and-timber-structural-systems": {
+    "title": "Concrete, Steel and Timber Structural Systems",
+    "description": "Buildings use concrete, steel, timber or combinations of these materials to carry gravity and lateral loads. Their relative merits depend on span, speed of construction, fire performance, durability and local supply.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/175-masonry-walls-and-internal-partitions": {
+    "title": "Masonry, Walls and Internal Partitions",
+    "description": "Walls can carry structural loads, separate occupants, resist fire, control sound or simply divide a room. Understanding the distinction prevents unsafe alterations and helps estimate the cost and flexibility of a layout.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/176-roof-construction-and-waterproofing": {
+    "title": "Roof Construction and Waterproofing",
+    "description": "The roof protects a building from rain, snow, wind and solar exposure while transferring loads to its structure. Its durability depends on drainage, waterproofing continuity, insulation and detailing at penetrations and edges.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/177-building-insulation-and-moisture-protection": {
+    "title": "Building Insulation and Moisture Protection",
+    "description": "Thermal insulation reduces unwanted heat transfer, while moisture control protects materials and indoor health. A durable assembly needs correct placement and continuity of insulation, air barriers, drainage and vapor control.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/178-windows-doors-and-glazing-systems": {
+    "title": "Windows, Doors and Glazing Systems",
+    "description": "Windows and doors connect indoor space with light, air, views and access while remaining weather-resistant and secure. Their performance depends on the whole assembly: glazing, frame, hardware, seals and installation.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/179-mechanical-electrical-and-plumbing-installation": {
+    "title": "Mechanical, Electrical and Plumbing Installation",
+    "description": "MEP installation makes a building operational through ventilation, heating, power, lighting, water and drainage. Reliable work depends on coordinated routing, qualified installers, testing and access for future servicing.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/180-building-controls-and-automation-systems": {
+    "title": "Building Controls and Automation Systems",
+    "description": "Building controls monitor and adjust equipment such as heating, ventilation, lighting and access. When designed and commissioned properly, automation can improve comfort, energy performance, fault detection and maintenance response.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/181-interior-finishes-and-fit-out-works": {
+    "title": "Interior Finishes and Fit-Out Works",
+    "description": "Interior fit-out turns a structurally completed building into usable space through partitions, ceilings, flooring, painting, joinery and fixtures. Sequence, substrate quality and coordination with building services determine the finish quality, durability and final cost.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/182-building-material-selection-and-specifications": {
+    "title": "Building Material Selection and Specifications",
+    "description": "Material selection balances structural performance, fire safety, moisture resistance, cost, availability and environmental impact. Specifications translate design intent into requirements that suppliers and contractors can price, build and verify.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/183-quantity-takeoff-and-bills-of-quantities": {
+    "title": "Quantity Takeoff and Bills of Quantities",
+    "description": "A quantity takeoff measures construction work from drawings and specifications, while a bill of quantities organizes the measured items for pricing and comparison. Consistent units and measurement rules make estimates clearer and reduce tender disputes.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/184-construction-cost-estimation-and-unit-rates": {
+    "title": "Construction Cost Estimation and Unit Rates",
+    "description": "Construction estimating predicts the money needed to build the planned scope. Unit rates connect quantities to labor, materials, equipment and overhead, while allowances and contingencies recognize incomplete information and uncertainty.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/185-contractor-procurement-and-construction-contracts": {
+    "title": "Contractor Procurement and Construction Contracts",
+    "description": "Procurement selects a contractor and allocates responsibilities, price and delivery risk. Construction contracts clarify scope, schedule, payment, changes, defects and disputes before work begins.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/186-work-breakdown-structures-gantt-charts-and-critical-path": {
+    "title": "Work Breakdown Structures, Gantt Charts and Critical Path",
+    "description": "A construction schedule converts the project scope into activities, dependencies and milestones. A work breakdown structure, Gantt chart and critical-path analysis help teams identify required sequences and work that determines the completion date.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/187-labor-equipment-and-site-logistics": {
+    "title": "Labor, Equipment and Site Logistics",
+    "description": "Construction productivity depends on the coordination of crews, machinery, materials, access and delivery sequences. Poor site logistics can increase costs even when material quantities and contract prices remain unchanged.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/188-construction-site-health-and-safety": {
+    "title": "Construction Site Health and Safety",
+    "description": "Construction work exposes people to falls, moving equipment, electricity, excavations, dust and hazardous substances. Effective safety management starts with eliminating hazards where possible and controlling the remaining risks through planning, supervision and training.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/189-construction-quality-assurance-and-inspections": {
+    "title": "Construction Quality Assurance and Inspections",
+    "description": "Construction quality management ensures completed work matches design, technical requirements and acceptance criteria. Quality assurance organizes reliable processes; quality control tests and inspects actual work.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/190-change-orders-and-contract-claims": {
+    "title": "Change Orders and Contract Claims",
+    "description": "Change orders document approved changes to work, price or schedule after a construction contract is signed. Contract claims address disputed entitlements, often arising from delay, variation, unforeseen conditions or inconsistent documentation.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/191-construction-progress-payments-and-cost-control": {
+    "title": "Construction Progress Payments and Cost Control",
+    "description": "Progress payments compensate contractors for verified work completed during construction. Cost control compares committed amounts, actual spending, approved variations and forecast cost to finish against the approved budget.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/192-construction-delays-risk-and-contingencies": {
+    "title": "Construction Delays, Risk and Contingencies",
+    "description": "Construction projects face weather, supply, design, labor and ground-condition risks that can threaten completion and profitability. Risk management identifies exposures early, assigns responses and monitors contingency rather than treating every delay as unforeseeable.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/193-building-commissioning-defects-and-warranties": {
+    "title": "Building Commissioning, Defects and Warranties",
+    "description": "Commissioning checks whether building systems perform as intended before and after handover. Defect management and warranties define how incomplete or faulty work is documented, corrected and supported during early operation.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/194-real-property-rights-and-the-bundle-of-rights": {
+    "title": "Real Property Rights and the Bundle of Rights",
+    "description": "Real property ownership is a legally recognized set of powers and duties, not merely possession of keys or physical access. The bundle-of-rights model helps distinguish ownership, use, transfer, exclusion, security interests and third-party limitations.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/195-title-registration-and-ownership-verification": {
+    "title": "Title Registration and Ownership Verification",
+    "description": "Title verification establishes who can legally transfer a property and which recorded interests affect it. Registries and supporting documents are core due-diligence evidence, but a simple screenshot of a property record may not tell the whole legal story.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/196-deeds-conveyancing-and-property-transfers": {
+    "title": "Deeds, Conveyancing and Property Transfers",
+    "description": "Conveyancing is the legal process of transferring a property interest from one party to another. Depending on the jurisdiction, transfer may require a deed, notarial act, registration, tax payments or several coordinated formal steps.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/197-easements-servitudes-and-encroachments": {
+    "title": "Easements, Servitudes and Encroachments",
+    "description": "Easements and servitudes can allow limited use of another parcel, such as access or utility routing. Encroachments occur when a structure or activity crosses into another property, creating practical and legal obstacles to use and development.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/198-restrictive-covenants-liens-and-encumbrances": {
+    "title": "Restrictive Covenants, Liens and Encumbrances",
+    "description": "An encumbrance is a claim, restriction or third-party interest that affects property ownership or use. Liens may secure unpaid debts, while restrictive covenants may limit building or operating activities even after the property is sold.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/199-purchase-and-sale-contract-essentials": {
+    "title": "Purchase and Sale Contract Essentials",
+    "description": "A property purchase contract records the agreed asset, price, obligations, conditions and route to completion. Understanding its terms prevents disputes about deposits, inspections, finance approval, title defects and what is included in the sale.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/200-mortgage-security-and-property-finance-law": {
+    "title": "Mortgage Security and Property Finance Law",
+    "description": "Mortgage law explains how real estate serves as security for repayment of a loan. Borrowers, lenders and buyers need to understand the security interest, repayment obligations, priority, default and release procedures.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/201-consumer-protection-and-seller-disclosures": {
+    "title": "Consumer Protection and Seller Disclosures",
+    "description": "Property buyers rely on accurate statements about a building, its legal status and known defects. Consumer-protection and disclosure rules seek to reduce information imbalance, misleading advertising and undisclosed material risks.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/202-landlord-and-tenant-legal-obligations": {
+    "title": "Landlord and Tenant Legal Obligations",
+    "description": "Landlord–tenant law defines how a property is occupied in exchange for rent and which rights survive the contract wording. Core themes include safe conditions, quiet enjoyment, payment, repairs, lawful access and ending an agreement.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/203-security-deposits-evictions-and-tenancy-disputes": {
+    "title": "Security Deposits, Evictions and Tenancy Disputes",
+    "description": "Security deposits protect against specified tenancy losses but are not unrestricted income for landlords. Eviction and dispute procedures often require notices, evidence and independent adjudication rather than unilateral lock changes or withheld funds.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/204-co-ownership-condominium-and-association-law": {
+    "title": "Co-Ownership, Condominium and Association Law",
+    "description": "Owners of individual units often share roofs, lifts, grounds and common systems through a legal management structure. Condominium and association rules define votes, charges, reserves, repairs and restrictions on unit use.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/205-zoning-and-land-use-regulations": {
+    "title": "Zoning and Land-Use Regulations",
+    "description": "Zoning and land-use regulation determine how parcels and buildings may be used and developed. Permitted activities, density, height, setbacks and special protections can change whether a property idea is legally feasible.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/206-building-permits-and-construction-codes": {
+    "title": "Building Permits and Construction Codes",
+    "description": "Building permits and codes address whether planned construction follows required safety and performance standards. Planning approval and technical building approval are related but often separate, and both may be needed before work starts.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/207-environmental-regulations-and-contaminated-land": {
+    "title": "Environmental Regulations and Contaminated Land",
+    "description": "Contaminated land can expose owners and developers to cleanup costs, health hazards, delays and restrictions on future use. Environmental due diligence investigates a site's history and risks before acquisition or redevelopment.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/208-heritage-protection-and-restricted-properties": {
+    "title": "Heritage Protection and Restricted Properties",
+    "description": "Historic buildings and protected sites can carry special limits on alteration, demolition, excavation and use. These protections can preserve cultural value while changing a project’s design options, schedule and investment economics.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/209-property-taxes-and-transaction-taxation": {
+    "title": "Property Taxes and Transaction Taxation",
+    "description": "Property ownership, renting, buying and selling can trigger different taxes and fees. Distinguishing annual ownership charges, transaction duties, rental-income taxation and capital-gains taxation is essential for realistic investment returns.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/210-inheritance-gifts-and-marital-property-rights": {
+    "title": "Inheritance, Gifts and Marital Property Rights",
+    "description": "Real estate can change hands through inheritance, gifts, divorce or division of jointly owned assets as well as sale. These transfers require careful verification of beneficiaries, spouses, co-owners, debts and formal documentation.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/211-mortgage-default-foreclosure-and-insolvency": {
+    "title": "Mortgage Default, Foreclosure and Insolvency",
+    "description": "Mortgage default occurs when a borrower fails to meet contractual loan obligations; foreclosure or another enforcement procedure may follow. Understanding debt priority, workout options and insolvency protects owners, lenders and buyers of distressed property.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/212-property-liability-and-insurance-law": {
+    "title": "Property Liability and Insurance Law",
+    "description": "Property owners, occupiers and managers face financial exposure when buildings cause injuries, damage or interruptions. Insurance transfers selected risks to an insurer, but the policy wording, exclusions and legal duty of care determine what is protected.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/213-agency-law-fiduciary-duties-and-data-protection": {
+    "title": "Agency Law, Fiduciary Duties and Data Protection",
+    "description": "An agent acts under authority from a client and must understand loyalty, disclosure, competence and conflicts of interest. Real estate agencies also handle sensitive client information and need a valid, secure basis for processing it.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/214-fair-housing-and-anti-discrimination-law": {
+    "title": "Fair Housing and Anti-Discrimination Law",
+    "description": "Fair housing principles aim to prevent unfair exclusion from housing transactions because of protected personal characteristics. Agents, landlords and lenders need consistent, documented decisions rather than subjective stereotypes.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/215-anti-money-laundering-and-know-your-customer-rules": {
+    "title": "Anti-Money-Laundering and Know-Your-Customer Rules",
+    "description": "High-value property deals can be used to hide illicit proceeds or obscure a real buyer's identity. Risk-based AML and KYC controls help professionals recognize suspicious patterns, verify parties and comply with reporting obligations where applicable.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/216-real-estate-licensing-and-professional-regulation": {
+    "title": "Real Estate Licensing and Professional Regulation",
+    "description": "Real estate professions may require licensing, registration, qualifications, supervision and continuing education. Regulation helps define who may offer regulated services and the standards for serving clients.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/217-legal-due-diligence-and-red-flag-reports": {
+    "title": "Legal Due Diligence and Red-Flag Reports",
+    "description": "Legal due diligence identifies legal defects and obligations before buying, leasing or financing property. A red-flag report highlights issues capable of changing the price, contract terms or decision to proceed.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/218-commercial-real-estate-asset-classes": {
+    "title": "Commercial Real Estate Asset Classes",
+    "description": "Commercial real estate comprises properties held or used primarily for business or investment income, including offices, retail, industrial, multifamily and specialist facilities. Each asset class has different demand drivers, leases, operating risks and valuation metrics.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/219-office-real-estate-economics": {
+    "title": "Office Real Estate Economics",
+    "description": "Office economics combine workplace demand, lease commitments, effective rent and the cost of keeping buildings competitive. An office's value depends as much on tenant retention and refurbishment needs as on headline rent.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/220-retail-property-and-shopping-center-economics": {
+    "title": "Retail Property and Shopping Center Economics",
+    "description": "Retail property performance depends on a location's ability to attract shoppers and convert visits into sustainable tenant sales. Leasing strategy, tenant mix and shared-area expenses are central to the financial model.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/221-industrial-and-logistics-property-economics": {
+    "title": "Industrial and Logistics Property Economics",
+    "description": "Industrial property serves manufacturing, distribution, storage and last-mile delivery. Its economics depend on location, technical suitability, tenant requirements and the efficiency of moving goods.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/222-multifamily-residential-investments": {
+    "title": "Multifamily Residential Investments",
+    "description": "Multifamily investment earns income from many residential units within one property or portfolio. It combines household-demand analysis with operating discipline, capital planning and tenant protections.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/223-hotels-and-hospitality-real-estate": {
+    "title": "Hotels and Hospitality Real Estate",
+    "description": "Hotels combine real estate ownership with an operating business that sells accommodation and related services daily. Their returns depend on occupancy, room rates, service quality and operating costs rather than long-term rent alone.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/224-mixed-use-commercial-developments": {
+    "title": "Mixed-Use Commercial Developments",
+    "description": "Mixed-use developments combine uses such as housing, shops, offices and hospitality on one site or in one building. Their success depends on compatible demand, shared infrastructure and transparent allocation of costs and rights.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/225-healthcare-education-and-data-center-properties": {
+    "title": "Healthcare, Education and Data Center Properties",
+    "description": "Special-purpose assets such as clinics, schools and data centers are shaped by operational requirements, regulations and expensive infrastructure. Their financial risk is strongly linked to suitability for the particular occupier.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/226-agricultural-and-other-specialized-investment-assets": {
+    "title": "Agricultural and Other Specialized Investment Assets",
+    "description": "Farmland, cold stores, self-storage, senior housing and similar assets do not fit standard office or retail assumptions. Their economics depend on specialized demand, regulation, operating systems and sometimes productive resources attached to the land.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/227-gross-net-and-triple-net-commercial-leases": {
+    "title": "Gross, Net and Triple-Net Commercial Leases",
+    "description": "Gross and net lease structures allocate operating expenses differently between landlord and tenant. The label alone does not determine cash flow: the signed clauses for taxes, insurance, maintenance, repairs and capital work do.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/228-rentable-area-usable-area-and-rent-calculation": {
+    "title": "Rentable Area, Usable Area and Rent Calculation",
+    "description": "Rentable area and usable area measure different aspects of commercial space. The agreed measurement method affects quoted unit rent, expense allocation and the tenant's true cost per usable square meter.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/229-commercial-rent-escalations-and-indexation": {
+    "title": "Commercial Rent Escalations and Indexation",
+    "description": "Rent escalation clauses determine how rent changes during a commercial lease. Fixed steps, index-linked increases and market reviews shift inflation and affordability risks between landlord and tenant.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/230-tenant-improvements-and-leasing-allowances": {
+    "title": "Tenant Improvements and Leasing Allowances",
+    "description": "Tenant improvements adapt a leased commercial space to the occupier's needs. The fit-out allowance, ownership of works and repayment mechanisms can materially alter the economics of the lease.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/231-leasing-incentives-and-commercial-commissions": {
+    "title": "Leasing Incentives and Commercial Commissions",
+    "description": "Leasing incentives reduce a tenant's effective occupancy cost and help landlords secure or retain users. Broker commissions and letting costs reduce the owner's net proceeds even when the advertised rent stays unchanged.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/232-commercial-rent-rolls-and-lease-abstracts": {
+    "title": "Commercial Rent Rolls and Lease Abstracts",
+    "description": "A rent roll summarizes the occupancy and income position of a property, while a lease abstract extracts the critical terms from each agreement. Together they support underwriting, management and transaction due diligence.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/233-occupancy-absorption-and-tenant-retention": {
+    "title": "Occupancy, Absorption and Tenant Retention",
+    "description": "Occupancy measures how much space is occupied, absorption measures the change in occupied stock, and retention shows how successfully existing tenants are kept. These metrics describe different aspects of commercial property performance.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/234-common-area-maintenance-and-expense-recoveries": {
+    "title": "Common Area Maintenance and Expense Recoveries",
+    "description": "Common Area Maintenance (CAM) and other recoveries allocate eligible building operating costs to commercial tenants. Accurate definitions, allocations and annual reconciliation are critical for fair billing and reliable NOI.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/235-tenant-creditworthiness-and-concentration-risk": {
+    "title": "Tenant Creditworthiness and Concentration Risk",
+    "description": "A commercial property's rent is only as reliable as the tenants obligated to pay it. Credit analysis and concentration metrics show how a single business failure could affect cash flow, lender covenants and asset value.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/236-weighted-average-lease-term-and-lease-expiry-analysis": {
+    "title": "Weighted Average Lease Term and Lease Expiry Analysis",
+    "description": "Weighted Average Lease Term (WALT) summarizes the remaining lease duration of a portfolio using chosen weights such as rent or area. Lease expiry analysis reveals when space and income might become exposed to vacancy or renegotiation.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/237-commercial-lease-negotiation-and-deal-structuring": {
+    "title": "Commercial Lease Negotiation and Deal Structuring",
+    "description": "Commercial lease negotiation balances rent against flexibility, risk allocation and the practical needs of both parties. Well-structured heads of terms reduce disputes and reveal a deal's true economic value before full legal drafting.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/238-commercial-property-repositioning-and-adaptive-reuse": {
+    "title": "Commercial Property Repositioning and Adaptive Reuse",
+    "description": "Repositioning changes a property's market position through upgrades, tenant mix or operational improvements; adaptive reuse changes the building's function. Both seek more relevant demand but introduce capital, planning and execution risk.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/239-corporate-real-estate-and-workspace-strategy": {
+    "title": "Corporate Real Estate and Workspace Strategy",
+    "description": "Corporate real estate management aligns offices, stores and operating facilities with an organization's business goals. A company should choose locations and occupancy structures based on productivity, flexibility, service and total cost—not rent alone.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/240-real-estate-investment-trusts-and-property-funds": {
+    "title": "Real Estate Investment Trusts and Property Funds",
+    "description": "REITs and property funds allow investors to access diversified real estate portfolios without directly buying a building. Their liquidity, fees, governance, asset exposure and tax treatment can differ substantially.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/241-real-estate-markets-and-submarkets": {
+    "title": "Real Estate Markets and Submarkets",
+    "description": "A real estate market connects properties that buyers or tenants see as reasonable substitutes. Defining the right submarket prevents misleading comparisons between neighborhoods, price tiers and property types.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/242-geographic-market-boundaries-and-trade-areas": {
+    "title": "Geographic Market Boundaries and Trade Areas",
+    "description": "A trade area is the territory from which a property draws customers, residents, workers or tenants. It is better defined by real travel and competition patterns than by drawing a convenient circle on a map.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/243-real-estate-market-cycles": {
+    "title": "Real Estate Market Cycles",
+    "description": "Real estate markets move through periods of expansion, oversupply, slowdown and recovery rather than growing at a constant rate. Understanding cycles helps distinguish temporary momentum from sustainable demand.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/244-employment-and-economic-demand-drivers": {
+    "title": "Employment and Economic Demand Drivers",
+    "description": "Jobs, wages and the structure of the local economy influence which properties people and businesses can afford. Employment trends are important demand signals but do not translate into housing purchases or leases one-for-one.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/245-population-demographics-and-household-formation": {
+    "title": "Population, Demographics and Household Formation",
+    "description": "Population growth alone is not enough to predict housing demand. The number, size, age structure and changing living arrangements of households help explain how many and what kinds of homes are needed.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/246-housing-affordability-and-income-analysis": {
+    "title": "Housing Affordability and Income Analysis",
+    "description": "Housing affordability measures whether a household can sustainably pay for a suitable home, not merely whether it can obtain a mortgage. Comparing prices, rents, incomes and borrowing costs reveals which market segments face the greatest pressure.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/247-property-supply-and-inventory-analysis": {
+    "title": "Property Supply and Inventory Analysis",
+    "description": "Property supply includes the buildings already in use and the units currently available for purchase or lease. Distinguishing total stock from active inventory prevents errors in estimating competition and scarcity.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/248-development-pipelines-and-future-supply": {
+    "title": "Development Pipelines and Future Supply",
+    "description": "Future supply consists of properties that may enter a market after current observation dates. Analyzing projects by their true stage helps forecast competition without treating every announced building as guaranteed inventory.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/249-zoning-capacity-and-land-availability-analysis": {
+    "title": "Zoning Capacity and Land Availability Analysis",
+    "description": "Theoretical zoning capacity is the amount of development that rules could allow, not the amount the market can immediately build. Land analysis must combine planning permissions with ownership, physical constraints and financial feasibility.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/250-vacancy-rates-and-net-absorption": {
+    "title": "Vacancy Rates and Net Absorption",
+    "description": "Vacancy shows how much space is empty at a point in time, while net absorption shows how occupied space has changed over a period. Together they reveal whether demand is keeping pace with additions to property stock.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/251-rental-price-trends-and-market-rent-analysis": {
+    "title": "Rental Price Trends and Market Rent Analysis",
+    "description": "Rent analysis estimates the payment a typical tenant would agree to for comparable space under current conditions. Trends must distinguish advertised asking rent from achieved effective rent after discounts and incentives.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/252-transaction-volume-and-market-liquidity": {
+    "title": "Transaction Volume and Market Liquidity",
+    "description": "Transaction volume measures how much property actually changes hands, whereas market liquidity describes how readily an asset can be sold without a large price concession. A market with high prices can still be difficult to exit.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/253-days-on-market-and-months-of-supply": {
+    "title": "Days on Market and Months of Supply",
+    "description": "Days on market estimates how long properties are advertised before a sale or another defined endpoint. Months of supply compares the available stock with the pace of sales, helping analysts judge market balance.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/254-property-price-indices-and-median-prices": {
+    "title": "Property Price Indices and Median Prices",
+    "description": "Median transaction prices summarize what sold recently, while price indices aim to measure how underlying property values changed over time. Using both avoids mistaking a shift in the mix of homes for genuine appreciation.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/255-interest-rates-inflation-and-exchange-rate-effects": {
+    "title": "Interest Rates, Inflation and Exchange Rate Effects",
+    "description": "Interest rates, inflation and exchange rates influence property prices by changing borrowing costs, construction expenses, investor returns and purchasing power. Their effects vary by market and can offset each other.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/256-migration-and-population-mobility": {
+    "title": "Migration and Population Mobility",
+    "description": "Migration changes where households need housing and where employers need space. Analysts must consider arrivals, departures, temporary relocation and commuting rather than assuming every new resident buys a home.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/257-transportation-infrastructure-and-walkability": {
+    "title": "Transportation, Infrastructure and Walkability",
+    "description": "Transport and public infrastructure affect a property’s usefulness, operating costs and attractiveness. Good accessibility is about reachable destinations and reliable services, not only distance to a road or station.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/258-geographic-information-systems-for-real-estate": {
+    "title": "Geographic Information Systems for Real Estate",
+    "description": "Geographic information systems (GIS) combine mapped locations with data about people, buildings, infrastructure and hazards. They let analysts investigate spatial relationships that ordinary spreadsheets hide.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/259-neighborhood-segmentation-and-spatial-comparisons": {
+    "title": "Neighborhood Segmentation and Spatial Comparisons",
+    "description": "Neighborhood segmentation groups locations with similar market conditions so analysts can compare genuinely competing places. It is useful for spotting local variation, but badly chosen geographic boundaries can create false patterns.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/260-location-scoring-and-property-heatmaps": {
+    "title": "Location Scoring and Property Heatmaps",
+    "description": "A location score combines several site attributes into one comparable indicator. Heatmaps make patterns easy to see, but the weight assigned to each factor can change which property looks best.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/261-competitive-property-supply-and-market-positioning": {
+    "title": "Competitive Property Supply and Market Positioning",
+    "description": "Competitive supply analysis asks which existing and upcoming properties a target buyer or tenant would realistically choose instead. Understanding those alternatives helps price, design and differentiate a project.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/262-climate-flood-and-environmental-risk-mapping": {
+    "title": "Climate, Flood and Environmental Risk Mapping",
+    "description": "Location-specific hazards can damage property, disrupt access and increase future costs. Climate and environmental maps are useful screening tools, but physical inspection and specialist assessments remain essential.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/263-market-forecasting-and-scenario-modeling": {
+    "title": "Market Forecasting and Scenario Modeling",
+    "description": "Market forecasting estimates future demand, supply, rents and prices using explicit assumptions. Scenarios show a range of plausible outcomes rather than pretending one number is a guaranteed future.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/264-real-estate-data-quality-bias-and-limitations": {
+    "title": "Real Estate Data Quality, Bias and Limitations",
+    "description": "Property analysis is only as credible as its underlying records and definitions. Missing transactions, duplicate listings, selective coverage and delayed updates can make precise-looking market statistics unreliable.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/265-market-research-reports-and-analytical-dashboards": {
+    "title": "Market Research Reports and Analytical Dashboards",
+    "description": "A market report turns dispersed property data into an auditable decision document; a dashboard helps users monitor the same indicators over time. Both should explain what the numbers mean and how reliable they are.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/266-real-estate-marketing-strategy-and-positioning": {
+    "title": "Real Estate Marketing Strategy and Positioning",
+    "description": "A property marketing strategy identifies the right audience, explains why the asset suits that audience and chooses channels to convert interest into qualified viewings or offers. It starts with the property and local market, not with buying advertisements.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/267-target-audiences-and-buyer-personas": {
+    "title": "Target Audiences and Buyer Personas",
+    "description": "Buyer personas are evidence-based descriptions of customer needs, financial constraints and decision processes. They help tailor property information without assuming that people with the same demographic characteristics all want the same home.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/268-property-value-propositions-and-marketing-messages": {
+    "title": "Property Value Propositions and Marketing Messages",
+    "description": "A property value proposition explains the concrete advantage an occupier or investor obtains relative to realistic alternatives. Strong messages translate verified features into benefits without hiding important trade-offs.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/269-property-listing-copywriting": {
+    "title": "Property Listing Copywriting",
+    "description": "An effective property listing makes key facts easy to find and helps people decide whether the property deserves closer examination. Clear structure and accuracy matter more than extravagant adjectives.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/270-property-photography-styling-and-home-staging": {
+    "title": "Property Photography, Styling and Home Staging",
+    "description": "Property photography communicates layout, light, scale and condition before a viewing, while staging helps prospective occupants understand how a space can function. Presentation should increase clarity without altering the facts of the property.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/271-video-marketing-floor-plans-and-virtual-tours": {
+    "title": "Video Marketing, Floor Plans and Virtual Tours",
+    "description": "Video, floor plans and virtual tours allow buyers to understand a property's layout and flow before booking a viewing. Combining complementary formats helps qualify interest while reducing mistaken expectations.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/272-real-estate-portals-and-listing-syndication": {
+    "title": "Real Estate Portals and Listing Syndication",
+    "description": "Property portals aggregate listings so buyers and tenants can search a market in one place. Listing syndication republishes authorized listing data to multiple channels, increasing reach but introducing accuracy and rights-management risks.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/273-real-estate-websites-and-local-seo": {
+    "title": "Real Estate Websites and Local SEO",
+    "description": "A real estate website should help visitors find reliable property information and contact the right professional. Local SEO improves the discoverability of relevant pages and business details in location-based searches without guaranteeing rankings.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/274-digital-advertising-and-audience-targeting": {
+    "title": "Digital Advertising and Audience Targeting",
+    "description": "Paid search, display and social advertising can attract property enquiries on a measurable budget. Housing advertisements require particular care because some platforms restrict audience targeting to reduce discrimination.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/275-social-media-and-content-marketing": {
+    "title": "Social Media and Content Marketing",
+    "description": "Content marketing builds recognition and trust by helping people understand properties, neighborhoods and transactions. Social media distributes this material and supports conversation, but attention does not automatically produce business.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/276-offline-advertising-and-property-marketing-events": {
+    "title": "Offline Advertising and Property Marketing Events",
+    "description": "Signs, printed materials, referral events and property open houses can reach people outside digital channels. Their value comes from local relevance, credible presentation and follow-up—not simply the number of attendees.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/277-landing-pages-and-lead-generation-funnels": {
+    "title": "Landing Pages and Lead Generation Funnels",
+    "description": "A landing page turns a specific property or service offer into a clear next step, such as booking a viewing. A lead generation funnel describes how people move from seeing an offer to making a qualified enquiry and, eventually, a transaction.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/278-real-estate-crm-and-sales-pipelines": {
+    "title": "Real Estate CRM and Sales Pipelines",
+    "description": "A customer relationship management system (CRM) records client needs, communications, listings and next steps in one place. A pipeline represents the stages of real opportunities and helps an agency prevent contacts and deadlines from being forgotten.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/279-lead-qualification-nurturing-and-automation": {
+    "title": "Lead Qualification, Nurturing and Automation",
+    "description": "Lead qualification determines whether an enquiry represents a realistic opportunity; nurturing supplies useful information until the person is ready to act. Automation can deliver timely updates, but it must respect communication preferences and privacy rules.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/280-marketing-attribution-and-performance-metrics": {
+    "title": "Marketing Attribution and Performance Metrics",
+    "description": "Marketing attribution attempts to connect enquiries and deals to the channels that influenced them. Performance metrics make campaigns comparable, but a single channel label rarely captures the full journey of a real estate client.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/281-conversion-rate-optimization-and-a-b-testing": {
+    "title": "Conversion Rate Optimization and A/B Testing",
+    "description": "Conversion rate optimization (CRO) improves the share of visitors who complete a useful action without misleading them. A/B testing compares alternatives under controlled conditions to distinguish evidence from guesswork.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/282-marketing-budgets-and-campaign-roi": {
+    "title": "Marketing Budgets and Campaign ROI",
+    "description": "A marketing budget allocates limited spending across channels, properties and the sales cycle. Campaign ROI relates the resulting incremental benefit to its cost, requiring careful treatment of commission, timing and attribution.",
+    "image": "/seo/realestate.jpg"
+  },
+  "/theories/283-ethical-advertising-ai-media-and-representation": {
+    "title": "Ethical Advertising, AI Media and Representation",
+    "description": "Ethical real estate advertising presents material property facts accurately and gives prospective clients fair access to information. AI-written descriptions, virtual staging and synthetic images introduce new risks when an edited representation is confused with an actual property.",
+    "image": "/seo/realestate.jpg"
+  }
+}

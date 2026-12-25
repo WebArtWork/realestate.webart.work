@@ -1,0 +1,55 @@
+{
+  "id": 103,
+  "slug": "103-lease-administration-and-recordkeeping",
+  "group": "099",
+  "title": {
+    "en": "Lease Administration and Recordkeeping",
+    "ua": "Адміністрування договорів оренди та облік документів"
+  },
+  "en": {
+    "short": "Lease administration transforms signed contracts into a reliable calendar of rents, deposits, notices, options and responsibilities. Accurate records reduce missed obligations and make disputes easier to investigate.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "A lease abstract captures parties, premises, area, start/end dates, rent, indexation, deposits, permitted use, repair duties, renewal options, break clauses and notice periods. Version control should identify amendments, side letters, handover reports and the operative signed copy. Financial and operational records require access control and retention policies."
+      },
+      {
+        "title": "How to apply",
+        "text": "Enter critical dates in a tracked system with reminders sufficiently before notice deadlines. Reconcile the rent schedule with invoices and bank entries; store scanned originals securely and validate amendments before modifying recurring charges. Review unusual clauses with qualified counsel when needed."
+      },
+      {
+        "title": "Practical example",
+        "text": "A shop lease begins 1 January and allows a break after three years only if notice is served six months earlier. A system reminder eight months ahead gives the manager time to verify the right and obtain owner instructions."
+      },
+      {
+        "title": "Limits",
+        "text": "An unsigned draft is not a substitute for the executed agreement. Local law can impose terms not stated in the contract, and an automated reminder cannot replace legal review of a valid notice or indexation clause."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Адміністрування оренди перетворює підписаний договір на контрольований календар платежів, депозитів, повідомлень, опцій та відповідальності. Якісний облік зменшує ризик пропустити строки й допомагає розбирати спори.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Картка договору містить сторони, приміщення, площу, дати, ставку, індексацію, депозит, дозволене використання, ремонтні обов’язки, продовження, дострокове припинення та строки попередження. Зберігайте чинну підписану версію, додаткові угоди, листи й акти передачі з історією змін."
+      },
+      {
+        "title": "Як застосовувати",
+        "text": "Занесіть ключові дати в систему та налаштуйте завчасні нагадування. Звіряйте графік нарахувань з рахунками й оплатами, обмежуйте доступ до персональних документів. Перед зміною регулярної ставки перевіряйте письмові підстави."
+      },
+      {
+        "title": "Приклад",
+        "text": "Оренда магазину починається 1 січня і дозволяє припинення через три роки лише за повідомлення шістьма місяцями раніше. Нагадування за вісім місяців дає час перевірити умови та погодити рішення власника."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Непідписаний проєкт не замінює чинний договір. Закон може встановлювати обов’язки поза текстом контракту, а нагадування не гарантує юридичної чинності повідомлення чи індексації."
+      }
+    ]
+  },
+  "references": [
+    "https://www.iremlearning.org/local/catalog/view/product.php?productid=17",
+    "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/real-estate-standards/commercial-property-management-in-england-and-wales"
+  ]
+}

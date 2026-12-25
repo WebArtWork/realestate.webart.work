@@ -1,0 +1,55 @@
+{
+  "id": 218,
+  "slug": "218-commercial-real-estate-asset-classes",
+  "group": "218",
+  "title": {
+    "en": "Commercial Real Estate Asset Classes",
+    "ua": "Класи комерційної нерухомості"
+  },
+  "en": {
+    "short": "Commercial real estate comprises properties held or used primarily for business or investment income, including offices, retail, industrial, multifamily and specialist facilities. Each asset class has different demand drivers, leases, operating risks and valuation metrics.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Offices depend on workplace demand, location and building specification; retail on customer spending and footfall; industrial facilities on supply chains, access and handling capability. Multifamily relies on household formation and residential rents, while hotels depend on nightly demand and operating performance. Healthcare, self-storage and data centers introduce specialized technical or regulatory risks. Asset class is not the same as investment quality: a weak building in a strong sector may still underperform."
+      },
+      {
+        "title": "How to apply",
+        "text": "Classify the property by its actual use and cash-flow model, not marketing labels. Compare leases, occupancy, tenant concentration, operating costs, capital needs and market supply. Select sector-appropriate indicators before comparing assets and account for conversions between uses, which can change capital and permission requirements."
+      },
+      {
+        "title": "Practical example",
+        "text": "Two properties each generate €100,000 NOI: a leased warehouse with one creditworthy tenant and a hotel with volatile nightly bookings. Their cash-flow stability, management burden, capital expenditure and cap rates need not match simply because NOI is equal."
+      },
+      {
+        "title": "Limits",
+        "text": "Market conventions differ: some regions class multifamily as residential rather than commercial. Sector averages cannot replace property-level underwriting."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Комерційна нерухомість включає офіси, торгівлю, склади, багатоквартирні орендні комплекси та спеціалізовані об'єкти, що використовуються для бізнесу чи інвестиційного доходу. Кожен клас має власні джерела попиту, структуру оренди та ризики.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Офіси залежать від потреб у робочому просторі, локації й характеристик будівлі; торгівля — від покупців та потоку відвідувачів; індустріальні об'єкти — від логістики і доступу. Орендне житло залежить від домогосподарств, готелі — від попиту на короткі проживання та операційної ефективності. Дата-центри, медичні об'єкти й self-storage додають технічні й регуляторні вимоги. Належність до привабливого сегмента ще не означає добру інвестицію."
+      },
+      {
+        "title": "Як застосувати",
+        "text": "Класифікуйте актив за фактичним використанням і моделлю доходу. Порівнюйте договори, заповненість, концентрацію орендарів, експлуатаційні витрати, капітальні потреби й локальну пропозицію. Для кожного сегмента використовуйте відповідні метрики та оцінюйте можливість зміни призначення."
+      },
+      {
+        "title": "Приклад",
+        "text": "Склад з одним надійним орендарем і готель мають по 100 000 євро NOI. Проте передбачуваність надходжень, ризик вакансії, потреби в управлінні та ставки капіталізації можуть суттєво відрізнятися."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Класифікації різняться: багатоквартирні орендні будинки іноді відносять до житлового, а не комерційного сегмента. Середні показники не замінюють аналіз активу."
+      }
+    ]
+  },
+  "references": [
+    "https://www.ccim.com/education/courses/ci-102-market-analysis-commercial-investment-real-estate",
+    "https://www.investor.gov/introduction-investing/investing-basics/glossary/real-estate-investment-trust-reit"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": 13,
+  "slug": "013-property-measurement-and-area-standards",
+  "group": "001",
+  "title": {
+    "en": "Property Measurement and Area Standards",
+    "ua": "Вимірювання площі нерухомості та стандарти"
+  },
+  "en": {
+    "short": "Floor area may be measured using external walls, internal dimensions or usable space, producing different numbers for the same building. Measurement standards make prices and rents comparable only when the basis is identified.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Land area, gross building area, interior floor area and usable or lettable area are different quantities. The IPMS: All Buildings standard provides a common framework for reporting property measurements, but local laws and lease conventions may use different definitions. Balconies, internal partitions, stairs, shafts, terraces and shared corridors can change reported area depending on the method."
+      },
+      {
+        "title": "How to assess",
+        "text": "Ask for the measurement basis, floor-by-floor drawings, included and excluded spaces, survey date and measurement accuracy. For price comparisons, calculate price per square meter using the *same* type of area. For leases, distinguish exclusive unit space from a share of common areas. Do not silently convert one advertised number into another."
+      },
+      {
+        "title": "Practical example",
+        "text": "Office A advertises 200 m² based on total internal floor space, including shared facilities; Office B lists 170 m² of exclusive usable space. The price per square meter is misleading until both are measured or reconciled to a comparable basis."
+      },
+      {
+        "title": "Limits",
+        "text": "A standard is a method of measurement, not proof of legal ownership or planning compliance. Contract definitions and statutory measurement obligations prevail where applicable."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Площу будівлі можна вимірювати за зовнішнім контуром, внутрішніми межами або корисним простором — і отримати різні числа. Стандарти дають змогу порівнювати об’єкти, якщо відома методика.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Площа ділянки, загальна площа будівлі, внутрішня площа й корисна площа не є тотожними. Стандарт IPMS: All Buildings пропонує узгоджені правила вимірювання, однак національні норми та договори можуть використовувати власні визначення. Балкони, перегородки, сходи, шахти й коридори іноді включаються до показника, іноді — ні."
+      },
+      {
+        "title": "Як перевіряти",
+        "text": "Запитайте методику, плани поверхів, перелік включених площ, дату обмірів і допустиму похибку. Для порівняння ціни за квадратний метр обов’язково використовуйте однакову базу. Для оренди відрізняйте приміщення виняткового користування від частки спільних зон. Не підставляйте площу з оголошення без пояснення її походження."
+      },
+      {
+        "title": "Приклад",
+        "text": "Офіс А рекламують як 200 м² із часткою спільних просторів, а офіс Б — як 170 м² суто корисної площі. Проста ціна за метр може показати хибну перевагу. Перерахунок потребує спільного стандарту."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Стандарт вимірювання не підтверджує право власності чи законність перепланування. Якщо договір або закон встановлює спеціальне визначення площі, слід застосовувати саме його."
+      }
+    ]
+  },
+  "references": [
+    "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/real-estate-standards/international-property-measurement-standards"
+  ]
+}

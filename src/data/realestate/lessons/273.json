@@ -1,0 +1,55 @@
+{
+  "id": 273,
+  "slug": "273-real-estate-websites-and-local-seo",
+  "group": "266",
+  "title": {
+    "en": "Real Estate Websites and Local SEO",
+    "ua": "Сайти нерухомості та локальна пошукова оптимізація"
+  },
+  "en": {
+    "short": "A real estate website should help visitors find reliable property information and contact the right professional. Local SEO improves the discoverability of relevant pages and business details in location-based searches without guaranteeing rankings.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Organic search visibility depends on crawlability, useful original content, understandable page structure and technical quality. Property pages need clear titles, accurate locations, readable specifications, current status and meaningful internal links. Area guides can explain transport, amenities and market characteristics rather than merely repeating listings. Business profiles and consistent contact details support a discoverable local business presence."
+      },
+      {
+        "title": "How to apply",
+        "text": "Create unique listing URLs, logical category pages and neighborhood information with transparent authorship and update dates. Check mobile performance, secure delivery, indexability, canonical URLs for duplicate listings, and sitemap freshness. Claim and maintain eligible business profiles with accurate hours and addresses. Use search performance and qualified lead data to identify useful pages, not just high keyword rankings."
+      },
+      {
+        "title": "Practical example",
+        "text": "A brokerage publishes an apartment listing in a district and links it to a guide explaining public transit, parks and property types. A buyer searching for that district reaches the useful guide and can filter currently available listings from there."
+      },
+      {
+        "title": "Limits",
+        "text": "Search engines may not index every page, and no optimization guarantees a first-page position. Thin automatically generated neighborhood pages, misleading claims, outdated listings and fabricated reviews can damage trust. Location data and tracking must respect privacy and consent rules."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Сайт нерухомості має допомагати людям знаходити перевірену інформацію й зв'язуватися з відповідним фахівцем. Локальне SEO полегшує пошук сторінок і даних агентства за географічними запитами, але не гарантує конкретних позицій.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Органічна видимість залежить від доступності сторінок для пошукових систем, корисного оригінального змісту, зрозумілої структури й технічної якості. Сторінка об'єкта має містити точну назву, характеристики, актуальний статус, правильну локацію і переходи на суміжні матеріали. Сторінки районів корисні, якщо пояснюють транспорт, послуги й типи житла, а не лише копіюють оголошення."
+      },
+      {
+        "title": "Як застосувати",
+        "text": "Створіть стабільні URL об'єктів, каталог і корисні описи районів із датами оновлення. Перевіряйте мобільну швидкість, захищене з'єднання, індексацію, канонічні адреси дублів та sitemap. Для агентства, яке відповідає правилам сервісу, підтримуйте актуальний профіль компанії. Оцінюйте не тільки трафік, а й релевантні звернення, які приводить кожна сторінка."
+      },
+      {
+        "title": "Приклад",
+        "text": "Агентство публікує сторінку квартири та довідник району з описом транспортного сполучення і парків. Людина знаходить довідник через пошук і переходить до доступних зараз об'єктів."
+      },
+      {
+        "title": "Обмеження",
+        "text": "SEO не дає гарантованого місця в результатах. Масові порожні сторінки, неправдиві відгуки та застаріла ціна псують репутацію. Аналітика й контактні форми повинні поважати приватність користувачів."
+      }
+    ]
+  },
+  "references": [
+    "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+    "https://developers.google.com/search/docs/appearance/establish-business-details"
+  ]
+}

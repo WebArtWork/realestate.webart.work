@@ -1,0 +1,55 @@
+{
+  "id": 233,
+  "slug": "233-occupancy-absorption-and-tenant-retention",
+  "group": "218",
+  "title": {
+    "en": "Occupancy, Absorption and Tenant Retention",
+    "ua": "Заповненість, поглинання площ та утримання орендарів"
+  },
+  "en": {
+    "short": "Occupancy measures how much space is occupied, absorption measures the change in occupied stock, and retention shows how successfully existing tenants are kept. These metrics describe different aspects of commercial property performance.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Physical occupancy is occupied area divided by total relevant area; economic occupancy compares realized rent with potential rent under a defined method. Net absorption is the change in occupied floor area over a period, commonly adjusted in market statistics for inventory changes where specified. A building can be 95% occupied yet lose tenants and require expensive incentives to maintain that level. Tenant retention may be measured by renewed tenant count, area or rent; the denominator must be clear. Absorption is a market or portfolio flow, not the same as the number of signed leases."
+      },
+      {
+        "title": "How to apply",
+        "text": "Define measurement scope and period. Report beginning and ending occupied area, new leasing, move-outs, renewals and vacant stock. Reconcile occupancy with rent collections; segment expirations by tenant size and quality. Compare rent and renewal incentives with the cost of re-leasing and downtime."
+      },
+      {
+        "title": "Practical example",
+        "text": "A market starts a quarter with 100,000 m² occupied and ends with 103,000 m² occupied under a consistent inventory definition. Net absorption is +3,000 m². If 8,000 m² of new buildings completed meanwhile, the vacancy rate may still rise."
+      },
+      {
+        "title": "Limits",
+        "text": "Data vendors may define inventory, pre-leasing and absorption differently. Strong occupancy does not prove tenant satisfaction or cash profitability."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Заповненість показує частку зайнятих площ, поглинання — зміну загального обсягу зайнятих площ, а утримання — наскільки успішно власник зберігає орендарів. Це різні, але взаємопов'язані показники.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Фізична заповненість — це зайнята площа до відповідної загальної; економічна — фактично отримувана оренда порівняно з потенційною за визначеною методикою. Чисте поглинання — зміна обсягу зайнятих площ за період із потрібними поправками на структуру фонду. Будинок може мати 95% заповнення, але втрачати орендарів і витрачати значні суми на заміну. Утримання вимірюють за кількістю договорів, площею або доходом, явно вказуючи базу. Поглинання не дорівнює числу підписаних договорів."
+      },
+      {
+        "title": "Як застосувати",
+        "text": "Встановіть площу, період і знаменники. Звітуйте про зайняті площі на початку й наприкінці, нові заселення, виїзди, продовження та вакансію. Звіряйте заповненість із надходженнями. Порівнюйте вартість утримання орендаря з вакансією й новими комісіями."
+      },
+      {
+        "title": "Приклад",
+        "text": "На початку кварталу в субринку зайнято 100 000 м², наприкінці — 103 000 м² за однаковою методикою. Чисте поглинання +3 000 м², але якщо ввели 8 000 м² нових будівель, вакансія може зрости."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Постачальники даних по-різному трактують обсяг пропозиції й попередню оренду. Висока заповненість не гарантує прибутковість."
+      }
+    ]
+  },
+  "references": [
+    "https://www.ccim.com/education/courses/ci-102-market-analysis-commercial-investment-real-estate",
+    "https://www.ccim.com/education/courses/ci-101-financial-analysis-commercial-investment-real-estate"
+  ]
+}

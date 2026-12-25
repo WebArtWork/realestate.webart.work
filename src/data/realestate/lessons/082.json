@@ -1,0 +1,55 @@
+{
+  "id": 82,
+  "slug": "082-unit-price-and-area-based-valuation",
+  "group": "074",
+  "title": {
+    "en": "Unit Price and Area-Based Valuation",
+    "ua": "Оцінювання за ціною одиниці площі"
+  },
+  "en": {
+    "short": "Unit-price analysis compares real estate using a standardized measure such as price per square meter, per square foot, per apartment or per hectare. It offers a fast benchmark but works only when the underlying area and property characteristics are truly comparable.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Price per unit equals relevant transaction price divided by a consistently defined measurement. Residential properties may distinguish internal, usable, gross or saleable area; commercial buildings may distinguish rentable and usable area. Land can be compared per square meter or hectare, while hotels and multifamily assets may require per-key or per-unit metrics. Unit prices still reflect location, building quality, age, rights and market conditions."
+      },
+      {
+        "title": "How to apply",
+        "text": "Verify which area standard was used for every property, clean anomalies, segment comparables by type and location, and calculate a range or distribution rather than blindly applying an average. Check the influence of terraces, parking and common areas, and adjust for important physical or legal differences before selecting a unit rate."
+      },
+      {
+        "title": "Practical example",
+        "text": "If credible comparable transactions suggest €2,400 per usable square meter for similar flats and the subject has 70 m² of verified usable area, the initial benchmark is 70 × €2,400 = €168,000. It still requires condition and location review."
+      },
+      {
+        "title": "Limits",
+        "text": "Dividing asking prices by inconsistent floor areas can create false precision. Very small or unusually large properties may sell at different unit rates, and commercial usable versus rentable areas cannot be mixed casually."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Оцінювання за одиницею порівняння використовує ціну квадратного метра, квартири, гектара чи іншої узгодженої величини. Це зручний швидкий орієнтир, але лише за однакових визначень площі та зіставних характеристик.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Показник дорівнює перевіреній ціні угоди, поділеній на відповідний обсяг. Для житла розрізняють внутрішню, корисну, загальну та інші види площі; для комерційних об’єктів — придатну для використання й орендовану. Землю зіставляють за квадратним метром або гектаром, готелі — іноді за номером. Питома ціна все одно відображає місце, якість, вік, права та ринок."
+      },
+      {
+        "title": "Як застосовувати",
+        "text": "Перевірте стандарт площі для кожного аналога, очистіть аномалії, розділіть об’єкти за сегментом і локацією, аналізуйте діапазон цін замість одного середнього числа. Уточніть, як враховано тераси, паркування й спільні площі, та внесіть потрібні поправки."
+      },
+      {
+        "title": "Приклад",
+        "text": "Якщо підтверджені угоди показують близько €2 400 за квадратний метр корисної площі схожих квартир, а об’єкт має 70 м² перевіреної корисної площі, первинний орієнтир — 70 × €2 400 = €168 000. Стан і місце все одно потрібно оцінити."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Ділення цін оголошень на площі різного визначення створює хибну точність. Дуже малі чи великі об’єкти мають іншу питому ціну, а корисну та орендовану площу комерційних будівель не можна довільно змішувати."
+      }
+    ]
+  },
+  "references": [
+    "https://www.ricsfirms.com/glossary/what-is-comparable-evidence/",
+    "https://ivsc.org/standards/"
+  ]
+}

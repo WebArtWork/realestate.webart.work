@@ -1,0 +1,55 @@
+{
+  "id": 105,
+  "slug": "105-move-in-procedures-and-security-deposits",
+  "group": "099",
+  "title": {
+    "en": "Move-In Procedures and Security Deposits",
+    "ua": "Заселення орендарів і забезпечувальні депозити"
+  },
+  "en": {
+    "short": "A documented move-in process establishes initial property condition, keys, meter readings and tenant responsibilities. Security deposits provide limited financial protection but are often subject to strict local handling and refund rules.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "An effective checklist covers identity and lease confirmation, initial payments, property inventory, photographs, condition report, meters, manuals, access codes and contact routes. A deposit is not automatically prepaid rent or owner profit. Regulations may prescribe caps, separate accounts, interest, permitted deductions and time limits for repayment."
+      },
+      {
+        "title": "How to apply",
+        "text": "Inspect the property with the occupant where feasible, sign a dated condition report, document existing marks and test safety-critical devices. Record deposits separately in the ledger and disclose how deductions are assessed. Give tenants emergency contacts and straightforward reporting instructions."
+      },
+      {
+        "title": "Practical example",
+        "text": "The report notes a pre-existing scratch on a kitchen counter and records electricity at 8,240 kWh. On departure, the manager cannot fairly charge the tenant for that documented scratch merely because a deposit is held."
+      },
+      {
+        "title": "Limits",
+        "text": "Digital photos without dates or context may not prove responsibility. Normal wear and damage are not synonymous; local tenant law governs deductions, storage and dispute processes."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Документоване заселення фіксує початковий стан житла, передані ключі, показники лічильників і обов’язки сторін. Забезпечувальний депозит захищає власника лише в допустимих законом межах.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Контрольний список містить підтвердження договору, стартові оплати, опис майна, фото, акт стану, лічильники, інструкції, доступи та контакти. Депозит не є автоматично доходом власника чи передоплатою останнього місяця. Закон може встановлювати ліміт суми, окреме зберігання, відсотки, дозволені утримання та строки повернення."
+      },
+      {
+        "title": "Як застосовувати",
+        "text": "Огляньте приміщення разом із мешканцем, підпишіть датований акт, зафіксуйте наявні подряпини й перевірте критичні пристрої безпеки. Ведіть окремий облік депозиту та зрозуміло поясніть можливі відрахування."
+      },
+      {
+        "title": "Приклад",
+        "text": "В акті є стара подряпина стільниці й показник електроенергії 8 240 кВт·год. Під час виселення не можна справедливо списати цю раніше зафіксовану подряпину на орендаря тільки через наявність депозиту."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Фото без дати й контексту можуть бути слабким доказом. Нормальне зношення і пошкодження — різні речі; правомірність утримань визначає місцеве законодавство."
+      }
+    ]
+  },
+  "references": [
+    "https://www.iremlearning.org/local/catalog/view/product.php?productid=17",
+    "https://www.iremlearning.org/local/catalog/view/product.php?productid=72"
+  ]
+}

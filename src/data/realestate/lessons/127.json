@@ -1,0 +1,56 @@
+{
+  "id": 127,
+  "slug": "127-development-site-due-diligence",
+  "group": "123",
+  "title": {
+    "en": "Development Site Due Diligence",
+    "ua": "Комплексна перевірка ділянки перед девелопментом"
+  },
+  "en": {
+    "short": "Development due diligence investigates whether a proposed project can legally, physically and commercially proceed. It converts hidden assumptions about the land into evidence, unresolved questions and price adjustments.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Due diligence combines title and boundary checks, rights of access, planning constraints, taxes, leases, utilities, ground conditions, contamination, drainage, neighboring uses and known disputes. Findings should distinguish a fatal defect from a curable issue, quantify remediation costs and identify who bears each risk. Documents must be recent, complete and tied to the correct parcel."
+      },
+      {
+        "title": "How to apply",
+        "text": "Build a document request list and a due-diligence register with owner, deadline, evidence, severity and next action. Engage lawyers, surveyors, engineers and environmental professionals where indicated. Prepare a red-flag report and update the development appraisal before waiving contract conditions or closing."
+      },
+      {
+        "title": "Practical example",
+        "text": "A site advertised as having road access has only a narrow private easement that may not permit construction vehicles. Engineering and legal reviews indicate a €75,000 alternative access solution. The buyer can renegotiate, seek a condition precedent or reject the site."
+      },
+      {
+        "title": "Limits",
+        "text": "A clean title search does not prove safe soil or adequate utility supply. Public records may be incomplete, and some risks become visible only after invasive testing. Never treat due diligence as a single online checklist."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Комплексна перевірка з’ясовує, чи можливо реалізувати проєкт юридично, фізично й економічно. Її результат — підтверджені факти, перелік невирішених ризиків та обґрунтовані зміни ціни або умов угоди.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Перевірка охоплює право власності, межі, доступ, договори оренди, містобудівні умови, податки, мережі, ґрунти, забруднення, відведення води, сусідні об’єкти й судові спори. Для кожної знахідки визначають критичність, способи усунення, вартість і відповідального."
+      },
+      {
+        "title": "Як діяти",
+        "text": "Складіть реєстр документів, строків і ризиків. Залучіть юриста, геодезиста, інженера та еколога за потреби. До зняття умов із договору підготуйте звіт про критичні ризики й оновіть фінансову модель."
+      },
+      {
+        "title": "Приклад",
+        "text": "Продавець обіцяє зручний заїзд, але є лише вузький приватний сервітут, який може не підходити для будтехніки. Альтернативний під’їзд коштуватиме €75 000; покупець має підстави змінити ціну, умови або відмовитися."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Відсутність правових проблем не доводить придатність ґрунту чи потужність мереж. Публічні реєстри можуть бути неповними, а частину дефектів виявляють тільки спеціальні дослідження."
+      }
+    ]
+  },
+  "references": [
+    "https://learning.uli.org/courses/foundations-of-the-development-process",
+    "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/valuation-standards/valuation-of-development-property",
+    "https://www.epa.gov/brownfields/brownfields-all-appropriate-inquiries"
+  ]
+}

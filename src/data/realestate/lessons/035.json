@@ -1,0 +1,55 @@
+{
+  "id": 35,
+  "slug": "035-handling-objections-and-concessions",
+  "group": "021",
+  "title": {
+    "en": "Handling Objections and Concessions",
+    "ua": "Опрацювання заперечень і поступок"
+  },
+  "en": {
+    "short": "A buyer’s objection may signal missing information, genuine risk or a mismatch with priorities. Effective responses clarify the concern and trade concessions transparently rather than dismissing it.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Typical objections concern price, building condition, location, financing, timing and operating costs. Distinguish factual errors from preferences and legitimate defects. Concessions may involve price, repairs, included equipment or completion time; their value to the parties can differ. Concessions should not conceal safety issues or substitute for disclosures."
+      },
+      {
+        "title": "How to apply",
+        "text": "Listen without interrupting, restate the objection, ask what evidence would resolve it and verify that evidence. Where an issue is real, discuss alternatives such as inspection, repairs or price changes. Record concessions with scope, cost, deadline and responsibility in the agreement."
+      },
+      {
+        "title": "Practical example",
+        "text": "A buyer objects to an old heating system. Instead of calling it “fine,” the agent proposes obtaining a service history and a contractor estimate. The parties may then negotiate an explicit repair allowance."
+      },
+      {
+        "title": "Limits",
+        "text": "Some objections are not negotiable, especially legal defects or health hazards. Never promise unknown renovation costs, exaggerate warranties or pressure vulnerable clients."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Заперечення покупця може означати нестачу інформації, реальний ризик або невідповідність його потребам. Ефективна відповідь починається з уточнення проблеми, а не зі спроби її знецінити.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Найчастіші заперечення стосуються ціни, стану будівлі, локації, кредиту, строків і витрат на утримання. Важливо відрізняти помилковий факт від смаку та від справжнього дефекту. Поступками можуть бути знижка, ремонт, обладнання, яке залишається, або інша дата передачі. Вони не повинні приховувати небезпеки чи замінювати обов’язкове розкриття інформації."
+      },
+      {
+        "title": "Як застосовувати",
+        "text": "Вислухайте клієнта, перефразуйте зауваження та запитайте, яке підтвердження допоможе ухвалити рішення. Для реальної проблеми запропонуйте огляд, ремонт або зміну ціни. Усі поступки оформлюйте з чітким обсягом робіт, сумою, строком і відповідальною стороною."
+      },
+      {
+        "title": "Приклад",
+        "text": "Покупець сумнівається через стару систему опалення. Замість твердження «все добре» агент пропонує знайти сервісні документи й отримати кошторис майстра. Після цього сторони можуть погодити конкретну компенсацію."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Юридичні дефекти та загрози здоров’ю не завжди можна компенсувати поступкою. Не обіцяйте неперевіреної вартості ремонту, гарантій чи результатів експертизи."
+      }
+    ]
+  },
+  "references": [
+    "https://www.rics.org/profession-standards/rics-standards-and-guidance/conduct-competence/rules-of-conduct/roc-case-studies-01",
+    "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/real-estate-standards/real-estate-agency-and-brokerage"
+  ]
+}

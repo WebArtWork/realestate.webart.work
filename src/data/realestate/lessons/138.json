@@ -1,0 +1,55 @@
+{
+  "id": 138,
+  "slug": "138-hard-costs-soft-costs-and-contingencies",
+  "group": "123",
+  "title": {
+    "en": "Hard Costs, Soft Costs and Contingencies",
+    "ua": "Будівельні, супутні витрати та резерви непередбачених робіт"
+  },
+  "en": {
+    "short": "Development budgets distinguish physical construction costs from professional and transaction-related costs. Contingencies explicitly account for uncertainty without disguising known scope gaps or predictable expenses.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Hard costs are physical site and building works: earthworks, structure, fit-out and utility installation. Soft costs include design, surveys, legal advice, approvals, insurance, finance-related fees and some taxes or marketing costs, depending on the accounting framework. Design contingency covers incomplete documentation; construction contingency covers execution uncertainty; owner reserves address broader project risks. Financing interest and land can be separate budget categories to avoid inconsistent totals."
+      },
+      {
+        "title": "How to apply",
+        "text": "Create a cost taxonomy and specify what each category includes. List known but unpriced scope explicitly, estimate each major risk by probability and impact, and document who may release reserve funds. Reconcile contract contingency with owner contingency so the same allowance is not double counted."
+      },
+      {
+        "title": "Practical example",
+        "text": "A preliminary €4 million hard-cost estimate with a 10% construction contingency adds €400,000. If soft costs are €600,000 and land €900,000, the illustrated subtotal is €5.9 million, before finance, taxes or other excluded items."
+      },
+      {
+        "title": "Limits",
+        "text": "A 10% reserve is an example, not a universal standard. Projects with significant subsurface risk or early conceptual designs may need greater allowances. Contingency does not compensate for unrealistic baseline pricing or design changes that are actually new scope."
+      }
+    ]
+  },
+  "ua": {
+    "short": "У девелоперському бюджеті розрізняють фізичні будівельні витрати та супутні професійні й організаційні витрати. Резерви потрібні для невизначеності, але не можуть замінити прораховані обов’язкові роботи.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Прямі будівельні витрати — це земляні роботи, конструкції, оздоблення та монтаж мереж. Супутні витрати включають проєктування, інженерні дослідження, юридичні послуги, дозволи, страхування й частину адміністративних платежів. Резерв на проєктування покриває неповноту креслень, будівельний резерв — невизначеність виконання, а резерв замовника — інші ризики. Землю та проценти часто показують окремо."
+      },
+      {
+        "title": "Як діяти",
+        "text": "Зафіксуйте, які статті до якої категорії належать. Відомі, але ще не оцінені роботи записуйте окремо. Для ризиків оцінюйте ймовірність і можливі наслідки, визначайте порядок використання резерву, щоб не рахувати одну суму двічі."
+      },
+      {
+        "title": "Приклад",
+        "text": "Для робіт на €4 млн умовні 10% резерву — це €400 000. Разом із €600 000 супутніх витрат і €900 000 землі підсумок становить €5,9 млн без інших виключених позицій."
+      },
+      {
+        "title": "Обмеження",
+        "text": "10% — ілюстрація, а не обов’язкова норма. При слабкому ґрунті чи дуже ранній стадії невизначеність більша. Резерв не виправляє завідомо занижений кошторис."
+      }
+    ]
+  },
+  "references": [
+    "https://knowledge.uli.org/-/media/files/research-reports/2025/development-for-nondevelopers.pdf",
+    "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/valuation-standards/valuation-of-development-property"
+  ]
+}

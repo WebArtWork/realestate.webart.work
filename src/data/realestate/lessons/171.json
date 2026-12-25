@@ -1,0 +1,56 @@
+{
+  "id": 171,
+  "slug": "171-site-preparation-and-earthworks",
+  "group": "170",
+  "title": {
+    "en": "Site Preparation and Earthworks",
+    "ua": "Підготовка будівельного майданчика та земляні роботи"
+  },
+  "en": {
+    "short": "Site preparation makes land safe and workable for construction through surveying, clearing, temporary access, utility checks, drainage and earthmoving. Poor planning can destabilize neighboring property and create major safety hazards.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Earthworks include excavation, cut-and-fill balancing, soil stockpiling, grading, backfilling and compaction. Before excavation, teams must locate buried services and understand existing structures, ground conditions and groundwater. Temporary works such as excavation support, barriers, access roads and erosion control can be just as critical as permanent works. The volume of excavated material differs from compacted fill because soil swells when excavated and changes density after placement."
+      },
+      {
+        "title": "How to apply",
+        "text": "Verify a topographic survey, utility records and geotechnical advice. Prepare access, drainage, spoil-handling and excavation-support plans; coordinate machines and pedestrians. Establish hold points for excavation levels and compaction testing. Maintain protective systems and inspect excavations after conditions change."
+      },
+      {
+        "title": "Practical example",
+        "text": "A basement project assumes excavated soil can all be reused, but some material is unsuitable for structural backfill. The contractor must import approved fill and pay to dispose of excess soil; early material testing would improve the budget."
+      },
+      {
+        "title": "Limits",
+        "text": "Excavation walls may collapse without warning. This lesson is not a method statement for digging; OSHA examples are US-specific, and qualified local safety and geotechnical professionals must determine actual procedures."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Підготовка майданчика забезпечує умови для будівництва через геодезію, розчищення, тимчасові під’їзди, перевірку мереж, дренаж і переміщення ґрунту. Помилки створюють небезпеку для людей та сусідніх споруд.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Земляні роботи включають виїмку, насип, планування рельєфу, тимчасове складування, зворотне засипання та ущільнення ґрунту. Перед початком потрібно визначити підземні мережі, стан сусідніх будівель, ґрунтові води та межі ділянки. Тимчасові кріплення котловану, огорожі, дороги й водовідведення є критичними для безпеки. Об’єм розпушеного ґрунту відрізняється від об’єму ущільненої засипки."
+      },
+      {
+        "title": "Як діяти",
+        "text": "Перевірте геодезичну зйомку, мережі та висновок геотехніка. Сплануйте переміщення техніки, складування, вивезення ґрунту та захист котловану. Встановіть точки контролю глибини виїмки й ущільнення. Після дощу чи зміни умов перевіряйте безпечність виїмок."
+      },
+      {
+        "title": "Приклад",
+        "text": "Під час розроблення котловану припустили, що весь ґрунт підійде для зворотної засипки. Частина матеріалу виявилася непридатною, тому довелося закупити інший і оплатити вивезення старого."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Стінки траншей можуть обвалитися без попередження. Це навчальний огляд, а не інструкція для робіт; захист і процедури визначають компетентні місцеві спеціалісти."
+      }
+    ]
+  },
+  "references": [
+    "https://www.osha.gov/etools/construction/trenching/",
+    "https://www.osha.gov/construction",
+    "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/construction-standards/nrm"
+  ]
+}

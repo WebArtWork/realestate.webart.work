@@ -1,0 +1,56 @@
+{
+  "id": 180,
+  "slug": "180-building-controls-and-automation-systems",
+  "group": "170",
+  "title": {
+    "en": "Building Controls and Automation Systems",
+    "ua": "Системи керування та автоматизації будівель"
+  },
+  "en": {
+    "short": "Building controls monitor and adjust equipment such as heating, ventilation, lighting and access. When designed and commissioned properly, automation can improve comfort, energy performance, fault detection and maintenance response.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "A building management system (BMS) combines sensors, controllers, actuators, communication networks and user interfaces. Typical control sequences adjust temperature, fresh-air supply and lighting schedules according to measured conditions and occupancy; alarms can flag faults or unusual energy use. Interoperability and open protocols can reduce vendor lock-in, while network separation and access permissions help manage cyber risk. A sensor's presence does not prove its calibration or the correctness of the control logic."
+      },
+      {
+        "title": "How to apply",
+        "text": "Start with measurable operational requirements and define normal, occupied, unoccupied and failure modes. Agree on equipment points, alarms, schedules and manual overrides. Test complete sequences during commissioning, set up trend logs, train operators and review results against energy and comfort targets. Maintain a secure inventory of connected devices and software versions."
+      },
+      {
+        "title": "Practical example",
+        "text": "An office's ventilation runs at full output every weekend although the building is empty. A reviewed occupancy schedule and safe setback mode reduce unnecessary runtime, provided required ventilation and moisture controls remain satisfied."
+      },
+      {
+        "title": "Limits",
+        "text": "Automation cannot compensate for badly designed equipment or poor building insulation. Cybersecurity, fire interfaces, privacy and emergency override requirements differ by system and jurisdiction; specialist integration and commissioning are essential."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Системи автоматизації контролюють опалення, вентиляцію, освітлення й доступ. Правильне проєктування та налаштування може покращити комфорт, енергоефективність, виявлення несправностей і швидкість обслуговування.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Система керування будівлею (BMS) об’єднує датчики, контролери, виконавчі пристрої, мережі зв’язку та інтерфейс оператора. Алгоритми можуть змінювати температуру, повітрообмін і освітлення за присутністю людей та показниками датчиків. Тривоги повідомляють про несправності й незвичне споживання. Відкриті протоколи полегшують сумісність, а обмеження доступу й сегментація мереж зменшують кіберризики. Сам факт наявності датчика не гарантує точності вимірювання."
+      },
+      {
+        "title": "Як діяти",
+        "text": "Визначте вимірювані цілі та режими: робочий, нічний, вихідний і аварійний. Описуйте сигнали, графіки, тривоги та ручне керування. Під час пусконалагодження перевіряйте повні сценарії, ведіть журнали трендів, навчайте операторів і контролюйте доступ до пристроїв."
+      },
+      {
+        "title": "Приклад",
+        "text": "В офісі вентиляція працює на повній потужності щовихідних, хоча людей немає. Коректний графік і безпечний режим зниженого навантаження скорочують зайві витрати без порушення вимог до повітря."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Автоматика не усуне помилки в розмірах обладнання чи слабке утеплення. Кібербезпека, протипожежні інтерфейси та аварійні режими потребують фахового налаштування і перевірки."
+      }
+    ]
+  },
+  "references": [
+    "https://www.ashrae.org/technical-resources/standards-and-guidelines/titles-purposes-and-scopes",
+    "https://www.iso.org/standard/68078.html",
+    "https://legacy.wbdg.org/resources/hvac-integration-building-envelope"
+  ]
+}

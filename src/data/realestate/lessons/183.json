@@ -1,0 +1,55 @@
+{
+  "id": 183,
+  "slug": "183-quantity-takeoff-and-bills-of-quantities",
+  "group": "170",
+  "title": {
+    "en": "Quantity Takeoff and Bills of Quantities",
+    "ua": "Підрахунок обсягів робіт і відомість обсягів"
+  },
+  "en": {
+    "short": "A quantity takeoff measures construction work from drawings and specifications, while a bill of quantities organizes the measured items for pricing and comparison. Consistent units and measurement rules make estimates clearer and reduce tender disputes.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Quantities may be expressed as m³ of concrete, m² of plaster, linear meters of pipe or individual doors. A bill of quantities (BOQ) typically includes description, unit, measured quantity, rate and extension (quantity × rate). Measurement rules specify whether openings, laps, waste or accessories are included. RICS NRM 2 provides a detailed measurement framework; NRM 1 supports earlier cost planning. A takeoff is distinct from a fully priced estimate because a measured quantity has no labor or material price by itself."
+      },
+      {
+        "title": "How to apply",
+        "text": "Select one measurement standard and record drawing revisions. Break the project into work packages, identify specifications, measure systematically, and perform independent checks on high-value items. Mark assumptions and provisional quantities. Reconcile changes against the original baseline so the team can see why the BOQ changed."
+      },
+      {
+        "title": "Practical example",
+        "text": "A floor is 12 m by 8 m: net geometric area is 96 m² before deductions or waste. If measured flooring under the chosen rules is 96 m² at €32/m², the line extension is €3,072; trims and underlay may be separate items."
+      },
+      {
+        "title": "Limits",
+        "text": "Missing details and design changes make quantities uncertain. The treatment of waste and openings is rule-dependent; avoid silently adding the same allowance twice."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Підрахунок обсягів визначає кількість робіт за кресленнями та специфікаціями, а відомість обсягів групує позиції для розрахунку ціни. Єдині одиниці й правила вимірювання допомагають порівнювати пропозиції та зменшують суперечки.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Кількості вимірюють у м³ бетону, м² штукатурки, погонних метрах труб або штуках дверей. Відомість обсягів (BOQ) зазвичай містить назву роботи, одиницю, кількість, розцінку й суму (кількість × розцінка). Правила визначають, як враховувати прорізи, нахльости, відходи та допоміжні матеріали. RICS NRM 2 описує детальний обмір робіт, а NRM 1 — попереднє планування вартості."
+      },
+      {
+        "title": "Як застосувати",
+        "text": "Оберіть правила вимірювання й зафіксуйте версію креслень. Поділіть проєкт на пакети, перевірте специфікації, системно обміряйте роботи, а дорогі позиції перевірте повторно. Невідомі кількості позначте як попередні, зміни порівнюйте з базовою відомістю."
+      },
+      {
+        "title": "Приклад",
+        "text": "Приміщення 12 × 8 м має площу 96 м² до можливих вирахувань і запасу. За розцінкою 32 євро/м² позиція становитиме 3 072 євро; плінтуси та підкладка можуть обліковуватися окремо."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Неповні креслення й зміни проєкту знижують точність. Відходи та прорізи враховують за конкретними правилами; не можна подвійно включати той самий резерв."
+      }
+    ]
+  },
+  "references": [
+    "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/construction-standards/nrm",
+    "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/construction-standards"
+  ]
+}

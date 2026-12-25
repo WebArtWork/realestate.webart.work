@@ -1,0 +1,56 @@
+{
+  "id": 88,
+  "slug": "088-discounted-cash-flow-valuation",
+  "group": "074",
+  "title": {
+    "en": "Discounted Cash Flow Valuation",
+    "ua": "Оцінювання методом дисконтування грошових потоків"
+  },
+  "en": {
+    "short": "Discounted cash flow (DCF) valuation models property income, expenditure and sale proceeds over time, then discounts those future amounts to an effective valuation date. It handles changing leases and investment plans more explicitly than a single stabilized-income multiple.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "A property DCF generally forecasts operating inflows, owner-paid expenses, capital expenditure, leasing costs and terminal disposal value, using an appropriate discount rate. Each net cash flow is discounted by the number of periods until receipt. Terminal sale assumptions should reflect sustainable future income and a market-supported exit yield. Unlevered real-estate DCF should not subtract loan payments; an equity DCF can, but then must use an equity discount rate."
+      },
+      {
+        "title": "How to apply",
+        "text": "Model each year or month, starting with lease expiries, rent steps, vacancy and major repairs. Estimate the exit value net of selling expenses, select a consistent nominal or real discount rate, and discount every dated amount. Reconcile DCF with direct capitalization or comparable sales and stress the exit rate and rent growth."
+      },
+      {
+        "title": "Practical example",
+        "text": "An unlevered property is projected to provide €20,000 annual cash flow for three years, and €350,000 net sale proceeds in year three. At 8%, present value ≈ €20,000/1.08 + €20,000/1.08² + €370,000/1.08³ ≈ €329,400, assuming all receipts occur at year-end."
+      },
+      {
+        "title": "Limits",
+        "text": "DCF is highly sensitive to rental growth, terminal value and discount rate. A detailed spreadsheet is not proof of accurate inputs; missing capital expenditure or inconsistent leverage treatment can materially overstate value."
+      }
+    ]
+  },
+  "ua": {
+    "short": "DCF оцінює нерухомість через прогноз доходів, витрат і продажу за роками з переведенням майбутніх сум у вартість на дату оцінки. Метод докладніше за просту капіталізацію враховує зміни договорів та інвестиційні плани.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Модель DCF зазвичай прогнозує орендні надходження, витрати власника, CapEx, витрати на залучення орендарів та майбутню ціну продажу, використовуючи відповідну ставку дисконту. Кожен чистий потік дисконтують за часом до його отримання. Кінцеву ціну обґрунтовують майбутнім стійким доходом та ринковою ставкою виходу. У DCF самого об’єкта платежі за кредитом не віднімають, тоді як у DCF власного капіталу їх враховують разом із відповідною ставкою."
+      },
+      {
+        "title": "Як застосовувати",
+        "text": "Побудуйте помісячний або річний прогноз зі строками договорів, зміною оренди, простоями й великими ремонтами. Визначте ціну виходу за вирахуванням витрат продажу, виберіть узгоджену номінальну чи реальну ставку та дисконтуйте потоки. Зіставте результат з аналогами й прямою капіталізацією, перевірте ставки та приріст оренди."
+      },
+      {
+        "title": "Приклад",
+        "text": "Об’єкт без кредиту має приносити €20 000 потоку щороку протягом трьох років, а наприкінці третього — €350 000 чистих коштів від продажу. За ставки 8% теперішня вартість ≈ €20 000/1,08 + €20 000/1,08² + €370 000/1,08³ ≈ €329 400 за надходжень наприкінці року."
+      },
+      {
+        "title": "Обмеження",
+        "text": "DCF чутливий до зростання оренди, кінцевої ціни та ставки. Детальна таблиця не робить припущення автоматично точними; пропущений CapEx або невірне врахування кредиту суттєво завищують результат."
+      }
+    ]
+  },
+  "references": [
+    "https://ivsc.org/standards/",
+    "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/valuation-standards/red-book/red-book-global",
+    "https://www.ccim.com/education/courses/ci-101-financial-analysis-commercial-investment-real-estate"
+  ]
+}

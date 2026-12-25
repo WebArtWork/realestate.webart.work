@@ -1,0 +1,55 @@
+{
+  "id": 26,
+  "slug": "026-comparative-market-analysis-for-listing-prices",
+  "group": "021",
+  "title": {
+    "en": "Comparative Market Analysis for Listing Prices",
+    "ua": "Порівняльний аналіз ринку для визначення ціни оголошення"
+  },
+  "en": {
+    "short": "A comparative market analysis (CMA) compares similar properties to recommend a plausible asking price. It connects property characteristics, recent sales and current competition without replacing a formal appraisal.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Comparables should resemble the subject in location, type, size, condition, legal status and relevant amenities. Completed sales provide evidence of realized prices; active listings show current competition but not what buyers ultimately pay. Pending transactions can be informative if reliable data are available. Adjustments attempt to account for meaningful differences rather than mechanically averaging all prices."
+      },
+      {
+        "title": "How to apply",
+        "text": "Identify the subject, select a defensible comparison area and recent period, verify transaction facts, reject poor matches and document adjustments. Compare both total price and price per square meter on a consistent area basis. Recommend a range and discuss how seller timing, inventory and likely buyer search thresholds affect the initial ask. Monitor feedback after launch."
+      },
+      {
+        "title": "Practical example",
+        "text": "Three nearby sold apartments differ in renovation quality and floor, while one active listing is priced far above them. Explain why the unsold asking price should not dominate the conclusion, and construct a justified range for the seller."
+      },
+      {
+        "title": "Limits",
+        "text": "A CMA is not necessarily a regulated appraisal and should not be presented as one. Sparse or distorted market data, unusual properties and rapidly changing conditions require greater uncertainty disclosure."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Порівняльний аналіз ринку (CMA) зіставляє схожі об’єкти для обґрунтування стартової ціни. Він враховує недавні продажі, поточні пропозиції та особливості нерухомості, але не замінює професійну оцінку.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Аналоги варто добирати за районом, типом, площею, станом, правовим статусом та зручностями. Завершені угоди показують ціни, які реально сплатили; активні оголошення — конкурентів, але не кінцеві суми продажу. Умови незавершених угод можуть бути корисними, якщо дані достовірні. Коригування враховують суттєві відмінності між об’єктами."
+      },
+      {
+        "title": "Як застосовувати",
+        "text": "Опишіть об’єкт, визначте район і період порівняння, перевірте ціни угод, відкиньте слабкі аналоги та задокументуйте поправки. Порівнюйте загальну ціну й ціну за метр за однакової методики площі. Запропонуйте діапазон і поясніть, як терміновість продавця, конкуренція та поведінка покупців впливають на стартову ціну. Після публікації відстежуйте реакцію."
+      },
+      {
+        "title": "Приклад",
+        "text": "Три продані сусідні квартири різняться ремонтом і поверхом, а четверте активне оголошення суттєво дорожче. Поясніть, чому непідтверджену ціну продавця не можна прирівнювати до реальної угоди, та розрахуйте обґрунтований діапазон."
+      },
+      {
+        "title": "Обмеження",
+        "text": "CMA не завжди є офіційною оцінкою. За малої кількості угод, нестандартних об’єктів і швидких змін ринку невизначеність потрібно явно зазначати."
+      }
+    ]
+  },
+  "references": [
+    "https://www.nar.realtor/the-facts/consumer-guide-what-goes-into-pricing-your-home",
+    "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/real-estate-standards/international-property-measurement-standards"
+  ]
+}

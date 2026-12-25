@@ -1,0 +1,55 @@
+{
+  "id": 36,
+  "slug": "036-contract-contingencies-and-conditions",
+  "group": "021",
+  "title": {
+    "en": "Contract Contingencies and Conditions",
+    "ua": "Відкладальні умови та застереження договорів"
+  },
+  "en": {
+    "short": "A contingency makes completion of a real estate deal dependent on a defined event or test. Properly written conditions allocate risk and specify what happens if a requirement is not met.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Common contingencies cover financing, inspection, appraisal, title, insurance and sale of another property. A robust clause identifies who must act, what evidence is acceptable, the deadline, notification method and available remedies. In civil-law systems, the terminology and legal consequences may differ from the US concept of a contingency."
+      },
+      {
+        "title": "How to apply",
+        "text": "Create a deadline tracker immediately after agreement. Verify who orders each inspection, when financing must be confirmed and how notices are delivered. Explain the practical consequences of waiving a condition, and direct contract drafting or interpretation to local legal counsel."
+      },
+      {
+        "title": "Practical example",
+        "text": "A buyer agrees to pay €160,000 provided a lender approves financing by 15 June. If approval fails, the correct outcome depends on the actual contract wording, documented actions and applicable law—not on an informal assumption that the deposit is automatically returned."
+      },
+      {
+        "title": "Limits",
+        "text": "Conditions are not universal escape clauses. Deadlines, notice standards, good-faith obligations and deposit consequences depend on law and the signed contract."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Відкладальна умова пов’язує завершення купівлі нерухомості з настанням визначеної події або проходженням перевірки. Правильно сформульовані умови розподіляють ризики між сторонами.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Поширені умови стосуються кредитування, технічного огляду, оцінки, перевірки прав, страхування чи продажу іншого житла. Якісний пункт указує відповідальну особу, необхідні докази, дату, спосіб повідомлення та наслідки невиконання. Поняття contingency зі США не завжди має прямий правовий аналог в інших країнах."
+      },
+      {
+        "title": "Як застосовувати",
+        "text": "Одразу створіть календар контрольних дат. Перевірте, хто замовляє огляд, коли має бути підтверджено фінансування і як надсилають офіційні повідомлення. Пояснюйте ризики відмови від перевірки; текст і правові наслідки договору мають уточнювати місцеві юристи."
+      },
+      {
+        "title": "Приклад",
+        "text": "Покупець погоджується на €160 000 за умови схвалення кредиту до 15 червня. Якщо банк відмовить, наслідки залежать від тексту договору, виконаних дій і права, а не від припущення, що внесок неодмінно повернуть."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Умови не є універсальним способом відмовитися від покупки. Правила строків, повідомлень, добросовісності та повернення коштів різняться."
+      }
+    ]
+  },
+  "references": [
+    "https://www.nar.realtor/the-facts/consumer-guide-real-estate-contract-contingencies",
+    "https://www.nar.realtor/the-facts/consumer-guide-escrow-and-earnest-money"
+  ]
+}

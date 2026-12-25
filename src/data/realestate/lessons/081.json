@@ -1,0 +1,55 @@
+{
+  "id": 81,
+  "slug": "081-comparable-sales-adjustments",
+  "group": "074",
+  "title": {
+    "en": "Comparable Sales Adjustments",
+    "ua": "Коригування цін порівнянних продажів"
+  },
+  "en": {
+    "short": "Comparable adjustments convert a sold property's transaction price into an indication for the subject property by accounting for proven differences. The direction and amount of each adjustment should follow market evidence rather than a universal price list.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "The general rule is to adjust the comparable, not the subject: if the comparable is inferior to the subject, increase its sale price; if superior, decrease it. Adjustments may reflect transaction concessions, market changes since contract, location, building quality, size, amenities or legal rights. Paired-sale analysis, statistical evidence and informed market investigation can help support the amounts. Avoid confusing the cost of a feature with buyers' measured willingness to pay for it."
+      },
+      {
+        "title": "How to apply",
+        "text": "Create an adjustment grid and evaluate transaction conditions before physical differences. Document each calculation, its source and uncertainty. Check whether the combined adjustments indicate that a sale is too dissimilar for strong reliance. Reconcile adjusted indications with greatest weight on the most comparable and credible transactions."
+      },
+      {
+        "title": "Practical example",
+        "text": "A comparable flat sold for €200,000. If the subject is smaller by an amount worth €10,000 to typical buyers but has additional parking worth €5,000, a simple indicated adjustment is €200,000 − €10,000 + €5,000 = €195,000, assuming both effects are supported by sales data."
+      },
+      {
+        "title": "Limits",
+        "text": "Adjustments may interact and should not always be added naively. Weak datasets, subjective quality scores and rapid price changes increase uncertainty; lender-specific practices do not replace professional judgement."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Коригування аналогів перетворює відому ціну продажу іншого об’єкта на орієнтир для оцінюваного, враховуючи підтверджені відмінності. Напрям і сума коригування повинні спиратися на ринок, а не на універсальний прайс-лист.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Зазвичай змінюють ціну аналога, а не об’єкта: якщо аналог гірший, його ціну підвищують, якщо кращий — зменшують. Враховують поступки в угоді, зміни ринку, локацію, якість будинку, площу, оснащення та права. Обґрунтувати величини можуть парні продажі, статистика та дослідження ринку. Собівартість певної характеристики не дорівнює тому, скільки за неї доплатять покупці."
+      },
+      {
+        "title": "Як застосовувати",
+        "text": "Побудуйте таблицю коригувань і спочатку проаналізуйте умови угоди, потім фізичні характеристики. Зафіксуйте обчислення, джерело й невизначеність. Якщо сумарні поправки надто великі, перевірте придатність аналога. Найбільшу вагу надавайте найсхожішим та найкраще підтвердженим продажам."
+      },
+      {
+        "title": "Приклад",
+        "text": "Аналог продано за €200 000. Якщо оцінювана квартира менша на величину, що знижує ціну на €10 000, але має паркомісце з ринковим внеском €5 000, скоригований орієнтир становить €200 000 − €10 000 + €5 000 = €195 000 за умови підтвердження обох поправок."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Поправки можуть взаємодіяти, тому їх не завжди можна просто додавати. Мала вибірка, суб’єктивна оцінка стану й різкі ринкові зміни підвищують невизначеність; правила окремого банку не замінюють професійного судження."
+      }
+    ]
+  },
+  "references": [
+    "https://selling-guide.fanniemae.com/sel/b4-1.3-09/adjustments-comparable-sales",
+    "https://www.appraisalinstitute.org/insights-and-resources/resources/standards-of-professional-practice/guide-notes"
+  ]
+}

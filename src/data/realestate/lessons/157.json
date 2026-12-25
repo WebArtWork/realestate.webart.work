@@ -1,0 +1,55 @@
+{
+  "id": 157,
+  "slug": "157-universal-design-and-accessibility",
+  "group": "151",
+  "title": {
+    "en": "Universal Design and Accessibility",
+    "ua": "Універсальний дизайн і безбар’єрність"
+  },
+  "en": {
+    "short": "Universal design aims to make buildings usable by as many people as possible without unnecessary barriers. Accessibility includes continuous routes, usable entrances, facilities and information—not merely adding a ramp at the front door.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Inclusive environments consider people using wheelchairs, walkers, strollers, mobility aids, hearing support or alternative visual information. An accessible journey may require arrival from transport, a step-free entrance, circulation, lift access, usable sanitary facilities, controls and safe egress arrangements. Universal design seeks intuitive and flexible use beyond mandatory minimums. Accessibility dimensions, clearances, slopes and exceptions are jurisdiction-specific; US ADA standards illustrate the concept but are not law everywhere."
+      },
+      {
+        "title": "How to apply",
+        "text": "Trace a continuous journey from sidewalk or parking to every principal public destination. Check level changes, door operation, corridor obstructions, lifts, restrooms, signs and service counters. Involve users with disabilities early, test alternative routes and check the applicable local building and accessibility codes with qualified consultants."
+      },
+      {
+        "title": "Practical example",
+        "text": "A cafe has a compliant-looking entrance ramp, but its only restroom is downstairs. The entrance alone does not create an independently usable visit. The design must resolve the whole customer journey, potentially by relocating a restroom or changing the plan."
+      },
+      {
+        "title": "Limits",
+        "text": "Passing a checklist does not guarantee equal practical usability; poor maintenance or temporary obstructions can create new barriers. Accessible routes and fire evacuation strategies both need explicit design."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Універсальний дизайн прагне створити будівлю, зручну для максимально широкого кола людей. Безбар’єрність охоплює весь маршрут, входи, приміщення та інформацію, а не тільки пандус біля дверей.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Інклюзивні простори враховують людей на кріслах колісних, із ходунками, дитячими візками, порушеннями слуху чи зору. Доступним має бути послідовний маршрут від транспорту або тротуару до входу, потрібних приміщень, санвузлів та виходів. Універсальний дизайн виходить за межі формального мінімуму і прагне зрозумілого, гнучкого використання. Точні розміри, ухили й винятки визначаються місцевими нормами."
+      },
+      {
+        "title": "Як діяти",
+        "text": "Пройдіть уявний шлях користувача від вулиці до кожної основної функції. Перевірте перепади рівнів, двері, ширину й вільність проходів, ліфти, туалети, стійки обслуговування та навігацію. Залучайте людей із різним досвідом користування простором; окремо перевіряйте місцеві нормативи."
+      },
+      {
+        "title": "Приклад",
+        "text": "Кав’ярня облаштувала пандус, але єдиний санвузол залишила в підвалі без доступного маршруту. Формально зручний вхід не означає повноцінної доступності закладу."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Відповідність чеклисту не гарантує реальної зручності: зачинені двері або заставлений прохід створюють новий бар’єр. Американські стандарти ADA не є автоматично чинними в Україні чи інших країнах."
+      }
+    ]
+  },
+  "references": [
+    "https://www.access-board.gov/guidelines-and-standards/buildings-and-sites/about-the-ada-standards/ada-standards/",
+    "https://stg.wbdg.org/whole-building-design"
+  ]
+}

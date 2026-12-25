@@ -1,0 +1,55 @@
+{
+  "id": 144,
+  "slug": "144-development-procurement-and-delivery-models",
+  "group": "123",
+  "title": {
+    "en": "Development Procurement and Delivery Models",
+    "ua": "Закупівлі та моделі реалізації девелоперського проєкту"
+  },
+  "en": {
+    "short": "Procurement determines how the developer selects and contracts design and construction teams. Delivery models allocate responsibility and coordination risk differently, changing schedule flexibility, price certainty and control.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Design–bid–build generally uses separate architect and contractor agreements, with bidding after design. Design–build gives one contracted entity responsibility for both design and construction. Construction manager at risk commonly contributes during design and later accepts specified construction obligations; a construction manager as adviser has a different risk position. Selection can emphasize lowest compliant price, qualifications or best value."
+      },
+      {
+        "title": "How to apply",
+        "text": "Define project complexity, owner capabilities, design completeness and schedule pressure. Compare procurement routes against risk allocation, opportunities for early contractor input, competitive pricing, change management and quality assurance. Prepare consistent tender documents and check bidder capacity, exclusions and contractual responsibilities."
+      },
+      {
+        "title": "Practical example",
+        "text": "A complex renovation with hidden conditions may benefit from early contractor involvement. A straightforward warehouse with complete drawings might use competitive design–bid–build. Neither method automatically guarantees lower total costs; management quality and scope clarity remain decisive."
+      },
+      {
+        "title": "Limits",
+        "text": "Labeling a contract 'design–build' does not eliminate owner obligations. Fixed-price bids may contain exclusions, and transferring risk can increase tender premiums or claims. Public procurement requirements differ from private projects."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Модель закупівель визначає, як обирають і залучають проєктувальників та підрядників. Різні схеми розподіляють ризики, відповідальність, контроль строків і впевненість у ціні.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "За традиційною схемою design–bid–build архітектор і будівельний підрядник мають окремі договори, а тендер відбувається після проєктування. У design–build одна сторона відповідає за проєктування й будівництво. Construction manager at risk залучається раніше й бере визначені будівельні ризики; консультативний керівник будівництва має іншу відповідальність. Відбір можливий за ціною, кваліфікацією або сумарною цінністю пропозиції."
+      },
+      {
+        "title": "Як діяти",
+        "text": "Оцініть складність, готовність креслень, компетенції замовника й вимоги до строку. Порівняйте моделі за контролем, ризиками, змінами та якістю. Підготуйте однакові тендерні вимоги й перевірте виключення з ціни."
+      },
+      {
+        "title": "Приклад",
+        "text": "Складна реконструкція може виграти від ранньої участі підрядника. Типовий склад із завершеними кресленнями зручно порівнювати на конкурентному тендері. Жодна модель не гарантує найнижчу кінцеву вартість."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Передача робіт одному виконавцю не звільняє замовника від усіх ризиків. Тверда ціна може мати виключення, а правила державних закупівель суттєво відрізняються."
+      }
+    ]
+  },
+  "references": [
+    "https://www.aia.org/resource-center/primer-project-delivery-terms",
+    "https://learning.uli.org/courses/foundations-of-the-development-process"
+  ]
+}

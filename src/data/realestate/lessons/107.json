@@ -1,0 +1,55 @@
+{
+  "id": 107,
+  "slug": "107-late-payments-complaints-and-tenant-disputes",
+  "group": "099",
+  "title": {
+    "en": "Late Payments, Complaints and Tenant Disputes",
+    "ua": "Прострочення, скарги та спори з орендарями"
+  },
+  "en": {
+    "short": "Effective dispute handling separates facts, contractual rights and communication from frustration. A consistent complaint process can resolve many issues before they become expensive legal conflicts.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Complaints may concern maintenance delay, noise, payment errors, access, deposits or alleged breaches of lease. A case file should record the report, timeline, supporting photographs or statements, relevant lease terms, management response and agreed outcome. Escalation paths can include internal review, mediation, specialized housing bodies or courts depending on jurisdiction."
+      },
+      {
+        "title": "How to apply",
+        "text": "Acknowledge receipt promptly, triage emergencies, listen to both parties and avoid promising a result before evidence is reviewed. Identify the responsible party, applicable service standard and next update date. Keep financial arrears cases separate from urgent safety complaints; one does not cancel the other."
+      },
+      {
+        "title": "Practical example",
+        "text": "A tenant disputes a €120 charge for a water leak. Maintenance notes show the leak came from an ageing shared pipe rather than tenant misuse. The manager corrects the charge, records the evidence and schedules pipe inspection."
+      },
+      {
+        "title": "Limits",
+        "text": "A manager is not an independent court. Privacy, retaliation protections, eviction restrictions and mandatory dispute routes vary by location. Avoid threatening messages, unlawful entry or public accusations."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Управління спорами відокремлює факти, права за договором і спілкування від емоцій. Послідовна процедура скарг допомагає вирішити багато питань до дорогого юридичного конфлікту.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Причини звернень: затримка ремонту, шум, неправильні рахунки, доступ до житла, депозит або порушення договору. У справі зберігають звернення, хронологію, фото, пояснення, відповідні умови та рішення. Залежно від країни ескалація можлива через керівника, медіацію, спеціальний орган або суд."
+      },
+      {
+        "title": "Як застосовувати",
+        "text": "Швидко підтвердьте отримання, відокремте аварії від звичайних звернень, вислухайте сторони й перевірте докази. Визначте відповідального та дату оновлення статусу. Борг орендаря не звільняє керівника від реагування на небезпеку."
+      },
+      {
+        "title": "Приклад",
+        "text": "Орендар оскаржує €120 за усунення течі. Журнал показує, що вода текла зі старої загальнобудинкової труби, а не через дії мешканця. Менеджер скасовує помилкове нарахування та організовує перевірку труб."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Менеджер не замінює суд. Правила приватності, заборони переслідування, виселення та обов’язкові способи розгляду спорів різняться. Погрози й незаконний доступ неприпустимі."
+      }
+    ]
+  },
+  "references": [
+    "https://www.iremlearning.org/local/catalog/view/product.php?productid=17",
+    "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/real-estate-standards/commercial-property-management-in-england-and-wales"
+  ]
+}

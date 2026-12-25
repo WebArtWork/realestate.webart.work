@@ -1,0 +1,56 @@
+{
+  "id": 243,
+  "slug": "243-real-estate-market-cycles",
+  "group": "241",
+  "title": {
+    "en": "Real Estate Market Cycles",
+    "ua": "Цикли ринку нерухомості"
+  },
+  "en": {
+    "short": "Real estate markets move through periods of expansion, oversupply, slowdown and recovery rather than growing at a constant rate. Understanding cycles helps distinguish temporary momentum from sustainable demand.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Demand, access to financing and construction response shift at different speeds. Rents and occupancy may rise while little new stock exists; developers then start projects that reach the market years later. If too much supply arrives together, vacancies can rise and concessions increase. Markets do not always follow four neat stages and asset classes can be out of sync."
+      },
+      {
+        "title": "How to apply",
+        "text": "Observe rent growth, vacancy, new construction, completed sales, lending costs and employment over several years. Compare these signals with the project delivery pipeline rather than relying on one index. Stress-test an investment with lower rents, longer leasing time and a more expensive exit."
+      },
+      {
+        "title": "Practical example",
+        "text": "High office rents encourage five competing developments. Their opening dates cluster just as hiring weakens; vacancy rises even though construction started during a strong market. A developer who considered delivery timing would have modeled this risk."
+      },
+      {
+        "title": "Limits",
+        "text": "Market turning points are recognizable more easily afterward than in real time. Forecasts, interest-rate changes and unexpected shocks can interrupt any assumed cycle."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Ринки нерухомості проходять періоди зростання, надлишкової пропозиції, сповільнення та відновлення. Розуміння циклів допомагає відрізняти короткостроковий ажіотаж від стійкого попиту.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Попит, доступність кредитів і будівництво змінюються з різною швидкістю. Коли оренда дорожчає, девелопери запускають проєкти, але нові площі з’являються через роки. Якщо вони виходять одночасно, вакантність і знижки можуть збільшитися. Житловий, офісний та промисловий ринки не зобов’язані перебувати на одній стадії."
+      },
+      {
+        "title": "Як застосувати",
+        "text": "Порівнюйте динаміку оренди, вільних площ, нового будівництва, продажів, вартості фінансування і зайнятості. Враховуйте строк завершення об’єктів, а не лише поточні ціни. Моделюйте нижчі доходи, повільніше заселення та дорожчий вихід з інвестиції."
+      },
+      {
+        "title": "Приклад",
+        "text": "Високі офісні ставки запускають кілька великих проєктів. Вони завершуються саме тоді, коли найм працівників сповільнюється. Через це зростає вакантність попри сприятливі умови на момент старту."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Поворотні моменти часто зрозумілі лише заднім числом. Не існує надійного календаря ринкових циклів."
+      }
+    ]
+  },
+  "references": [
+    "https://urbanplan.uli.org/wp-content/uploads/2022/09/Development-for-Nondevelopers.pdf",
+    "https://www.rics.org/content/dam/ricsglobal/documents/standards/Valuation%20of%20individual%20new-build%20homes_May%202023%20approved.pdf",
+    "https://www.fhfa.gov/faqs/hpi"
+  ]
+}

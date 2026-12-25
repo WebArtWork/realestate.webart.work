@@ -1,0 +1,55 @@
+{
+  "id": 268,
+  "slug": "268-property-value-propositions-and-marketing-messages",
+  "group": "266",
+  "title": {
+    "en": "Property Value Propositions and Marketing Messages",
+    "ua": "Ціннісна пропозиція об’єкта та рекламні повідомлення"
+  },
+  "en": {
+    "short": "A property value proposition explains the concrete advantage an occupier or investor obtains relative to realistic alternatives. Strong messages translate verified features into benefits without hiding important trade-offs.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "A feature is a fact—such as an elevator, loading dock or measured room size. A benefit describes the practical effect for a target user, such as easier access or reduced operational effort. Differentiators should be relevant, credible and supported by evidence. Price, location and condition are part of the proposition, not inconvenient details to omit."
+      },
+      {
+        "title": "How to apply",
+        "text": "List verified features, attach proof such as surveys, service documents or floor plans, and identify the user problem each addresses. Write a short headline, a supporting sentence and factual specifications. Compare the draft against competing listings and remove superlatives that cannot be substantiated. Disclose material limitations clearly."
+      },
+      {
+        "title": "Practical example",
+        "text": "Instead of “the best investment in town,” write “leased 180 m² neighborhood retail unit with a five-year remaining contractual term,” if independently verified. This lets an investor assess income and risk rather than being asked to trust a slogan."
+      },
+      {
+        "title": "Limits",
+        "text": "A benefit varies by user; proximity to nightlife can be attractive to one tenant and unacceptable to another. Yield and appreciation claims require careful assumptions, not guarantees."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Ціннісна пропозиція пояснює конкретну перевагу об’єкта над реальними альтернативами. Сильне повідомлення перетворює перевірені характеристики на користь для клієнта, не приховуючи суттєвих компромісів.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Характеристика — перевірний факт: ліфт, зона розвантаження, виміряна площа. Перевага — практичний наслідок: зручніший доступ або менші витрати. Відмінність має бути важливою, достовірною і підтвердженою. Ціна, місце та стан — обов’язкова частина пропозиції."
+      },
+      {
+        "title": "Як застосувати",
+        "text": "Складіть перелік фактів і доказів: плани, виміри, технічні документи. Пов’яжіть кожен факт із реальною потребою. Напишіть короткий заголовок, пояснення та параметри. Перевірте текст відносно конкурентів і видаліть недоведені слова «найкращий», «гарантований»."
+      },
+      {
+        "title": "Приклад",
+        "text": "Замість «найкраща інвестиція в місті» вкажіть «торгове приміщення 180 м² з чинним договором оренди, до завершення якого п’ять років», якщо ці дані перевірені. Так інвестор сам оцінить ризики."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Те, що зручно одному клієнту, може заважати іншому. Обіцянки прибутковості чи зростання ціни не можна подавати як гарантії."
+      }
+    ]
+  },
+  "references": [
+    "https://www.ftc.gov/business-guidance/resources/advertising-faqs-guide-small-business",
+    "https://www.nar.realtor/news/real-estate-news/sales-marketing/make-sure-your-online-listings-shine"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": 220,
+  "slug": "220-retail-property-and-shopping-center-economics",
+  "group": "218",
+  "title": {
+    "en": "Retail Property and Shopping Center Economics",
+    "ua": "Економіка торговельної нерухомості й торгових центрів"
+  },
+  "en": {
+    "short": "Retail property performance depends on a location's ability to attract shoppers and convert visits into sustainable tenant sales. Leasing strategy, tenant mix and shared-area expenses are central to the financial model.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Retail includes high-street shops, neighborhood centers, supermarkets and destination malls. Demand varies with catchment population, purchasing power, transport, footfall, online competition and customer behavior. A mix of anchors and smaller tenants can create complementary traffic; an anchor's failure may hurt adjacent stores. Lease structures can include base rent, percentage-of-turnover rent, service charges and marketing contributions. Metrics include occupancy cost ratio, sales density, tenant sales trends, occupancy and effective rent."
+      },
+      {
+        "title": "How to apply",
+        "text": "Map catchment demographics and competing retail supply. Estimate tenant sales potential, test whether total rent and charges are affordable for each category, and design a balanced tenant mix. Review lease restrictions, permitted uses, exclusivity clauses, signage, parking and delivery access. Model the loss of an anchor tenant."
+      },
+      {
+        "title": "Practical example",
+        "text": "A neighborhood center has high occupancy, yet its restaurants report declining sales and high rent burdens. Adding another restaurant may increase vacancy risk; a complementary service tenant could improve daily visits and diversify the center."
+      },
+      {
+        "title": "Limits",
+        "text": "Footfall is not the same as purchasing or rent-paying capacity. Retail lease conventions, tenant-sales disclosure and permitted uses are jurisdiction- and contract-specific."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Успіх торговельної нерухомості залежить від здатності локації залучати покупців і забезпечувати орендарям стійкі продажі. Добір орендарів, організація простору та спільні витрати формують фінансову модель об'єкта.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Торговельні об'єкти охоплюють вуличні магазини, районні центри, супермаркети та великі ТРЦ. Попит залежить від населення зони охоплення, доходів, транспорту, відвідуваності й конкуренції з електронною комерцією. Якірний орендар створює трафік для менших, а його вихід може погіршити їхню виручку. Договори можуть містити фіксовану оренду, відсоток від товарообігу, сервісні платежі й маркетингові внески. Важливі метрики — продажі на площу, частка витрат на приміщення у виручці, заповненість та ефективна ставка."
+      },
+      {
+        "title": "Як застосувати",
+        "text": "Побудуйте карту населення, конкуренції та транспортного доступу. Оцініть можливий товарообіг орендарів і доступність оренди разом із сервісними платежами. Сформуйте взаємодоповнюваний tenant mix; перевірте обмеження видів діяльності, ексклюзивність, вивіски, паркінг і доставку. Змоделюйте втрату якірного магазину."
+      },
+      {
+        "title": "Приклад",
+        "text": "У районному центрі майже немає вакансії, але ресторани скаржаться на спад продажів і високу частку оренди. Ще один ресторан може посилити ризик; сервісний орендар здатен урізноманітнити попит."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Потік відвідувачів не гарантує продажів. Доступність даних про обороти та структура договорів залежать від місцевого ринку."
+      }
+    ]
+  },
+  "references": [
+    "https://www.ccim.com/education/courses/ci-102-market-analysis-commercial-investment-real-estate",
+    "https://boma.org/boma-standards/floor-measurement-standards/"
+  ]
+}

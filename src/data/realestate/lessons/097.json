@@ -1,0 +1,55 @@
+{
+  "id": 97,
+  "slug": "097-automated-valuation-models-and-statistical-methods",
+  "group": "074",
+  "title": {
+    "en": "Automated Valuation Models and Statistical Methods",
+    "ua": "Автоматизовані моделі оцінки та статистичні методи"
+  },
+  "en": {
+    "short": "Automated valuation models (AVMs) estimate property prices from transaction data, characteristics and statistical or machine-learning relationships. They can support rapid screening but are not automatically equivalent to a professional inspection-based appraisal.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Common techniques include hedonic regression, repeat-sales models, comparable matching and machine learning. Predictors may include location, floor area, age, condition, amenities and recent sale evidence. Good systems separate training from validation, monitor data drift, describe an uncertainty interval and prevent leakage of future transaction data into training."
+      },
+      {
+        "title": "How to apply",
+        "text": "Clean and verify records, handle missing attributes, geocode consistently and split data by time and geography. Compare predictions against later completed sales using metrics such as median absolute percentage error and bias by neighborhood or property type. Escalate atypical assets and low-confidence cases to human review."
+      },
+      {
+        "title": "Practical example",
+        "text": "An AVM predicts €210,000 for an apartment but indicates a plausible band of €185,000–€235,000. A concealed structural defect or unusually favorable lease rights may justify an individual valuation outside the modeled estimate."
+      },
+      {
+        "title": "Limits",
+        "text": "AVMs inherit bias from historical transactions and may perform poorly in thin markets, during shocks, with missing renovations or when property rights differ. A precise-looking number is not proof of accuracy; regulatory acceptance varies."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Автоматизовані моделі оцінки (AVM) прогнозують ціну за угодами, характеристиками об’єктів і статистичними або машинними закономірностями. Вони корисні для швидкої перевірки, але не завжди замінюють професійну оцінку з оглядом.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Використовують гедонічну регресію, повторні продажі, пошук аналогів і машинне навчання. Ознаки включають місце, площу, вік, стан і підтверджені ціни. Надійна модель відокремлює навчальні та тестові дані, контролює зміну ринку, показує діапазон невизначеності й не підглядає майбутні угоди."
+      },
+      {
+        "title": "Як застосовувати",
+        "text": "Очистіть записи, перевірте адреси та дати, розділіть дані за часом і географією. Порівнюйте прогнози з пізнішими реальними продажами через похибку та систематичне зміщення. Незвичні об’єкти й прогнози з низькою впевненістю передавайте фахівцю."
+      },
+      {
+        "title": "Приклад",
+        "text": "AVM оцінює квартиру в €210 000, але реалістичний діапазон становить €185 000–€235 000. Прихований дефект конструкції або особливі права користування можуть зробити індивідуальну оцінку суттєво іншою."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Модель успадковує упередження даних і слабшає на нерухомому ринку, під час кризи, за відсутності даних про ремонт або за різних прав власності. Точне число на екрані не гарантує точності."
+      }
+    ]
+  },
+  "references": [
+    "https://ivsc.org/standards/",
+    "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/valuation-standards/red-book/red-book-global"
+  ]
+}

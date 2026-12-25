@@ -1,0 +1,56 @@
+{
+  "id": 176,
+  "slug": "176-roof-construction-and-waterproofing",
+  "group": "170",
+  "title": {
+    "en": "Roof Construction and Waterproofing",
+    "ua": "Улаштування покрівлі та гідроізоляція"
+  },
+  "en": {
+    "short": "The roof protects a building from rain, snow, wind and solar exposure while transferring loads to its structure. Its durability depends on drainage, waterproofing continuity, insulation and detailing at penetrations and edges.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Roofs may be pitched or low-slope and use membranes, sheet metal, tile and other assemblies. The complete system includes supporting structure, insulation, air/vapor control as required, water-resistant layers, drainage, flashing and safe maintenance access. Roof water must be led to designed outlets or gutters, not allowed to pond indefinitely. Parapets, roof lights, pipe penetrations and transitions to facade systems are frequent leak-risk locations."
+      },
+      {
+        "title": "How to apply",
+        "text": "Set the expected climate and roof use, then coordinate structural capacity, rainfall drainage and waterproofing design. Plan slopes and outlets, inspect substrate preparation and membrane joins, and document penetrations before they are covered. Prepare a maintenance plan for drains, flashings and sealants."
+      },
+      {
+        "title": "Practical example",
+        "text": "A retail building develops leaks near rooftop ventilation equipment. Investigation finds poorly sealed penetrations and clogged drains. Repairing only the visible ceiling does not resolve the roof system's failure."
+      },
+      {
+        "title": "Limits",
+        "text": "Roof details depend on local weather, code, product systems and manufacturer instructions. Membrane selection alone cannot guarantee performance; roof access and fall protection are essential during installation and maintenance."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Покрівля захищає будівлю від опадів, вітру та сонця й передає навантаження на каркас. Довговічність залежить від водовідведення, суцільності гідроізоляції, утеплення і вузлів примикань.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Дахи бувають скатними та малопохиловими; покриття виконують із мембран, металу, черепиці та інших матеріалів. Система включає основу, утеплення, за потреби паро- й повітрозахист, водонепроникний шар, водостоки та доступ для обслуговування. Вода повинна потрапляти в запроєктовані приймачі, а не застоюватися. Парапети, ліхтарі, труби та примикання до фасаду — типові ризикові місця."
+      },
+      {
+        "title": "Як діяти",
+        "text": "Врахуйте клімат, можливе використання даху, конструктивні навантаження й розрахунок стоку. Перевіряйте ухили, основу, шви гідроізоляції та герметичність проходок до закриття конструкцій. Організуйте регулярне очищення водостоків і контроль примикань."
+      },
+      {
+        "title": "Приклад",
+        "text": "У магазині протікає стеля біля вентиляційного обладнання на даху. Причина — невдала герметизація проходки й засмічені водоприймачі. Ремонт внутрішньої стелі проблему не усуває."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Тип мембрани сам по собі не гарантує герметичності. Проєктні вузли та правила роботи на висоті залежать від системи, клімату й норм."
+      }
+    ]
+  },
+  "references": [
+    "https://legacy.wbdg.org/resources/hvac-integration-building-envelope",
+    "https://bsesc.energy.gov/energy-basics/types-insulation-0",
+    "https://www.osha.gov/construction"
+  ]
+}

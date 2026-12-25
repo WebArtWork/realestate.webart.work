@@ -1,0 +1,56 @@
+{
+  "id": 141,
+  "slug": "141-development-financing-and-capital-stacks",
+  "group": "123",
+  "title": {
+    "en": "Development Financing and Capital Stacks",
+    "ua": "Фінансування девелопменту та структура капіталу"
+  },
+  "en": {
+    "short": "A capital stack describes which sources fund a development and who receives repayment first. The mix of equity and debt changes control, financing cost, risk allocation and the return available to each investor.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Common layers are sponsor equity, partner equity, senior secured construction debt and sometimes mezzanine debt or preferred equity. Senior lenders usually have priority on collateral proceeds, while ordinary equity absorbs losses first and captures residual upside. Agreements establish interest, maturity, covenants, security, repayment waterfalls and decision rights. A lower equity requirement can magnify returns and losses."
+      },
+      {
+        "title": "How to apply",
+        "text": "Build a sources-and-uses table that balances at each funding date. Compare lender conditions, minimum equity, loan-to-cost and debt-service ability. Model interest during construction, repayment at sales or refinance, delays and sponsor capital calls. Read the legal waterfall rather than assuming all equity partners receive returns proportionally."
+      },
+      {
+        "title": "Practical example",
+        "text": "A €10 million total project budget is funded with €6 million senior debt and €4 million investor equity: debt funds 60% of costs. If net proceeds after repayment fall below the equity contributed, equity investors may lose capital even though the building is completed."
+      },
+      {
+        "title": "Limits",
+        "text": "Leverage does not create operational value. Mezzanine and preferred equity have distinct legal structures, not universal payout rules. Collateral, recourse and lender remedies vary by contract and country; expert finance and legal review is essential."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Структура капіталу показує, хто фінансує проєкт і в якій черговості отримує кошти назад. Співвідношення власного капіталу та боргу впливає на контроль, ціну фінансування, ризик і дохід інвесторів.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Джерелами можуть бути кошти девелопера, партнерський капітал, старший банківський кредит, мезонінне фінансування чи привілейований капітал. Старший кредитор зазвичай має пріоритет щодо застави, а звичайні інвестори першими несуть втрати й претендують на залишковий прибуток. Договори визначають проценти, строки, заставу, обмеження та порядок розподілу."
+      },
+      {
+        "title": "Як діяти",
+        "text": "Складіть таблицю джерел і напрямків використання коштів за періодами. Перевірте мінімальний внесок власного капіталу, ставку, ковенанти й момент погашення. Розрахуйте наслідки затримки та додаткової потреби в коштах."
+      },
+      {
+        "title": "Приклад",
+        "text": "Проєкт за €10 млн фінансується €6 млн кредиту та €4 млн капіталу інвесторів. Борг покриває 60% бюджету. Якщо після погашення кредиту залишиться менше €4 млн, вкладники зазнають втрат попри завершення будівництва."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Кредитне плече не створює додаткової цінності саме по собі. Порядок виплат, забезпечення та відповідальність залежать від конкретних договорів і законодавства."
+      }
+    ]
+  },
+  "references": [
+    "https://knowledge.uli.org/-/media/files/research-reports/2025/development-for-nondevelopers.pdf",
+    "https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/commercial-real-estate-lending/index-commercial-real-estate-lending.html",
+    "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/valuation-standards/valuation-of-development-property"
+  ]
+}

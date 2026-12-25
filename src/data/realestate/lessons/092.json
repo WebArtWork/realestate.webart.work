@@ -1,0 +1,56 @@
+{
+  "id": 92,
+  "slug": "092-physical-functional-and-external-depreciation",
+  "group": "074",
+  "title": {
+    "en": "Physical, Functional and External Depreciation",
+    "ua": "Фізичне зношення, функціональне та зовнішнє знецінення"
+  },
+  "en": {
+    "short": "Three forms of depreciation explain why an existing building may be worth less than the cost of a new equivalent. They separate wear and damage, outdated usefulness, and adverse conditions outside the property.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Physical deterioration includes ageing finishes, worn roofs and damaged systems. Functional obsolescence concerns inefficient layouts, inadequate lifts or surplus features that buyers will not pay to reproduce. External or economic obsolescence arises from factors such as declining demand, pollution or disruptive nearby land uses. Some defects are economically curable; others are not."
+      },
+      {
+        "title": "How to apply",
+        "text": "Inspect the asset, review its maintenance record and compare it with a modern equivalent. Estimate realistic repair costs for curable defects; assess remaining economic life and market reactions for harder-to-cure losses. Avoid counting the same defect both as a cost-to-cure item and as an income discount."
+      },
+      {
+        "title": "Practical example",
+        "text": "A building has €18,000 of worn-roof repair, an obsolete layout associated with €35,000 of value loss, and an adverse industrial neighbor associated with €22,000 of loss. If evidence supports separate effects, the illustrative combined adjustment is €75,000."
+      },
+      {
+        "title": "Limits",
+        "text": "Age alone is not a depreciation percentage, and a repair invoice is not necessarily an equal increase in market value. Market evidence may be weak; overlapping factors and owner-specific preferences can distort adjustments."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Три види знецінення пояснюють, чому наявна споруда може коштувати менше, ніж її новий аналог. Вони відокремлюють фізичні пошкодження, застарілу функцію та негативний зовнішній вплив.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Фізичне зношення охоплює старіння оздоблення, покрівлі й інженерних систем. Функціональне знецінення виникає через незручне планування, відсутність потрібного ліфта або надлишкові рішення. Зовнішнє, або економічне, знецінення спричиняють чинники поза ділянкою: слабкий попит, забруднення чи несумісне сусідство. Частину недоліків вигідно усунути, інші — ні."
+      },
+      {
+        "title": "Як застосовувати",
+        "text": "Огляньте будівлю, вивчіть історію ремонтів і зіставте її з сучасною альтернативою. Для усувних недоліків оцініть витрати на ремонт, для інших — вплив на ціну та строк економічного використання. Не списуйте один недолік двічі: як ремонт і як окреме зменшення доходу."
+      },
+      {
+        "title": "Приклад",
+        "text": "Умовна будівля потребує €18 000 на покрівлю, має втрату €35 000 через незручне планування та €22 000 через промислове сусідство. Якщо ефекти не перекриваються і підтверджені ринком, сумарне знецінення становить €75 000."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Сам вік не визначає відсоток зносу, а вартість ремонту не обов’язково повністю додається до ціни продажу. Нестача аналогів та подвійний облік причин можуть значно спотворити оцінку."
+      }
+    ]
+  },
+  "references": [
+    "https://ivsc.org/standards/",
+    "https://www.api.org.au/professional-development/knowledge-hub/valuation-protocol-valuation-approaches-and-methods/",
+    "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/valuation-standards/red-book/red-book-global"
+  ]
+}

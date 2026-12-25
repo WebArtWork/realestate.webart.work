@@ -1,0 +1,56 @@
+{
+  "id": 254,
+  "slug": "254-property-price-indices-and-median-prices",
+  "group": "241",
+  "title": {
+    "en": "Property Price Indices and Median Prices",
+    "ua": "Індекси цін на нерухомість і медіанні ціни"
+  },
+  "en": {
+    "short": "Median transaction prices summarize what sold recently, while price indices aim to measure how underlying property values changed over time. Using both avoids mistaking a shift in the mix of homes for genuine appreciation.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "The median is the middle observed sale price; it changes when the types and locations of sold homes change. Repeat-sales indices estimate price changes from properties transacted more than once, reducing some composition bias. Hedonic indices attempt to adjust for attributes such as size, location and quality. Nominal and inflation-adjusted changes answer different questions."
+      },
+      {
+        "title": "How to apply",
+        "text": "Define your question: what does a typical buyer pay today, or how much did comparable homes appreciate? Use medians for current transaction distribution and a suitable quality-adjusted index for trends. Note data coverage, geography, frequency, seasonality and revisions. Compare figures from the same method across periods."
+      },
+      {
+        "title": "Practical example",
+        "text": "A quarter with more luxury sales can push the median from €120,000 to €145,000 while an index tracking repeat sales shows only 3% growth for comparable homes. Neither statistic is inherently wrong; they measure different things."
+      },
+      {
+        "title": "Limits",
+        "text": "Repeat-sales indices omit properties without sufficient repeat transactions and may have mortgage-coverage restrictions. Small-sample medians can be unstable."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Медіанна ціна підсумовує фактичні угоди, а індекс намагається виміряти зміну вартості порівнюваної нерухомості в часі. Разом вони допомагають відокремити подорожчання від зміни складу продажів.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Медіана — середнє за порядком значення, а не середнє арифметичне. Вона змінюється, якщо продається більше дорогих квартир. Індекси повторних продажів порівнюють ті самі об’єкти в різні роки; гедонічні моделі коригують за властивостями житла. Номінальні й реальні зміни різняться на вплив інфляції."
+      },
+      {
+        "title": "Як застосувати",
+        "text": "Спочатку сформулюйте питання: скільки платять сьогодні чи як змінилася вартість подібного житла? Використовуйте медіану для структури поточних угод, а коригований індекс — для динаміки. Перевіряйте географію, покриття, сезонність і перегляди даних."
+      },
+      {
+        "title": "Приклад",
+        "text": "Частка дорогих продажів зросла, тож медіана піднялася з €120 до €145 тисяч. Водночас індекс повторних продажів показав лише 3% зростання вартості зіставних квартир."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Індекси можуть не охоплювати всі категорії, а медіани нестабільні за малої кількості угод. Порівнюйте показники лише з урахуванням методики."
+      }
+    ]
+  },
+  "references": [
+    "https://www.fhfa.gov/faqs/hpi",
+    "https://ec.europa.eu/eurostat/web/housing-price-statistics",
+    "https://www.oecd.org/en/data/indicators/housing-prices.html"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": 172,
+  "slug": "172-ground-conditions-and-soil-properties",
+  "group": "170",
+  "title": {
+    "en": "Ground Conditions and Soil Properties",
+    "ua": "Ґрунтові умови та властивості ґрунтів"
+  },
+  "en": {
+    "short": "Soil is part of the structural system because it must support foundation loads without excessive settlement or instability. Ground investigation helps a developer anticipate construction cost, water problems and long-term defects.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Soil properties include grain size, cohesion, density, water content, compressibility, permeability and shear strength. Groundwater influences excavations, uplift and durability; fill and made ground can be variable. Differential settlement, where parts of a building move by different amounts, can crack walls and damage services. The investigation may involve boreholes, trial pits, sampling, laboratory tests and professional interpretation, followed by a geotechnical design report."
+      },
+      {
+        "title": "How to apply",
+        "text": "Before committing to a foundation strategy, review site history, nearby structures, topography and known contamination. Ask the geotechnical team to develop a suitable investigation scope for the proposed building and depth of excavation. Use results to evaluate foundation alternatives, groundwater control and construction risks; carry uncertainties into the contingency budget."
+      },
+      {
+        "title": "Practical example",
+        "text": "Two adjacent parcels look identical, but one contains uncontrolled historic fill above soft clay. A proposed shallow foundation may require redesign or ground improvement on that parcel, changing project feasibility."
+      },
+      {
+        "title": "Limits",
+        "text": "A small number of samples cannot eliminate all underground uncertainty. Soil classifications, allowable bearing pressures and water-control measures must come from project-specific professional design, not generic tables."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Ґрунт є частиною конструктивної системи, адже має сприймати навантаження фундаменту без надмірного осідання та втрати стійкості. Дослідження основи допомагають прогнозувати ризики й витрати.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Властивості ґрунтів включають зерновий склад, щільність, вологість, стисливість, водопроникність та опір зсуву. Рівень ґрунтових вод впливає на котловани, спливання конструкцій і довговічність. Нерівномірне осідання різних частин будівлі може спричинити тріщини й пошкодження комунікацій. Дослідження виконують через свердловини, шурфи, зразки, лабораторні випробування та інженерний висновок."
+      },
+      {
+        "title": "Як діяти",
+        "text": "Вивчіть історію ділянки, забудову поруч, рельєф і можливе забруднення. Разом із геотехніком визначте глибину та кількість досліджень відповідно до майбутньої споруди. На основі результатів порівнюйте фундаменти, дренаж, поліпшення ґрунту і резерв витрат."
+      },
+      {
+        "title": "Приклад",
+        "text": "Дві сусідні ділянки виглядають однаково, але на одній є старий насип поверх м’якої глини. Фундамент, придатний для першої ділянки, може бути ризикованим для другої."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Кілька свердловин не гарантують повного знання ґрунтів. Допустимий тиск, осідання й способи водозниження визначаються конкретними розрахунками та місцевими нормами."
+      }
+    ]
+  },
+  "references": [
+    "https://www.osha.gov/etools/construction/trenching/",
+    "https://www.concrete.org/topicsinconcrete/318buildingcodeportal.aspx",
+    "https://www.osha.gov/construction"
+  ]
+}

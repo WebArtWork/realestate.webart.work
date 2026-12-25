@@ -1,0 +1,55 @@
+{
+  "id": 280,
+  "slug": "280-marketing-attribution-and-performance-metrics",
+  "group": "266",
+  "title": {
+    "en": "Marketing Attribution and Performance Metrics",
+    "ua": "Маркетингова атрибуція та показники ефективності"
+  },
+  "en": {
+    "short": "Marketing attribution attempts to connect enquiries and deals to the channels that influenced them. Performance metrics make campaigns comparable, but a single channel label rarely captures the full journey of a real estate client.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Awareness metrics include impressions and reach; engagement may include clicks and listing views; business metrics include qualified leads, booked viewings, offers, completed deals and revenue. Click-through rate equals clicks divided by impressions. Cost per lead equals campaign spend divided by leads, while cost per acquisition uses a defined customer or transaction outcome. UTM parameters such as source, medium and campaign identify tagged traffic. Attribution models assign credit to channels using first-touch, last-touch or multi-touch rules."
+      },
+      {
+        "title": "How to apply",
+        "text": "Define a consistent event dictionary and qualification standard before comparing campaigns. Tag links systematically, connect leads to CRM records where permitted, log offline sales outcomes and document attribution windows. Create a dashboard by channel, property and campaign. Separate observed facts from modeled or incomplete credit. Investigate changes in data collection before explaining a sudden fall in conversions as market behavior."
+      },
+      {
+        "title": "Practical example",
+        "text": "A client first discovers a property through a social video, later searches for the agency and finally submits a form through an email link. Last-touch reporting assigns the lead to email, while a fuller journey shows social and search contributions. Both views answer different questions."
+      },
+      {
+        "title": "Limits",
+        "text": "Cookie restrictions, device changes, direct contacts and long sales cycles create missing data. Attribution does not prove a campaign caused an outcome. Two platforms may claim the same conversion, so their totals should not simply be added together."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Маркетингова атрибуція намагається пов'язати звернення й угоди з каналами, які вплинули на вибір клієнта. Показники допомагають порівнювати кампанії, проте один запис про джерело не завжди описує весь шлях покупця.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Покази та охоплення відображають впізнаваність, кліки й перегляди — взаємодію, а якісні звернення, записи, пропозиції, угоди й дохід — бізнес-результат. CTR = кліки / покази, вартість ліда = витрати / кількість лідів. Вартість залучення клієнта потребує чіткого визначення кінцевої події. Параметри UTM, зокрема source, medium і campaign, допомагають розпізнавати переходи. Моделі атрибуції можуть зараховувати результат першому, останньому або декільком контактам."
+      },
+      {
+        "title": "Як застосувати",
+        "text": "Спочатку створіть словник подій та єдині критерії якісного звернення. Послідовно позначайте посилання, пов'язуйте ліди з CRM за наявності законної підстави, вносіть офлайн-угоди й документуйте періоди атрибуції. Порівнюйте канали, об'єкти та кампанії. Відокремлюйте достовірні дані від розрахункових оцінок і перевіряйте налаштування аналітики після раптових стрибків."
+      },
+      {
+        "title": "Приклад",
+        "text": "Покупець побачив відео квартири, пізніше знайшов агентство через пошук, а заявку подав із листа. Атрибуція за останнім дотиком покаже email, тоді як повніший шлях включає відео й пошук. Обидва підходи корисні для різних питань."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Обмеження cookies, інші пристрої, телефонні звернення й тривалий цикл купівлі створюють прогалини. Атрибуція не доводить причинний ефект. Різні рекламні платформи можуть зарахувати собі одну угоду, тому їхні показники не можна механічно сумувати."
+      }
+    ]
+  },
+  "references": [
+    "https://developers.google.com/analytics/devguides/collection/ga4/reference/config",
+    "https://support.google.com/analytics/answer/9322688?hl=en"
+  ]
+}

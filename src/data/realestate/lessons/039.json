@@ -1,0 +1,56 @@
+{
+  "id": 39,
+  "slug": "039-coordination-with-lenders-and-closing-professionals",
+  "group": "021",
+  "title": {
+    "en": "Coordination with Lenders and Closing Professionals",
+    "ua": "Взаємодія з кредиторами та фахівцями з оформлення угоди"
+  },
+  "en": {
+    "short": "A property purchase involves multiple specialists whose tasks depend on one another. Coordination reduces missed documents and deadlines while preserving each professional’s independent role.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "The team may include lenders, brokers, valuers, inspectors, title specialists, attorneys, notaries, escrow officers and registrars, depending on local practice. Loan underwriting, title verification, property checks, preparation of completion documents and fund release often happen in parallel. An agent coordinates information and timing but does not make credit, legal or valuation decisions."
+      },
+      {
+        "title": "How to apply",
+        "text": "Build a transaction checklist with each task, owner, document, consent and deadline. Share only information needed for the assigned work. Verify financing, property insurance, title status and completion readiness in advance. For sensitive bank details, use authenticated channels and direct verification."
+      },
+      {
+        "title": "Practical example",
+        "text": "The lender needs a valuation before issuing final approval; the notary requests an updated title record; the seller needs a release statement from an existing lender. A shared tracker reveals these dependencies early enough to prevent a failed signing."
+      },
+      {
+        "title": "Limits",
+        "text": "Job titles and legal responsibilities vary widely. Some transactions do not use escrow or title insurance, and the parties must follow local procedures and data-protection requirements."
+      }
+    ]
+  },
+  "ua": {
+    "short": "У купівлі нерухомості беруть участь різні фахівці, і результат одного часто потрібний для роботи іншого. Координація допомагає уникати пропущених документів і строків, не порушуючи незалежність спеціалістів.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Залежно від країни це можуть бути банк, кредитний посередник, оцінювач, інспектор, юрист, нотаріус, спеціаліст із реєстрації прав та ескроу-агент. Кредитна перевірка, перевірка власності, технічне обстеження й підготовка документів ідуть паралельно. Агент координує процес, але не ухвалює кредитних чи правових рішень."
+      },
+      {
+        "title": "Як застосовувати",
+        "text": "Створіть чекліст із завданням, відповідальною особою, документом, дозволом на обмін даними і строком. Передавайте лише необхідну інформацію. Завчасно перевіряйте готовність фінансування, страхування, реєстраційних документів і розрахунків. Банківські реквізити підтверджуйте безпечними каналами."
+      },
+      {
+        "title": "Приклад",
+        "text": "Банк чекає оцінку, нотаріусу потрібен свіжий витяг про права, а продавець має отримати інформацію про погашення старої іпотеки. Спільний календар залежностей дає змогу попередити зрив підписання."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Назви посад і повноваження відрізняються між країнами. Не всюди є ескроу або страхування титулу; необхідно дотримуватись місцевих процедур і правил захисту даних."
+      }
+    ]
+  },
+  "references": [
+    "https://www.nar.realtor/the-facts/consumer-guide-steps-between-signing-and-closing-on-a-home",
+    "https://www.consumerfinance.gov/ask-cfpb/what-documents-should-i-receive-before-closing-on-a-mortgage-loan-en-181/",
+    "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/real-estate-standards/real-estate-agency-and-brokerage"
+  ]
+}

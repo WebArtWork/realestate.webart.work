@@ -1,0 +1,55 @@
+{
+  "id": 108,
+  "slug": "108-tenant-communication-and-service-standards",
+  "group": "099",
+  "title": {
+    "en": "Tenant Communication and Service Standards",
+    "ua": "Комунікація з орендарями та стандарти сервісу"
+  },
+  "en": {
+    "short": "Clear communication helps occupants understand how to report problems, pay rent, receive notices and find updates. Measurable service standards make property management more predictable and easier to improve.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "A service framework defines channels, office hours, emergencies, response targets, ticket ownership, escalation and privacy practices. Useful metrics include first-response time, time to resolve, repeat repair rate, complaint reopening and tenant satisfaction. Emergency response time must be distinguished from final resolution time."
+      },
+      {
+        "title": "How to apply",
+        "text": "Provide a welcome guide and use a single case system so conversations do not disappear in personal messaging apps. Categorize requests by safety and impact, notify affected tenants of planned works, and publish realistic updates during delays. Offer accessible communication options where feasible."
+      },
+      {
+        "title": "Practical example",
+        "text": "A water outage affects 12 apartments. The team acknowledges reports quickly, gives a verified repair status every two hours and explains temporary water arrangements; the repair may still take longer, but uncertainty and duplicate calls fall."
+      },
+      {
+        "title": "Limits",
+        "text": "Fast automated replies are not the same as problem resolution. Overpromised response windows, collecting unnecessary personal data and sending messages at inappropriate hours undermine trust."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Зрозуміла комунікація пояснює мешканцям, як повідомити про проблему, сплатити оренду, отримати офіційне сповіщення та перевірити статус. Вимірювані стандарти роблять сервіс передбачуваним.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Сервісна модель визначає канали, робочі години, аварії, цільові строки відповіді, відповідального за заявку, ескалацію та захист даних. Показники включають час першої відповіді, завершення, повторні несправності, повторне відкриття звернень та задоволеність. Реакція на аварію не тотожна повному ремонту."
+      },
+      {
+        "title": "Як застосовувати",
+        "text": "Надайте інструкцію новому орендарю та ведіть заявки в єдиній системі, а не в приватних чатах. Сортуйте запити за ризиком, попереджайте про планові роботи, оновлюйте інформацію під час затримок і забезпечуйте доступні канали зв’язку."
+      },
+      {
+        "title": "Приклад",
+        "text": "Вода зникла в 12 квартирах. Команда швидко підтверджує звернення, кожні дві години повідомляє перевірений статус і пропонує тимчасове рішення. Сам ремонт може бути довшим, але мешканці розуміють ситуацію."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Автоматична миттєва відповідь не означає вирішення проблеми. Нереалістичні обіцянки, зайвий збір даних та повідомлення у невідповідний час знижують довіру."
+      }
+    ]
+  },
+  "references": [
+    "https://www.iremlearning.org/local/catalog/view/product.php?productid=17",
+    "https://boma.org/resource/cre-property-management-assessment-your-building-operations-scorecard/"
+  ]
+}

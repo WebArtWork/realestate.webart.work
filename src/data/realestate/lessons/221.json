@@ -1,0 +1,55 @@
+{
+  "id": 221,
+  "slug": "221-industrial-and-logistics-property-economics",
+  "group": "218",
+  "title": {
+    "en": "Industrial and Logistics Property Economics",
+    "ua": "Економіка промислової та логістичної нерухомості"
+  },
+  "en": {
+    "short": "Industrial property serves manufacturing, distribution, storage and last-mile delivery. Its economics depend on location, technical suitability, tenant requirements and the efficiency of moving goods.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Industrial assets range from small urban warehouses to regional distribution centers, cold storage and specialized plants. Competitive features include clear height, floor loading, loading docks, yard depth, truck access, power capacity, fire protection and transport connections. Demand is linked to trade, inventory strategies, e-commerce and manufacturing. A building can have excellent motorway access yet be unusable for a tenant needing higher ceilings or refrigeration. Long leases can stabilize income, while specialized fit-outs or single-tenant exposure increase reletting risk."
+      },
+      {
+        "title": "How to apply",
+        "text": "Define the target occupier and its logistical workflow. Verify site access, legal operating hours, permitted uses, environmental obligations and utility capacity. Benchmark market rent, vacancy, absorption and nearby logistics supply. Underwrite the cost of conversion if a specialist tenant leaves and consider truck circulation and employee transport."
+      },
+      {
+        "title": "Practical example",
+        "text": "A warehouse near a highway has attractive rent, but its yard is too shallow for modern articulated trucks. Leasing it to a distribution operator would require costly redesign, so its apparent price discount may reflect genuine functional obsolescence."
+      },
+      {
+        "title": "Limits",
+        "text": "Industrial lease terms and building specifications vary by use and market. Rapid changes in supply chains can make an otherwise modern asset less competitive."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Промислова та логістична нерухомість обслуговує виробництво, зберігання, дистрибуцію й доставку останньої милі. Її економіка залежить від локації, технічної придатності, вимог орендарів і ефективності переміщення товарів.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "До сегмента належать міські склади, розподільчі центри, холодильні об'єкти та спеціалізовані виробничі приміщення. Важливі чиста висота, навантаження на підлогу, доки, глибина двору, під'їзд фур, електропостачання, протипожежний захист і транспорт. Попит пов'язаний із торгівлею, запасами, e-commerce і виробництвом. Навіть об'єкт біля траси не підійде орендарю, якому потрібні вищі стелі або холод. Довгі договори стабілізують доходи, але спеціалізоване облаштування та залежність від одного орендаря посилюють ризик."
+      },
+      {
+        "title": "Як застосувати",
+        "text": "Опишіть типового користувача й логістику товару. Перевірте вантажний доступ, режим роботи, дозволене використання, екологічні обов'язки та потужності мереж. Дослідіть ставки, вакансію й нові склади; оцініть витрати переобладнання після виїзду орендаря."
+      },
+      {
+        "title": "Приклад",
+        "text": "Склад біля автомагістралі здається вигідним, але двір замалий для сучасних вантажівок. Для логістичного оператора потрібне дороге перепланування, тому низька ціна може відображати реальну функціональну проблему."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Вимоги до складів сильно залежать від товарів і ринку. Зміни ланцюгів постачання швидко впливають на конкурентоспроможність."
+      }
+    ]
+  },
+  "references": [
+    "https://www.ccim.com/education/courses/ci-102-market-analysis-commercial-investment-real-estate",
+    "https://boma.org/boma-standards/floor-measurement-standards/"
+  ]
+}

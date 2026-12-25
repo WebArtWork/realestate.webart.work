@@ -1,0 +1,55 @@
+{
+  "id": 158,
+  "slug": "158-floor-plan-symbols-scale-and-drawings",
+  "group": "151",
+  "title": {
+    "en": "Floor Plan Symbols, Scale and Drawings",
+    "ua": "Умовні позначення, масштаб і читання планів поверхів"
+  },
+  "en": {
+    "short": "Floor plans are scaled representations of a building viewed from above, showing spaces, walls, openings and equipment. Reading drawing conventions helps buyers and project teams identify what is designed and what remains uncertain.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "A drawing set can include site plans, floor plans, sections, elevations, reflected ceiling plans, details and schedules. Typical plan symbols indicate wall types, swing of a door, window openings, stairs, fixtures, dimensions, structural grids and room tags. Scale expresses a ratio, for example 1:100 means one unit on the drawing represents 100 units in reality. A north arrow, elevation marker, revision history and drawing status provide essential context."
+      },
+      {
+        "title": "How to apply",
+        "text": "First inspect title block, date, scale and issue status. Find grids and key dimensions, then trace entrances, vertical circulation and furniture clearances. Cross-check ceiling heights in sections, facade openings in elevations, and construction details in referenced sheets. Measure using the stated scale only when a calibrated print or digital measure is reliable."
+      },
+      {
+        "title": "Practical example",
+        "text": "On a drawing at 1:100, a 45 mm line corresponds to 4.5 m in reality. But a browser screenshot may be resized, so the written dimension takes precedence over an on-screen ruler measurement."
+      },
+      {
+        "title": "Limits",
+        "text": "A marketing floor plan may omit structure, tolerances and building systems. Preliminary plans are not necessarily as-built; symbols and local documentation conventions can differ."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Плани поверхів — це креслення будівлі згори в масштабі, де показано приміщення, стіни, прорізи та обладнання. Знання умовних позначень допомагає відрізняти запроєктоване від припущень.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Комплект креслень може містити генеральний план, плани поверхів, розрізи, фасади, стелі, вузли та специфікації. Позначення показують типи стін, напрямки відчинення дверей, вікна, сходи, сантехніку, осі й розміри. Масштаб 1:100 означає, що одна одиниця креслення відповідає ста одиницям натури. Основний напис, дата, номер редакції та статус креслення визначають, наскільки актуальні дані."
+      },
+      {
+        "title": "Як діяти",
+        "text": "Почніть із масштабу, версії та позначень. Знайдіть будівельні осі, основні розміри, входи й вертикальні зв’язки. Порівняйте висоти з розрізами, вікна з фасадами, а складні місця — з вузлами. Вимірювання за масштабом застосовуйте лише до коректно надрукованого або каліброваного документа."
+      },
+      {
+        "title": "Приклад",
+        "text": "Лінія 45 мм на кресленні 1:100 означає 4,5 м на об’єкті. Проте масштаб зображення у браузері може змінитися, тому письмовий розмір на кресленні надійніший за екранну лінійку."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Рекламний план може не містити конструкцій та інженерії. Попередній проєкт не тотожний виконавчому кресленню, а система позначень залежить від стандартів."
+      }
+    ]
+  },
+  "references": [
+    "https://www.aia.org/resource-center/defining-the-architects-basic-services",
+    "https://www.iso.org/standard/68078.html"
+  ]
+}

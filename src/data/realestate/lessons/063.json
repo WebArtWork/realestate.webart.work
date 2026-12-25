@@ -1,0 +1,54 @@
+{
+  "id": 63,
+  "slug": "063-financial-leverage-and-equity-growth",
+  "group": "044",
+  "title": {
+    "en": "Financial Leverage and Equity Growth",
+    "ua": "Фінансовий важіль та зростання власного капіталу"
+  },
+  "en": {
+    "short": "Financial leverage uses borrowed funds to control a property with less initial equity. It can magnify equity returns when an asset performs well, but it also magnifies losses and pressure from required loan payments.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Equity is the property value minus outstanding debt, before selling costs and other claims. Leverage exposes the investor's smaller equity base to changes in the larger property value. Equity may grow through appreciation and repayment of loan principal, while mortgage interest and fees reduce cash returns. The cost and covenants of debt determine whether leverage improves or harms the investment."
+      },
+      {
+        "title": "How to apply",
+        "text": "Build separate property and investor cash-flow models. Calculate loan-to-value, payment schedule, debt service coverage and interest-rate exposure. Stress lower values, vacancies, refinancing requirements and balloon repayments. Record principal reduction separately from operating cash receipts."
+      },
+      {
+        "title": "Practical example",
+        "text": "A €200,000 property is bought using €50,000 equity and €150,000 debt. A 10% value increase adds €20,000, equivalent to 40% of initial equity before costs and debt changes; a 10% decline erases the same 40%. Monthly loan obligations remain due in both cases."
+      },
+      {
+        "title": "Limits",
+        "text": "Leverage does not create value automatically. Falling appraisals may breach loan covenants, refinance terms can worsen, and an owner can lose all equity or still owe money after a sale depending on the debt contract."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Фінансовий важіль означає придбання нерухомості частково за позикові кошти. Він може збільшити дохідність власного внеску, але водночас посилює збитки та навантаження через обов’язкові платежі.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Власний капітал в об’єкті — це його ринкова вартість мінус залишок боргу, без урахування витрат продажу та інших вимог. Невеликий власний внесок реагує на зміну ціни всього активу. Капітал може зростати завдяки подорожчанню та погашенню основної суми боргу, але відсотки й комісії зменшують грошовий результат. Вартість і умови кредиту визначають реальну вигоду."
+      },
+      {
+        "title": "Як застосовувати",
+        "text": "Розраховуйте окремо потоки об’єкта та його власника. Перевіряйте LTV, графік платежів, покриття боргу й ризик зміни ставок. Моделюйте падіння ціни, простій, нові умови рефінансування та великі фінальні платежі. Погашення тіла кредиту не плутайте з грошовим доходом."
+      },
+      {
+        "title": "Приклад",
+        "text": "Нерухомість за €200 000 куплена з €50 000 власних коштів і €150 000 кредиту. Зростання ціни на 10% додає €20 000, або 40% початкового внеску до витрат; падіння на 10% зменшує його на ті самі 40%. Кредитні платежі залишаються обов’язковими."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Кредит саме по собі не створює вартості. Падіння оцінки може порушити умови договору, рефінансування може подорожчати, а після невдалого продажу борг іноді перевищує доступні кошти."
+      }
+    ]
+  },
+  "references": [
+    "https://www.ccim.com/education/courses/ci-101-financial-analysis-commercial-investment-real-estate"
+  ]
+}

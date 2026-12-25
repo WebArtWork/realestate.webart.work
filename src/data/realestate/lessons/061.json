@@ -1,0 +1,55 @@
+{
+  "id": 61,
+  "slug": "061-return-on-investment-and-internal-rate-of-return",
+  "group": "044",
+  "title": {
+    "en": "Return on Investment and Internal Rate of Return",
+    "ua": "Рентабельність інвестицій та внутрішня норма дохідності"
+  },
+  "en": {
+    "short": "Return on investment (ROI) compares a defined gain with a defined investment amount. Internal rate of return (IRR) instead considers the size and timing of all modeled cash flows, making it useful for comparing multi-year real estate investments.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Simple ROI is often net gain divided by invested capital, but the chosen gain, period and capital base must be specified. IRR is the discount rate that makes the present value of projected inflows and outflows equal zero. A proper property model includes acquisition equity, operating cash flows, renovations, financing, sale proceeds, transaction expenses and any taxes appropriate to the analysis. Levered IRR uses equity cash flows after financing; unlevered IRR excludes financing effects."
+      },
+      {
+        "title": "How to apply",
+        "text": "State whether figures are annual or whole-project, before or after tax, and levered or unlevered. Construct a dated cash-flow schedule, calculate IRR and also show invested capital, cumulative profit and sensitivity to the sale date. For irregular dates use an XIRR-style calculation; keep definitions consistent when comparing projects."
+      },
+      {
+        "title": "Practical example",
+        "text": "An investor invests €100,000 and receives €120,000 net after two years, without interim payments. Total simple ROI is 20%, while the annualized IRR is approximately 9.54%, because €100,000 × (1 + 0.0954)² ≈ €120,000."
+      },
+      {
+        "title": "Limits",
+        "text": "A single ROI hides timing and risk. IRR can produce misleading rankings for projects of different scale or reinvestment assumptions; unconventional cash-flow patterns may yield multiple IRRs. Neither measure guarantees actual returns."
+      }
+    ]
+  },
+  "ua": {
+    "short": "ROI показує прибуток відносно визначеної суми вкладень. IRR враховує не лише розмір, а й час усіх грошових потоків, тому допомагає порівнювати багаторічні проєкти нерухомості.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Простий ROI зазвичай дорівнює чистому результату, поділеному на вкладений капітал, але потрібно уточнити період і склад обох величин. IRR — це ставка дисконтування, за якої теперішня вартість надходжень і витрат урівноважується. Модель має містити купівлю, оренду, ремонт, фінансування, продаж, комісії та відповідні податки. IRR на власний капітал враховує борг, тоді як IRR для об’єкта до фінансування — ні."
+      },
+      {
+        "title": "Як застосовувати",
+        "text": "Зазначайте, чи розрахунок річний або за весь строк, до чи після податку та з кредитом чи без нього. Побудуйте графік потоків за датами, визначте IRR і покажіть суму капіталу, загальний прибуток та чутливість до строку продажу. Для нерегулярних дат використовуйте розрахунок типу XIRR."
+      },
+      {
+        "title": "Приклад",
+        "text": "Інвестор вклав €100 000 і без проміжних виплат отримав €120 000 через два роки. Сукупний ROI становить 20%, а річний IRR — приблизно 9,54%, адже €100 000 × (1 + 0,0954)² ≈ €120 000."
+      },
+      {
+        "title": "Обмеження",
+        "text": "ROI приховує тривалість і ризик вкладення. IRR може некоректно ранжувати проєкти різного масштабу, а нестандартні потоки іноді дають кілька значень IRR. Жоден показник не гарантує майбутній результат."
+      }
+    ]
+  },
+  "references": [
+    "https://www.ccim.com/education/courses/ci-101-financial-analysis-commercial-investment-real-estate",
+    "https://openstax.org/books/principles-finance-2e/pages/7-2-time-value-of-money-tvm-basics"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": 44,
+  "slug": "044-real-estate-investment-objectives-and-strategies",
+  "group": "044",
+  "title": {
+    "en": "Real Estate Investment Objectives and Strategies",
+    "ua": "Цілі та стратегії інвестування в нерухомість"
+  },
+  "en": {
+    "short": "Real estate investing starts with a defined goal: recurring income, capital appreciation, development profit or diversification. A strategy links that goal to a property type, time horizon, financing and operating plan.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Common approaches include long-term rentals, value-add renovation, redevelopment, opportunistic acquisition and indirect exposure through property funds. Investors differ in required cash flow, capacity to manage tenants, tolerance for debt and ability to hold illiquid assets. Strategy should specify purchase criteria, operating assumptions, downside risks and exit conditions."
+      },
+      {
+        "title": "How to apply",
+        "text": "Write an investment mandate: target geography, asset type, investment budget, minimum cash reserve, acceptable borrowing, risk tolerance, return measures and holding period. Screen deals consistently against these criteria instead of chasing a single impressive yield."
+      },
+      {
+        "title": "Practical example",
+        "text": "Investor A wants stable monthly income and considers an occupied rental building. Investor B has construction experience and seeks a discounted vacant house for renovation and resale. The better asset depends on their goals and operating capabilities."
+      },
+      {
+        "title": "Limits",
+        "text": "No strategy guarantees profit. Market cycles, local tenancy laws, taxes, concentration risk and transaction friction can reverse expected results; past appreciation is not a forecast."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Інвестиції в нерухомість починаються з чіткої мети: регулярний дохід, зростання капіталу, прибуток від девелопменту або диверсифікація. Стратегія пов’язує мету з типом об’єкта, строком, фінансуванням і планом управління.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Поширені підходи — довгострокова оренда, придбання з подальшим покращенням, реконструкція, купівля проблемного об’єкта та інвестиції через фонди нерухомості. Інвестори мають різні вимоги до грошового потоку, досвід роботи з орендарями, ставлення до боргу та можливість надовго заморожувати кошти."
+      },
+      {
+        "title": "Як застосовувати",
+        "text": "Складіть інвестиційні критерії: місто, клас об’єкта, бюджет, мінімальний резерв, допустимий кредит, рівень ризику, показники дохідності та період утримання. Застосовуйте однаковий підхід до відбору угод, а не орієнтуйтесь на одну привабливу цифру."
+      },
+      {
+        "title": "Приклад",
+        "text": "Інвестор А хоче стабільний щомісячний дохід і розглядає будинок із чинними орендарями. Інвестор Б має будівельний досвід і шукає дешевий порожній будинок для ремонту й перепродажу. Вибір залежить від цілей і власних можливостей."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Жодна стратегія не гарантує прибутку. Ринкові цикли, податки, орендне право, концентрація ризику й витрати на угоди можуть змінити результат; минуле зростання цін не гарантує майбутнього."
+      }
+    ]
+  },
+  "references": [
+    "https://www.ccim.com/education/courses/ci-101-financial-analysis-commercial-investment-real-estate",
+    "https://openstax.org/books/principles-finance-2e/pages/7-2-time-value-of-money-tvm-basics"
+  ]
+}

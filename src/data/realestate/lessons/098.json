@@ -1,0 +1,55 @@
+{
+  "id": 98,
+  "slug": "098-valuation-reconciliation-uncertainty-and-reporting",
+  "group": "074",
+  "title": {
+    "en": "Valuation Reconciliation, Uncertainty and Reporting",
+    "ua": "Узгодження результатів, невизначеність і звітування про оцінку"
+  },
+  "en": {
+    "short": "Valuation reconciliation forms a reasoned conclusion from one or more approaches rather than mechanically averaging them. A useful report explains the value basis, evidence, methods, assumptions and uncertainty so readers can understand the result.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Different methods answer different questions and depend on different inputs. Reconciliation assigns more persuasive weight to the evidence most relevant to the asset and intended use. Formal reports normally address the client and purpose, valuation date, property interest, scope, inspections, material assumptions, restrictions, methods and conclusion; current professional standards specify detailed requirements."
+      },
+      {
+        "title": "How to apply",
+        "text": "Check the calculations independently, investigate unusual differences and document data sources. Explain why an income method may carry more weight for a leased office while comparable sales may dominate for a typical apartment. Identify material valuation uncertainty when market disruption, unusual assets or restricted evidence make a defensible range unusually wide."
+      },
+      {
+        "title": "Practical example",
+        "text": "Sales comparables indicate €320,000 and income capitalization €300,000 for a small leased property. Strong recent sales but uncertain future rent might support a conclusion near €315,000 with explicit reasoning—not an unexplained €310,000 average."
+      },
+      {
+        "title": "Limits",
+        "text": "An appraisal is an opinion at a defined date, not a guaranteed transaction price. Unverified records, conflicts of interest, hidden building defects and changed assumptions must be disclosed or appropriately limited."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Узгодження результатів оцінки означає обґрунтований висновок із кількох підходів, а не механічне усереднення. Якісний звіт пояснює базу вартості, дані, методи, припущення та невизначеність.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Методи відповідають на різні питання й залежать від різної інформації. Оцінювач надає більшу вагу доказам, що краще відповідають об’єкту та меті роботи. Звіт зазвичай зазначає замовника, мету, дату, права на нерухомість, обсяг огляду, суттєві припущення, обмеження, розрахунки й підсумок; конкретні вимоги визначають актуальні стандарти."
+      },
+      {
+        "title": "Як застосовувати",
+        "text": "Окремо перевірте арифметику, поясніть розбіжності та наведіть джерела. Для типового житла переконливішими можуть бути продажі, для стабільно орендованого офісу — дохід. За нестачею даних чи потрясіння ринку прямо поясніть істотну невизначеність."
+      },
+      {
+        "title": "Приклад",
+        "text": "Продажі дають €320 000, а капіталізація доходу — €300 000. Якщо продажі добре підтверджені, а орендна ставка непевна, висновок близько €315 000 можна обґрунтувати; просте середнє €310 000 без пояснення не є якісним узгодженням."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Оцінка — професійна думка на конкретну дату, а не гарантія продажу. Неперевірені дані, конфлікти інтересів, приховані дефекти й зміна припущень потребують належного розкриття."
+      }
+    ]
+  },
+  "references": [
+    "https://ivsc.org/standards/",
+    "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/valuation-standards/red-book/red-book-global"
+  ]
+}

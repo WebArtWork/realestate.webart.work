@@ -1,0 +1,55 @@
+{
+  "id": 104,
+  "slug": "104-rent-setting-reviews-and-renewals",
+  "group": "099",
+  "title": {
+    "en": "Rent Setting, Reviews and Renewals",
+    "ua": "Встановлення орендної плати, перегляд ставок і продовження договорів"
+  },
+  "en": {
+    "short": "Rent setting balances market evidence, building quality, occupancy goals and the cost of vacancy. Rent reviews and lease renewals must follow the contract and applicable local rules rather than relying only on a manager’s desired increase.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Market rent is inferred from genuinely comparable available and recently leased units, with adjustments for area, condition, amenities, location, lease term and tenant-paid costs. Economic rent also depends on concessions and vacancy downtime. Review clauses may involve fixed increases, indices, market resets or negotiated renewal rights."
+      },
+      {
+        "title": "How to apply",
+        "text": "Compare at least several credible market references and calculate effective rent after incentives. Project scenarios for retaining a good tenant versus finding a replacement; calendar statutory and contractual notice deadlines, document the proposal and obtain necessary approvals."
+      },
+      {
+        "title": "Practical example",
+        "text": "A flat earns €700 monthly. A replacement tenant might pay €750, but one month vacant plus €450 in marketing and preparation costs would consume much of the first-year €600 rent increase. A negotiated renewal could be financially preferable."
+      },
+      {
+        "title": "Limits",
+        "text": "Asking rents are not necessarily achieved rents. Rent controls, notice protections and indexation limitations vary by jurisdiction. A market-wide increase does not excuse poor conditions or unfulfilled landlord duties."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Орендну ставку визначають з урахуванням ринку, стану об’єкта, заповненості та втрат від простою. Перегляд і продовження договору мають відповідати його умовам і місцевим нормам, а не лише бажанню підвищити дохід.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Ринкову оренду знаходять за порівнюваними пропозиціями та укладеними угодами з поправками на площу, стан, зручності, район, строк і комунальні платежі. Ефективна ставка враховує знижки та безоплатні місяці. Перегляд може спиратися на фіксоване зростання, індекс, ринок або переговори."
+      },
+      {
+        "title": "Як застосовувати",
+        "text": "Перевірте кілька достовірних аналогів і розрахуйте чисту ефективну ставку. Порівняйте утримання надійного орендаря з витратами заміни, перевірте строки повідомлень, узгодьте пропозицію та письмово оформіть зміни."
+      },
+      {
+        "title": "Приклад",
+        "text": "Квартира приносить €700 на місяць. Новий орендар міг би платити €750, але місяць простою та €450 на пошук і підготовку поглинають значну частину річного приросту €600. Продовження з чинним орендарем може бути вигіднішим."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Ціни в оголошеннях не завжди є фактичними ставками. Обмеження на підвищення, порядок індексації та строки повідомлень відрізняються між країнами."
+      }
+    ]
+  },
+  "references": [
+    "https://www.iremlearning.org/local/catalog/view/product.php?productid=17",
+    "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/real-estate-standards/commercial-property-management-in-england-and-wales"
+  ]
+}

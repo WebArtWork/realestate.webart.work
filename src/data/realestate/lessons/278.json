@@ -1,0 +1,55 @@
+{
+  "id": 278,
+  "slug": "278-real-estate-crm-and-sales-pipelines",
+  "group": "266",
+  "title": {
+    "en": "Real Estate CRM and Sales Pipelines",
+    "ua": "CRM для нерухомості та воронки продажів"
+  },
+  "en": {
+    "short": "A customer relationship management system (CRM) records client needs, communications, listings and next steps in one place. A pipeline represents the stages of real opportunities and helps an agency prevent contacts and deadlines from being forgotten.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Typical entities include contacts, households or companies, property listings, enquiries, appointments, offers, transactions and activities. One person may be a buyer, seller, owner or investor at different times. A pipeline stage should describe an observable status rather than an agent's optimism: new enquiry, qualified, viewing scheduled, offer submitted, under contract and completed, for example. Record ownership, sources, last contact and next action to support coordinated service."
+      },
+      {
+        "title": "How to apply",
+        "text": "Define the business workflow before configuring software. Use consistent stage exit rules, required fields and duplicate detection; connect each enquiry to its property and authorized agent. Add reminders for viewings, financing conditions and client updates. Review records for accuracy, role-based access, appropriate retention periods and auditability. Use reports to find stalled deals without turning every conversation into an intrusive automated sequence."
+      },
+      {
+        "title": "Practical example",
+        "text": "A buyer first asks about Apartment A, then shifts interest to Apartment B. The CRM keeps one contact, two property interests and a booked viewing for B. The agent sees the budget, the reason A was rejected and the next follow-up date."
+      },
+      {
+        "title": "Limits",
+        "text": "Software does not replace professional judgment or correct data. Inaccurate stage changes produce misleading forecasts; storing sensitive financial or identity records creates additional security obligations. CRM workflows and permissions differ by company and jurisdiction."
+      }
+    ]
+  },
+  "ua": {
+    "short": "CRM — це система, у якій зберігають потреби клієнтів, спілкування, об'єкти та наступні дії. Воронка продажів відображає етапи реальних можливостей і допомагає не втрачати контакти та важливі строки.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Основні сутності — контакти, сім'ї або компанії, об'єкти, звернення, покази, пропозиції, угоди й завдання. Та сама людина може одночасно бути покупцем і власником іншої нерухомості. Етап воронки має означати перевірену подію, а не суб'єктивний оптимізм агента: нове звернення, кваліфікація, запис на перегляд, подана пропозиція, договір, завершення. Корисно фіксувати відповідального, джерело, останній контакт і наступний крок."
+      },
+      {
+        "title": "Як застосувати",
+        "text": "Спочатку опишіть бізнес-процес, а потім налаштовуйте програму. Встановіть правила переходів, обов'язкові поля, пошук дублікатів і зв'язок заявки з об'єктом та агентом. Нагадування потрібні для оглядів, фінансових умов і зв'язку з клієнтом. Захистіть дані ролями доступу, строками зберігання та історією змін. Аналізуйте завислі угоди без нав'язливих автоматичних повідомлень."
+      },
+      {
+        "title": "Приклад",
+        "text": "Покупець спочатку запитав про квартиру А, але згодом зацікавився квартирою Б. CRM зберігає одного клієнта, два зв'язки з об'єктами та призначений огляд Б. Агент бачить бюджет, причину відмови від А і дату наступного контакту."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Програма не замінює професійної оцінки. Неправильні статуси спотворюють прогноз, а зберігання документів і фінансових даних підвищує вимоги до безпеки. Процеси та права доступу залежать від організації й країни."
+      }
+    ]
+  },
+  "references": [
+    "https://www.nar.realtor/newsroom/realtors-adopt-technology-to-save-time-and-improve-the-client-experience-nar-report-finds",
+    "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/direct-marketing-guidance/"
+  ]
+}

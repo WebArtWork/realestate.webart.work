@@ -1,0 +1,55 @@
+{
+  "id": 137,
+  "slug": "137-development-cost-estimation-and-budgets",
+  "group": "123",
+  "title": {
+    "en": "Development Cost Estimation and Budgets",
+    "ua": "Оцінювання вартості девелопменту та бюджетування"
+  },
+  "en": {
+    "short": "A development budget estimates the total cost of delivering and bringing a project into operation or sale. Early estimates evolve from broad benchmarks into measured quantities and contractor prices as the design becomes clearer.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "The total development cost may include land, acquisition charges, remediation, construction, professional design fees, utility connections, planning fees, taxes where applicable, financing, marketing, leasing, contingencies and commissioning. Cost per gross square metre is useful for screening, but unit specifications, location and site conditions alter rates. A cost baseline needs an explicit scope, price date, currency, inflation treatment and exclusion list."
+      },
+      {
+        "title": "How to apply",
+        "text": "Begin with reference rates for comparable building types, then obtain quantity takeoffs and vendor quotations. Separate contracted commitments, forecast-to-complete amounts and money already spent. Track approved changes against contingency, reconcile cash spending with accounting costs and refresh the estimate at each design milestone."
+      },
+      {
+        "title": "Practical example",
+        "text": "A 5,000 m² building at an indicative €1,100/m² construction rate implies €5.5 million in building works. Adding €800,000 of land, €700,000 of fees and connections and €500,000 contingency gives €7.5 million before any other omitted costs such as financing and sales expenses."
+      },
+      {
+        "title": "Limits",
+        "text": "Benchmark rates are not bids. Early-stage uncertainty can be substantial, especially for unusual ground, energy requirements, inflation or imported materials. Avoid showing a headline construction figure as the entire project cost."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Бюджет девелопменту оцінює повну вартість створення об’єкта до експлуатації або продажу. У процесі проєктування приблизні ставки замінюють деталізованими обсягами робіт, кошторисами й пропозиціями підрядників.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Повні витрати можуть охоплювати землю, податки й оформлення, підготовку території, будівельні роботи, проєктування, технічні умови, дозволи, кредит, маркетинг, резерви й введення в експлуатацію. Ставка за квадратний метр підходить для попередньої оцінки, але не враховує всіх особливостей. Бюджет має містити дату цін, валюту, склад робіт і перелік виключень."
+      },
+      {
+        "title": "Як діяти",
+        "text": "Спочатку застосуйте перевірені аналоги, згодом — відомості обсягів і пропозиції підрядників. Окремо відстежуйте вже витрачене, законтрактоване й залишок до завершення. Зміни проєкту погоджуйте із впливом на резерв."
+      },
+      {
+        "title": "Приклад",
+        "text": "Будівля 5 000 м² за умовної ставки €1 100/м² потребує €5,5 млн будівельних витрат. Земля €800 000, проєктування й підключення €700 000 та резерв €500 000 дають €7,5 млн, ще без неврахованих процентів і продажних витрат."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Середня ставка не є твердою пропозицією. Незвичні ґрунти, складні мережі, інфляція й імпортні матеріали здатні суттєво змінити бюджет."
+      }
+    ]
+  },
+  "references": [
+    "https://knowledge.uli.org/-/media/files/research-reports/2025/development-for-nondevelopers.pdf",
+    "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/valuation-standards/valuation-of-development-property"
+  ]
+}

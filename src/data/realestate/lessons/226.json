@@ -1,0 +1,55 @@
+{
+  "id": 226,
+  "slug": "226-agricultural-and-other-specialized-investment-assets",
+  "group": "218",
+  "title": {
+    "en": "Agricultural and Other Specialized Investment Assets",
+    "ua": "Сільськогосподарська та інша спеціалізована інвестиційна нерухомість"
+  },
+  "en": {
+    "short": "Farmland, cold stores, self-storage, senior housing and similar assets do not fit standard office or retail assumptions. Their economics depend on specialized demand, regulation, operating systems and sometimes productive resources attached to the land.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Farmland value may depend on soil quality, water rights, drainage, crop markets, access and tenancy terms. Self-storage depends on unit mix, customer turnover and local household activity. Senior housing introduces care-service and staffing considerations, while cold storage requires energy-intensive temperature control. Some assets combine property and an operating business, so valuation must distinguish land and buildings from equipment, contracts and business value where relevant. Limited comparable evidence creates additional uncertainty."
+      },
+      {
+        "title": "How to apply",
+        "text": "Define the source of income and operational dependencies for each asset. Review licensing, land rights, service availability, technical condition, environmental exposure and the financial strength of users or operators. Find sector-specific comparables and test the cost of converting the property to another lawful use. Use specialists where crop production, care delivery or refrigeration systems drive most of the risk."
+      },
+      {
+        "title": "Practical example",
+        "text": "Two farms have the same area, but one has reliable irrigation and productive soil while the other depends on uncertain rainfall. A generic price per hectare would miss the difference in productive potential and climate exposure."
+      },
+      {
+        "title": "Limits",
+        "text": "Specialized data can be sparse, and an asset may have a smaller resale market. This lesson does not replace agronomy, medical operations or technical due diligence."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Сільськогосподарські землі, холодильні склади, self-storage та інші спеціалізовані об'єкти не можна оцінювати лише за офісними чи торговельними правилами. Їхня економіка залежить від особливого попиту, регулювання, обладнання та ресурсів ділянки.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Вартість землі може залежати від ґрунту, води, дренажу, урожайності, доступу й умов оренди. Self-storage — від набору комірок, ротації клієнтів і місцевого попиту. Житло з доглядом потребує персоналу та організації послуг, холодильні склади — енергоємного обладнання. Частина активів поєднує нерухомість із чинним бізнесом, тому треба розмежовувати землю, будівлі, обладнання, контракти й нематеріальні активи. Брак аналогів збільшує невизначеність оцінки."
+      },
+      {
+        "title": "Як застосувати",
+        "text": "Визначте джерело доходу та ключові операційні залежності. Перевірте дозволи, права на землю й воду, технічний стан, екологічний ризик і фінанси користувачів. Шукайте профільні аналоги й оцінюйте законну альтернативу використання. Залучайте агронома, інженера чи профільного оператора, коли їхня компетенція критична."
+      },
+      {
+        "title": "Приклад",
+        "text": "Дві ферми мають однакову площу, але одна зрошувана і має родючі ґрунти, інша залежить від нестабільних опадів. Середня ціна за гектар не врахує різниці продуктивності й кліматичного ризику."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Ринок таких об'єктів часто менш ліквідний, а даних про аналоги мало. Урок не замінює спеціалізованої технічної перевірки."
+      }
+    ]
+  },
+  "references": [
+    "https://www.investor.gov/introduction-investing/investing-basics/glossary/real-estate-investment-trust-reit",
+    "https://www.ccim.com/education/courses/ci-102-market-analysis-commercial-investment-real-estate"
+  ]
+}

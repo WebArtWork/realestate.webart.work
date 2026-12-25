@@ -1,0 +1,55 @@
+{
+  "id": 32,
+  "slug": "032-purchase-offers-and-offer-evaluation",
+  "group": "021",
+  "title": {
+    "en": "Purchase Offers and Offer Evaluation",
+    "ua": "Пропозиції купівлі та їх оцінювання"
+  },
+  "en": {
+    "short": "A purchase offer expresses the price and transaction terms a buyer is willing to accept. Evaluating it means comparing certainty, timing and risk—not simply choosing the highest number.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "An offer can specify property identity, price, deposit, financing, inspection rights, inclusions, closing date and expiry. In many markets an accepted and properly executed offer may become legally binding, so document form and legal review matter. Sellers evaluate net proceeds, financing strength, required repairs, deadlines and the probability that the buyer can perform."
+      },
+      {
+        "title": "How to apply",
+        "text": "Create a comparable offer matrix: price, deposit, proof of funds or financing status, contingencies, intended completion, costs paid by each side and unresolved issues. Present every material offer promptly, accurately and in accordance with the agency agreement. Explain trade-offs without deciding for the client."
+      },
+      {
+        "title": "Practical example",
+        "text": "Offer A is €210,000 with a mortgage and an inspection condition; offer B is €205,000, cash, with a faster close. The seller who urgently needs proceeds may rationally prefer B despite its lower headline price."
+      },
+      {
+        "title": "Limits",
+        "text": "Whether a proposal is revocable, binding, subject to signatures or communicated through a formal process varies by law. An agent should not make legal promises or conceal other offers."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Пропозиція купівлі містить ціну та умови, на яких покупець готовий укласти угоду. Її оцінюють за надійністю, строками й ризиками, а не лише за найбільшою сумою.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Пропозиція може визначати об’єкт, ціну, завдаток або аванс, фінансування, право на огляд, склад майна, дату завершення та строк дії. У деяких країнах належно прийнята й оформлена пропозиція вже створює юридичні зобов’язання. Продавець оцінює чисту суму після витрат, готовність покупця виконати умови та ймовірність затримок."
+      },
+      {
+        "title": "Як застосовувати",
+        "text": "Порівнюйте пропозиції в таблиці: ціна, платіж, підтвердження коштів, умови перевірок, дата оформлення, розподіл витрат і відкриті питання. Своєчасно та точно передавайте клієнтові всі істотні пропозиції відповідно до договору представництва. Пояснюйте компроміси, але рішення залишайте власнику."
+      },
+      {
+        "title": "Приклад",
+        "text": "Пропозиція А — €210 000 з іпотекою та умовою технічного огляду; пропозиція Б — €205 000 власними коштами й зі швидшим завершенням. Продавець, якому терміново потрібні гроші, може обґрунтовано вибрати Б."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Правила відкликання, прийняття та юридичної чинності пропозицій залежать від законодавства. Агент не має приховувати альтернативні пропозиції або давати непідтверджені юридичні гарантії."
+      }
+    ]
+  },
+  "references": [
+    "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/real-estate-standards/real-estate-agency-and-brokerage",
+    "https://www.nar.realtor/the-facts/consumer-guide-real-estate-contract-contingencies"
+  ]
+}

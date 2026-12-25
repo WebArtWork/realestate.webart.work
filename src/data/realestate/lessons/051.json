@@ -1,0 +1,56 @@
+{
+  "id": 51,
+  "slug": "051-fixed-variable-and-refinancing-interest-rates",
+  "group": "044",
+  "title": {
+    "en": "Fixed, Variable and Refinancing Interest Rates",
+    "ua": "Фіксовані та змінні ставки і рефінансування"
+  },
+  "en": {
+    "short": "A fixed interest rate provides payment-rate predictability for its agreed term, while a variable rate changes according to a contract-defined mechanism. Refinancing replaces existing debt with new financing, sometimes at a different cost or term.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Variable loans often use a reference index plus a margin, with adjustment dates, caps or floors. A fixed rate may remain fixed for the whole loan or only an initial period. Refinancing can reduce payments, extract equity or extend maturity, but adds fees and may trigger penalties; extending the term may increase lifetime interest."
+      },
+      {
+        "title": "How to apply",
+        "text": "Compare total borrowing costs under plausible future-rate paths, not just today’s monthly payment. Calculate the break-even time for refinancing fees and assess new LTV limits, property valuation, debt-service coverage and the maturity date. Keep a cash buffer for rate resets and refinancing failure."
+      },
+      {
+        "title": "Practical example",
+        "text": "A borrower has €120,000 remaining at 7% and could refinance to 5.5% for €3,000 in fees. Whether refinancing pays off depends on the balance, remaining term, expected holding period and penalties—not on the 1.5-percentage-point headline difference alone."
+      },
+      {
+        "title": "Limits",
+        "text": "Index design, caps, rate-reset notices and prepayment protections vary by contract and jurisdiction. A rate forecast is uncertain; refinancing cannot be assumed available when values fall."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Фіксована ставка забезпечує передбачуваність відсоткових умов на погоджений період, а змінна переглядається за механізмом договору. Рефінансування означає заміну чинного боргу новим кредитом із можливими іншими ставкою та строком.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Змінна ставка часто складається з базового індексу й маржі та переглядається у визначені дати, іноді з верхніми чи нижніми межами. Фіксована ставка може діяти весь строк або лише початкові роки. Рефінансування іноді знижує платіж, дозволяє залучити додаткові кошти чи продовжити строк, але має комісії та потенційні штрафи."
+      },
+      {
+        "title": "Як застосовувати",
+        "text": "Порівнюйте повну вартість кредиту в кількох сценаріях зміни ставок, а не лише поточний платіж. Розрахуйте строк окупності рефінансування, перевірте нове співвідношення боргу і вартості, достатність доходу й строк погашення. Зберігайте резерв на випадок подорожчання кредиту або відмови банку."
+      },
+      {
+        "title": "Приклад",
+        "text": "Позичальник має залишок €120 000 під 7% і може взяти новий кредит під 5,5% із комісіями €3 000. Вигода залежить від строку, залишку боргу, планів продажу й штрафів, а не лише від різниці ставок у 1,5 відсоткового пункта."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Індекси, обмеження ставок, повідомлення й правила дострокового погашення відрізняються. Прогнози ставок ненадійні; при падінні цін рефінансування може виявитися недоступним."
+      }
+    ]
+  },
+  "references": [
+    "https://guide-selling.fanniemae.com/sel/b2-1/mortgage-eligibility",
+    "https://www.consumerfinance.gov/owning-a-home/closing-disclosure/",
+    "https://www.ccim.com/education/courses/ci-101-financial-analysis-commercial-investment-real-estate"
+  ]
+}

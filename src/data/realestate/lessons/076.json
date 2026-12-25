@@ -1,0 +1,55 @@
+{
+  "id": 76,
+  "slug": "076-principles-of-substitution-anticipation-and-contribution",
+  "group": "074",
+  "title": {
+    "en": "Principles of Substitution, Anticipation and Contribution",
+    "ua": "Принципи заміщення, очікування та внеску"
+  },
+  "en": {
+    "short": "Three appraisal principles explain much of property pricing: substitution compares available alternatives, anticipation looks at expected future benefits, and contribution tests how much a feature changes the whole property's value.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Under substitution, a typical buyer should not pay far more than for a sufficiently similar alternative without justification. Anticipation connects today's value with expectations of rent, utility or resale. Contribution means an improvement is valued for the additional market benefit it provides, not simply its construction cost. These principles support sales comparison, income analysis and decisions about renovation."
+      },
+      {
+        "title": "How to apply",
+        "text": "Identify actual competing properties, estimate benefits buyers reasonably expect and measure reactions to features using paired sales or other market evidence. For refurbishment, distinguish replacement cost from the price premium buyers are willing to pay. Check whether a local market has enough comparable transactions to support conclusions."
+      },
+      {
+        "title": "Practical example",
+        "text": "A new kitchen costs €20,000, but comparable transactions suggest it adds only about €12,000 to resale value in that neighborhood. Its contribution to market value can be below its cost, even if the owner personally values it more."
+      },
+      {
+        "title": "Limits",
+        "text": "These are conceptual principles, not automatic formulas. Unique sites, scarce supply, imperfect information and emotional preferences can produce deviations; contributions are hard to isolate without adequate evidence."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Три принципи допомагають пояснити ціни: заміщення порівнює доступні альтернативи, очікування враховує майбутні вигоди, а внесок оцінює, наскільки окрема характеристика впливає на вартість всього об’єкта.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "За принципом заміщення типовий покупець навряд чи платитиме значно більше, ніж за схожий доступний об’єкт, без вагомої причини. Очікування пов’язує поточну ціну з майбутньою орендою, корисністю чи перепродажем. Внесок означає, що поліпшення оцінюють за додатковою ринковою вигодою, а не просто за кошторисом. Ці принципи лежать в основі порівняння продажів, дохідного підходу та рішень про ремонт."
+      },
+      {
+        "title": "Як застосовувати",
+        "text": "Знайдіть реальні об’єкти-конкуренти, оцініть вигоди, яких очікують покупці, і перевірте реакцію ринку на характеристики через парні продажі чи інші докази. Для ремонту окремо показуйте вартість робіт і можливу надбавку до ціни. Перевіряйте достатність угод для обґрунтованого висновку."
+      },
+      {
+        "title": "Приклад",
+        "text": "Нова кухня коштує €20 000, але порівнянні угоди вказують, що вона підвищує ціну продажу приблизно на €12 000. Отже її внесок у ринкову вартість може бути нижчим за витрати, хоча власнику вона дуже подобається."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Це принципи, а не готові формули. Рідкісні ділянки, дефіцит пропозиції, неповна інформація й емоційні вподобання дають відхилення, а внесок важко відокремити без достатніх даних."
+      }
+    ]
+  },
+  "references": [
+    "https://www.appraisalinstitute.org/insights-and-resources/resources/standards-of-professional-practice/guide-notes",
+    "https://ivsc.org/standards/"
+  ]
+}

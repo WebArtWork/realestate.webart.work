@@ -1,0 +1,55 @@
+{
+  "id": 125,
+  "slug": "125-site-identification-and-location-selection",
+  "group": "123",
+  "title": {
+    "en": "Site Identification and Location Selection",
+    "ua": "Пошук земельної ділянки та вибір локації"
+  },
+  "en": {
+    "short": "Site selection matches a proposed use to physical, market, legal and infrastructure conditions. A cheap parcel can become an expensive mistake if access, utility capacity or surrounding demand is poor.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Screening criteria include parcel size and shape, road access, visibility, public transport, nearby employment and services, topography, flood exposure, utility availability, title, land-use permissions and adjacent uses. Suitability is use-specific: a warehouse prioritizes truck turning and highway access, whereas housing may favor schools, noise limits and walkability."
+      },
+      {
+        "title": "How to apply",
+        "text": "Prepare a weighted scorecard with non-negotiable criteria and desirable features. Review maps and planning records; walk each site at different times; ask utilities about connection feasibility; seek qualified boundary, contamination and geotechnical advice as appropriate. Price each constraint as a cost, delay or outright exclusion before ranking sites."
+      },
+      {
+        "title": "Practical example",
+        "text": "Site A costs €300,000 but needs €180,000 in access and utility works; Site B costs €390,000 with ready connections. On initial land-plus-infrastructure costs B is cheaper (€390,000 versus €480,000), before differing area, capacity and ownership risks."
+      },
+      {
+        "title": "Limits",
+        "text": "Scorecards are decision aids, not permits or engineering assessments. Land listings often omit easements or infrastructure upgrade costs. Local conditions and ownership checks must be independently verified."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Вибір ділянки зіставляє заплановане використання з ринком, фізичними умовами, інфраструктурою та правовими обмеженнями. Дешева земля може виявитися збитковою через доступ, мережі або слабкий попит.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Важливі площа та форма ділянки, під’їзди, громадський транспорт, інженерні мережі, рельєф, ризик затоплення, оточення, дозволені види використання та права власності. Для складу критичні вантажні під’їзди, а для житла — шум, школи та зручність щоденного пересування."
+      },
+      {
+        "title": "Як діяти",
+        "text": "Складіть таблицю з обов’язковими й бажаними вимогами. Перевірте кадастрову й містобудівну інформацію, огляньте ділянку, попередньо погодьте можливість підключення мереж. Оцініть кожне обмеження як суму витрат, строк затримки або підставу відхилити ділянку."
+      },
+      {
+        "title": "Приклад",
+        "text": "Ділянка А коштує €300 000, але дороги й мережі потребують €180 000. Ділянка Б за €390 000 має готові підключення. Порівняння лише цін продажу помилково віддає перевагу А."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Бальна оцінка не замінює геодезію, інженерні висновки й правову перевірку. Оголошення про продаж можуть не показувати сервітутів або вартості реконструкції мереж."
+      }
+    ]
+  },
+  "references": [
+    "https://learning.uli.org/courses/foundations-of-the-development-process",
+    "https://knowledge.uli.org/-/media/files/research-reports/2025/development-for-nondevelopers.pdf"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": 7,
+  "slug": "007-real-property-vs-personal-property",
+  "group": "001",
+  "title": {
+    "en": "Real Property vs. Personal Property",
+    "ua": "Нерухоме та рухоме майно"
+  },
+  "en": {
+    "short": "Real property generally concerns legally recognized interests in land and attached improvements, while personal property covers movable assets. The distinction matters when preparing inventories, transferring ownership and calculating secured lending.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Real property refers to rights and interests associated with land and certain permanent improvements. Personal property usually includes furniture, vehicles and freely removable equipment. Confusion arises with built-in appliances, industrial machinery, solar equipment and modular structures; local legal tests and explicit agreements determine treatment."
+      },
+      {
+        "title": "How to assess",
+        "text": "Build two inventories: elements included in real property and separate movable assets. For every uncertain item, record ownership, installation method, whether removal causes damage, and the transaction agreement. Distinguish the value of a furnished rental business from the value of the underlying real estate."
+      },
+      {
+        "title": "Practical example",
+        "text": "A small workshop is offered with welding machines, fixed ventilation and overhead cranes. Some items could remain with the building while others may belong to a tenant under a financing lease. Verify title and list each asset in the contract to prevent assuming that all installed machinery is included."
+      },
+      {
+        "title": "Limits",
+        "text": "Classifications differ between civil-law and common-law systems and between tax and property-law contexts. “Bolted down” does not by itself establish that an item must transfer."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Нерухоме майно пов’язане із землею та закріпленими об’єктами, а рухоме — з речами, які зазвичай можна відокремити. Різниця важлива під час інвентаризації, продажу й кредитування.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Права на нерухомість стосуються землі та певних невід’ємних поліпшень; рухомими зазвичай є меблі, транспорт і обладнання, яке можна відокремити. Проблемні випадки — вбудована техніка, промислові машини, сонячні панелі та модульні споруди. Остаточний статус визначають місцеві норми та договір."
+      },
+      {
+        "title": "Як перевіряти",
+        "text": "Створіть два переліки: нерухомі складові та окремі рухомі речі. Для спірного предмета зафіксуйте власника, спосіб монтажу, наслідки демонтажу й умови передачі. Не плутайте вартість мебльованого орендного бізнесу з вартістю самої будівлі."
+      },
+      {
+        "title": "Приклад",
+        "text": "Майстерню продають із верстатами, стаціонарною вентиляцією та мостовим краном. Частина обладнання могла бути взята орендарем у лізинг. Перед підписанням угоди потрібно перевірити права й окремо перелічити всі одиниці майна."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Визначення різняться між правовими системами, а також для податків і цивільних прав. Сам факт кріплення болтами не доводить перехід речі покупцеві."
+      }
+    ]
+  },
+  "references": [
+    "https://www.fao.org/4/y4307e/y4307e09.htm",
+    "https://www.fao.org/in-action/herramienta-administracion-tierras/extras/glossary/en"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": 132,
+  "slug": "132-market-feasibility-and-absorption-studies",
+  "group": "123",
+  "title": {
+    "en": "Market Feasibility and Absorption Studies",
+    "ua": "Ринкова доцільність та дослідження темпів поглинання"
+  },
+  "en": {
+    "short": "Market feasibility asks whether enough customers will buy or lease the proposed space at target prices. Absorption measures how quickly the market can take up new supply and is crucial for scheduling sales, rent and debt repayment.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Analyze the relevant submarket, competing existing properties, projects in the pipeline, household or business demand, comparable asking and achieved prices, vacancy, concessions and historical lease-up or sales velocity. Absorption may be expressed as net area occupied per period or units sold per month; define the denominator and distinguish gross from net absorption."
+      },
+      {
+        "title": "How to apply",
+        "text": "Segment intended users, benchmark realistic prices, estimate the project's share of demand, and create a monthly sales or leasing schedule. Model an optimistic, base and downside absorption curve. Coordinate the dates with construction phases and loan obligations rather than assuming every unit sells immediately at completion."
+      },
+      {
+        "title": "Practical example",
+        "text": "A 60-apartment development estimates six closings per month after completion, so a simplistic sellout takes about 10 months. At three units per month it takes 20 months, increasing holding interest, selling expenses and market exposure."
+      },
+      {
+        "title": "Limits",
+        "text": "Advertised prices are not completed transaction prices. A small historical sample may not predict a new product. Competitor launches, changing mortgage rates and construction delays can invalidate initial absorption assumptions."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Ринкова доцільність перевіряє, чи достатньо покупців або орендарів готові платити заплановану ціну. Темп поглинання показує, як швидко ринок прийме нові приміщення, що впливає на надходження й повернення кредиту.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Ринкове дослідження порівнює майбутній продукт із наявними об’єктами та будівництвом конкурентів, доходами населення, вакантністю, знижками й реальними угодами. Поглинання можна вимірювати кількістю проданих квартир за місяць або чистою зміною зайнятої площі. Потрібно чітко вказувати методику."
+      },
+      {
+        "title": "Як діяти",
+        "text": "Розділіть клієнтів на сегменти, оцініть досяжні ціни та частку попиту, яку може отримати проєкт. Побудуйте місячний графік продажів або заселення за трьома сценаріями. Звірте його з етапами будівництва та кредитними платежами."
+      },
+      {
+        "title": "Приклад",
+        "text": "Проєкт має 60 квартир. Продаж по шість за місяць дає приблизно 10 місяців до завершення продажів, а по три — 20. Повільний сценарій збільшує відсотки, маркетингові витрати й ризик падіння цін."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Ціни в оголошеннях не дорівнюють цінам угод. Поява конкурента або зміна доступності іпотеки можуть різко змінити прогноз."
+      }
+    ]
+  },
+  "references": [
+    "https://learning.uli.org/courses/foundations-of-the-development-process",
+    "https://knowledge.uli.org/-/media/files/research-reports/2025/development-for-nondevelopers.pdf",
+    "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/valuation-standards/valuation-of-development-property"
+  ]
+}

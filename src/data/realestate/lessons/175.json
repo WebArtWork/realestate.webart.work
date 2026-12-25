@@ -1,0 +1,56 @@
+{
+  "id": 175,
+  "slug": "175-masonry-walls-and-internal-partitions",
+  "group": "170",
+  "title": {
+    "en": "Masonry, Walls and Internal Partitions",
+    "ua": "Кам’яна кладка, стіни та внутрішні перегородки"
+  },
+  "en": {
+    "short": "Walls can carry structural loads, separate occupants, resist fire, control sound or simply divide a room. Understanding the distinction prevents unsafe alterations and helps estimate the cost and flexibility of a layout.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Masonry uses brick, concrete block or other units with appropriate mortar and reinforcement where required. Non-load-bearing partitions may use gypsum board on metal studs, lightweight blocks or demountable systems. Wall performance involves structural capacity, acoustic isolation, fire resistance, thermal transfer, impact resistance and moisture behavior. Junctions, door frames, service penetrations and connections to ceilings can undermine the performance of an otherwise well-specified wall."
+      },
+      {
+        "title": "How to apply",
+        "text": "Identify every wall's purpose in the structural and architectural drawings, not from appearance alone. Select materials according to load, height, acoustic privacy, fire compartmentation and wet-area requirements. Coordinate openings and services; include finishes, support framing and fire stopping in cost estimates. Inspect concealed details before closing surfaces."
+      },
+      {
+        "title": "Practical example",
+        "text": "A tenant wants to remove a 200 mm masonry wall to connect two offices. Thickness alone cannot prove that it is non-structural or non-rated; an engineer and fire specialist must verify the wall before demolition."
+      },
+      {
+        "title": "Limits",
+        "text": "Wall materials are system components rather than standalone guarantees. Unauthorized removal can destabilize buildings or destroy fire protection; local approvals may be required even for apparently minor alterations."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Стіни можуть бути несучими, протипожежними, звукоізоляційними або лише розділяти кімнати. Розуміння різниці запобігає небезпечним переплануванням і допомагає оцінити гнучкість об’єкта.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Кладку виконують із цегли, блоків та інших елементів на розчині, іноді з армуванням. Ненесучі перегородки можуть бути гіпсокартонними, блочними або збірно-розбірними. Функції стіни включають міцність, ізоляцію шуму, вогнестійкість, теплозахист і стійкість до вологи. Примикання, двері, отвори для труб і кріплення до стелі можуть зіпсувати роботу всієї конструкції."
+      },
+      {
+        "title": "Як діяти",
+        "text": "З’ясуйте призначення кожної стіни за конструктивними й архітектурними кресленнями, а не лише за товщиною. Обирайте систему під навантаження, акустику, пожежні вимоги та вологість. Передбачайте перемички, прорізи, кріплення й герметизацію проходок. Перевіряйте приховані роботи."
+      },
+      {
+        "title": "Приклад",
+        "text": "Орендар хоче прибрати цегляну стіну завтовшки 200 мм між двома кабінетами. Її товщина не доводить, що вона ненесуча й не протипожежна. Перед демонтажем потрібна перевірка фахівців."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Властивості окремого матеріалу не гарантують характеристик усієї стіни. Самовільне видалення елементів може порушити стійкість і пожежну безпеку."
+      }
+    ]
+  },
+  "references": [
+    "https://www.aia.org/resource-center/defining-the-architects-basic-services",
+    "https://www.concrete.org/topicsinconcrete/318buildingcodeportal.aspx",
+    "https://www.woodworks.org/resources/key-design-considerations-for-mass-timber-projects/"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": 66,
+  "slug": "066-fix-and-flip-investment-strategy",
+  "group": "044",
+  "title": {
+    "en": "Fix-and-Flip Investment Strategy",
+    "ua": "Стратегія купівлі, ремонту та перепродажу"
+  },
+  "en": {
+    "short": "Fix-and-flip seeks profit by buying a property, improving its condition or market positioning and reselling it within a relatively short period. The result depends on the full acquisition-to-sale budget, not the price gap alone.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "A flip has acquisition costs, repair and permitting expenses, financing interest, utilities, taxes, insurance, carrying time, marketing and selling fees. The after-repair value (ARV) is an estimate from comparable completed homes rather than a guaranteed sale price. Profit is net sale proceeds minus all acquisition, improvement and holding costs; annualized return also depends on duration."
+      },
+      {
+        "title": "How to apply",
+        "text": "Inspect structural and hidden defects, collect contractor quotations, include contingency and permitting timelines, verify local comparable sales and plan a realistic marketing period. Define a maximum purchase price backwards from conservative ARV and target profit. Test cost overruns, delays and a weaker sale market."
+      },
+      {
+        "title": "Practical example",
+        "text": "A property costs €120,000, renovation €25,000, financing and holding €10,000, and sale expenses €9,000. Selling for €180,000 leaves €16,000 before any omitted tax: €180,000 − €120,000 − €25,000 − €10,000 − €9,000."
+      },
+      {
+        "title": "Limits",
+        "text": "Hidden defects, delayed permits and declining markets can erase a thin margin. Renovation quality, warranty responsibilities, tax treatment and whether repeated activity constitutes a business vary by jurisdiction."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Стратегія fix-and-flip полягає в купівлі об’єкта, поліпшенні його стану або позиціонування та перепродажу за відносно короткий час. Прибуток визначає повний бюджет, а не лише різниця між ціною купівлі й продажу.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "У проєкті враховують купівлю й оформлення, ремонт і дозволи, проценти, комунальні послуги, податки, страхування, утримання до продажу, маркетинг і комісії. ARV — прогнозна вартість після ремонту на основі завершених аналогів, а не гарантована ціна. Чистий прибуток — кошти від продажу мінус усі витрати; річна дохідність залежить і від строку."
+      },
+      {
+        "title": "Як застосовувати",
+        "text": "Огляньте конструкції й приховані дефекти, отримайте кошториси, додайте резерв і час на дозволи. Перевірте реальні продажі відремонтованих аналогів, а не лише оголошення. Визначте максимальну ціну придбання від консервативного ARV і бажаного прибутку. Окремо змоделюйте затримки та перевитрати."
+      },
+      {
+        "title": "Приклад",
+        "text": "Об’єкт куплено за €120 000; ремонт коштує €25 000, утримання й фінансування — €10 000, продаж — €9 000. При ціні перепродажу €180 000 результат до неврахованих податків дорівнює €16 000: 180 000 − 120 000 − 25 000 − 10 000 − 9 000."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Приховані проблеми, затримки дозволів і падіння ринку легко знищують невеликий прибуток. Якість робіт, гарантії, податки та статус систематичного перепродажу залежать від країни."
+      }
+    ]
+  },
+  "references": [
+    "https://www.ccim.com/education/courses/ci-101-financial-analysis-commercial-investment-real-estate"
+  ]
+}

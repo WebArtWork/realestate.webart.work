@@ -1,0 +1,56 @@
+{
+  "id": 255,
+  "slug": "255-interest-rates-inflation-and-exchange-rate-effects",
+  "group": "241",
+  "title": {
+    "en": "Interest Rates, Inflation and Exchange Rate Effects",
+    "ua": "Вплив процентних ставок, інфляції та валютного курсу"
+  },
+  "en": {
+    "short": "Interest rates, inflation and exchange rates influence property prices by changing borrowing costs, construction expenses, investor returns and purchasing power. Their effects vary by market and can offset each other.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Higher loan rates generally increase monthly debt service and may constrain purchasing power. Inflation can lift nominal rents and replacement costs, but operating expenses and income may rise at different speeds. Currency movements matter when financing, income and property valuation use different currencies. Real return is nominal return after accounting for inflation, not simply nominal appreciation."
+      },
+      {
+        "title": "How to apply",
+        "text": "Model mortgage affordability at multiple rates, project operating income and expenses separately, and label all currencies. If debt is foreign-currency denominated, stress-test depreciation of the currency in which rent is earned. Convert nominal cash flows with consistent inflation and discount-rate assumptions."
+      },
+      {
+        "title": "Practical example",
+        "text": "A landlord earns rent in hryvnias but owes fixed euro loan payments. If the hryvnia weakens, the local-currency debt burden rises even if occupancy and agreed rent remain unchanged."
+      },
+      {
+        "title": "Limits",
+        "text": "Rate changes do not translate mechanically into equal price changes; supply, wages, credit regulation and expectations matter. Currency forecasts are highly uncertain."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Відсоткові ставки, інфляція й валютний курс впливають на нерухомість через кредити, будівельні витрати, прибутковість інвесторів і купівельну спроможність. Ефект залежить від структури конкретного ринку.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Вищі ставки здорожчують обслуговування кредиту та можуть знижувати доступний бюджет покупця. Інфляція підвищує номінальні витрати й оренду, проте не обов’язково однаковими темпами. Валютний ризик виникає, коли доходи та борги у різних валютах. Реальна дохідність враховує втрату купівельної спроможності."
+      },
+      {
+        "title": "Як застосувати",
+        "text": "Порівнюйте кілька ставок кредиту, окремо прогнозуйте оренду та видатки, позначайте валюту кожного потоку. Для валютного боргу моделюйте послаблення валюти доходів. Узгоджуйте номінальні потоки з номінальною ставкою дисконтування."
+      },
+      {
+        "title": "Приклад",
+        "text": "Власник отримує орендну плату в гривнях, а кредит погашає в євро. Якщо гривня слабшає, платежі в гривневому еквіваленті зростають без жодних змін у заповненості."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Підвищення ставки не гарантує однакового зниження цін усюди. Валютні й інфляційні прогнози ненадійні."
+      }
+    ]
+  },
+  "references": [
+    "https://www.oecd.org/en/data/indicators/housing-prices.html",
+    "https://www.fhfa.gov/faqs/hpi",
+    "https://urbanplan.uli.org/wp-content/uploads/2022/09/Development-for-Nondevelopers.pdf"
+  ]
+}

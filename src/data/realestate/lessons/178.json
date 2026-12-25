@@ -1,0 +1,56 @@
+{
+  "id": 178,
+  "slug": "178-windows-doors-and-glazing-systems",
+  "group": "170",
+  "title": {
+    "en": "Windows, Doors and Glazing Systems",
+    "ua": "Вікна, двері та системи скління"
+  },
+  "en": {
+    "short": "Windows and doors connect indoor space with light, air, views and access while remaining weather-resistant and secure. Their performance depends on the whole assembly: glazing, frame, hardware, seals and installation.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Glazing systems may use multiple panes, gas-filled cavities and low-emissivity coatings to control heat transfer. U-factor measures heat transmittance; lower values generally indicate better insulation. Solar heat gain coefficient describes the fraction of solar radiation admitted, while visible transmittance describes light passing through. Frames, thermal breaks and installation air tightness matter as much as the center-of-glass specification. Door selection also considers accessibility, evacuation, security, acoustic performance and usage frequency."
+      },
+      {
+        "title": "How to apply",
+        "text": "Choose performance targets from local climate and room function, then compare verified whole-window ratings rather than glass-only marketing values. Coordinate opening direction and clearances with furniture and accessible routes. Inspect the interface between frame, wall insulation, air seal and drainage plane, and plan safe cleaning and replacement."
+      },
+      {
+        "title": "Practical example",
+        "text": "A buyer selects inexpensive large windows with high solar gain for a west-facing apartment. Summer cooling loads and glare increase despite the attractive view. Proper shading and different glazing specifications could improve comfort."
+      },
+      {
+        "title": "Limits",
+        "text": "Ratings depend on standardized test conditions and product configuration. Installation defects can negate specified performance; emergency exits and fire-rated doors have additional mandatory requirements."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Вікна та двері забезпечують світло, повітря, огляд і доступ, одночасно захищаючи від негоди. Їхні характеристики визначаються всією системою — склом, рамою, фурнітурою, ущільненнями та монтажем.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Склопакети можуть мати кілька шибок, газове заповнення та низькоемісійні покриття. Коефіцієнт теплопередачі U характеризує тепловтрати: за інших однакових умов менше значення означає кращу ізоляцію. Коефіцієнт сонячних теплоприпливів описує пропускання сонячної енергії, а світлопропускання — денного світла. Важливі також рама, терморозрив, герметичність примикань і фурнітура. Для дверей окремо враховують доступність, евакуацію та безпеку."
+      },
+      {
+        "title": "Як діяти",
+        "text": "Визначте потрібні характеристики відповідно до клімату й функції кімнати. Порівнюйте перевірені показники всього віконного блока, а не лише скла. Узгодьте напрям відчинення, пороги, доступ для миття й монтажні вузли з утепленням і водовідведенням."
+      },
+      {
+        "title": "Приклад",
+        "text": "Для західної квартири обрали великі недорогі вікна з високим пропусканням сонячної енергії. Улітку зросли перегрів і відблиски; належне затінення та інший склопакет могли б покращити результат."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Каталожний показник базується на умовах випробування. Невдалий монтаж може нівелювати переваги виробу, а евакуаційні двері та вогнестійкі заповнення потребують спеціальної перевірки."
+      }
+    ]
+  },
+  "references": [
+    "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights",
+    "https://legacy.wbdg.org/resources/hvac-integration-building-envelope",
+    "https://www.access-board.gov/guidelines-and-standards/buildings-and-sites/about-the-ada-standards/ada-standards/"
+  ]
+}

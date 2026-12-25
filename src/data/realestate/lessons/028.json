@@ -1,0 +1,56 @@
+{
+  "id": 28,
+  "slug": "028-preparing-properties-for-sale",
+  "group": "021",
+  "title": {
+    "en": "Preparing Properties for Sale",
+    "ua": "Підготовка нерухомості до продажу"
+  },
+  "en": {
+    "short": "Preparing a listing means making a property accurately documented, safe to show and appealing to its intended buyers. Good preparation balances cleaning, repairs, presentation and disclosure against their cost and expected benefit.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Pre-sale preparation can include identifying the legal owner, collecting plans and utility information, reviewing known defects, addressing urgent safety issues, decluttering, minor repairs, cleaning and professional images. Staging arranges furniture and decor to demonstrate how space can be used; it does not increase legal area or fix structural faults."
+      },
+      {
+        "title": "How to apply",
+        "text": "Start with a checklist: identity and documents, condition and disclosures, safety, access, photographs, floor plan, asking price and presentation. Group work into required repairs, value-adding improvements and optional cosmetics. Estimate cost and time, and ask whether the probable sale outcome justifies the expenditure. Do not conceal defects with decorative finishes or digitally misrepresent permanent features."
+      },
+      {
+        "title": "Practical example",
+        "text": "A seller has a modest budget. Fixing a leaking faucet, replacing broken lighting and taking clear photos may be more sensible than a complete kitchen renovation. Compare the likely benefit and disruption of each option without promising a precise price increase."
+      },
+      {
+        "title": "Limits",
+        "text": "Disclosure duties differ between markets. A visual makeover cannot replace technical inspection, and some works may require permission or professional contractors."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Підготовка об’єкта до продажу охоплює документи, безпечні покази, технічні питання та зрозумілу презентацію. Важливо співвідносити витрати на ремонт і оформлення з реальною вигодою для продавця.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Підготовка включає перевірку власника, збір планів і відомостей про комунікації, аналіз відомих дефектів, безпечність показів, прибирання, дрібний ремонт і якісні фотографії. Стейджинг допомагає показати можливості простору за допомогою меблів і декору, але не збільшує юридичної площі й не усуває конструктивних проблем."
+      },
+      {
+        "title": "Як застосовувати",
+        "text": "Створіть чекліст документів, технічного стану, обов’язкового розкриття інформації, доступу, плану, фото й ціни. Поділіть роботи на критичні, потенційно корисні та суто декоративні. Оцініть вартість і строки, порівняйте їх з очікуваною вигодою. Не маскуйте дефекти фарбою та не змінюйте постійні характеристики об’єкта на фотографіях оманливим способом."
+      },
+      {
+        "title": "Приклад",
+        "text": "Продавець має обмежений бюджет. Полагодити кран, замінити несправне освітлення й зробити хороші фото може бути розумніше, ніж повністю міняти кухню. Порівняйте витрати, незручності й потенційний ефект без гарантії підвищення ціни."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Обов’язки щодо розкриття дефектів різняться. Косметика не замінює технічного огляду, а окремі роботи потребують дозволів і спеціалістів."
+      }
+    ]
+  },
+  "references": [
+    "https://www.nar.realtor/the-facts/consumer-guide-marketing-your-home",
+    "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/building-surveying-standards/home-surveys/home-survey-standards",
+    "https://www.nar.realtor/the-facts/consumer-guide-what-goes-into-pricing-your-home"
+  ]
+}

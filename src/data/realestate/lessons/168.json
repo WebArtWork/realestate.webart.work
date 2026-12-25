@@ -1,0 +1,56 @@
+{
+  "id": 168,
+  "slug": "168-building-information-modeling-and-digital-floor-plans",
+  "group": "151",
+  "title": {
+    "en": "Building Information Modeling and Digital Floor Plans",
+    "ua": "Інформаційне моделювання будівель і цифрові плани"
+  },
+  "en": {
+    "short": "Building Information Modeling (BIM) links three-dimensional building elements to useful data about geometry, materials and systems. Coordinated information helps teams detect conflicts, document decisions and prepare an asset for operation.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "BIM is an information-management process, not just attractive 3D visualization. A model may contain objects for walls, doors, beams, ducts and equipment, each with properties and relationships. Different disciplines produce coordinated models, and a common data environment manages revisions, approvals and exchanges. ISO 19650 addresses managing information across an asset's life cycle; Industry Foundation Classes (IFC) support software-neutral exchange. Level of information need should suit the decision being made, not demand maximum detail at every stage."
+      },
+      {
+        "title": "How to apply",
+        "text": "Define what information each stage needs, who owns it and how revisions are approved. Use shared coordinates and consistent naming. Run clash and completeness reviews, link room schedules and quantities to verified model data, and establish a handover subset for building operators. Maintain a separate approval process for safety-critical drawings."
+      },
+      {
+        "title": "Practical example",
+        "text": "An architect lowers a corridor ceiling without checking the mechanical model. The BIM clash review reveals that a ventilation duct no longer fits; both teams adjust routes before installation starts."
+      },
+      {
+        "title": "Limits",
+        "text": "BIM can contain wrong dimensions, outdated approvals or missing components. Automated clashes do not check every performance or legal requirement; digital models are not substitutes for professional verification."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Інформаційне моделювання будівель (BIM) пов’язує тривимірні елементи з даними про геометрію, матеріали й системи. Узгоджена інформація допомагає знаходити конфлікти, фіксувати рішення і передавати об’єкт в експлуатацію.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "BIM — це процес управління інформацією, а не просто красива 3D-картинка. Модель містить елементи стін, дверей, балок, повітроводів та обладнання з властивостями й зв’язками. Архітектори та інженери працюють з узгодженими версіями, а спільне середовище даних керує обміном і погодженнями. ISO 19650 описує принципи інформаційного управління, а формат IFC сприяє обміну між різним програмним забезпеченням. Деталізація має відповідати етапу й завданню."
+      },
+      {
+        "title": "Як діяти",
+        "text": "Визначте, які дані потрібні, хто за них відповідає та як затверджуються редакції. Узгодьте координати, назви й структуру моделі. Перевіряйте колізії, повноту інформації, експортуйте перевірені відомості та готуйте дані для експлуатації. Критичні креслення погоджуйте окремо."
+      },
+      {
+        "title": "Приклад",
+        "text": "Архітектор знижує стелю коридору, не врахувавши вентиляцію. Перевірка моделей виявляє, що повітровід не поміщається; команди змінюють рішення до початку монтажу."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Цифрова модель може містити застарілі чи неправильні дані. Автоматична перевірка колізій не гарантує відповідності конструктивним, пожежним і будівельним нормам."
+      }
+    ]
+  },
+  "references": [
+    "https://www.iso.org/standard/68078.html",
+    "https://ucm.buildingsmart.org/en/training/list/standards/39",
+    "https://www.aia.org/resource-center/defining-the-architects-basic-services"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": 230,
+  "slug": "230-tenant-improvements-and-leasing-allowances",
+  "group": "218",
+  "title": {
+    "en": "Tenant Improvements and Leasing Allowances",
+    "ua": "Поліпшення приміщення орендаря та бюджети на облаштування"
+  },
+  "en": {
+    "short": "Tenant improvements adapt a leased commercial space to the occupier's needs. The fit-out allowance, ownership of works and repayment mechanisms can materially alter the economics of the lease.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Improvements may include partitions, electrical distribution, HVAC adaptation, plumbing, ceilings, flooring and accessibility changes. A landlord may deliver a turnkey space, reimburse a capped tenant-improvement allowance or provide shell condition with the tenant financing work. Some lease models recover the landlord's upfront expenditure through rent or separate payments. The contract should address design approval, contractor selection, permits, insurance, change orders, deadlines, inspection, ownership and reinstatement at lease end."
+      },
+      {
+        "title": "How to apply",
+        "text": "Create a scope and cost plan for base building versus tenant works. Verify which party funds overruns, when allowance reimbursements occur and who owns installed equipment. Convert landlord-funded works into an effective cost over the term and compare alternatives on total occupancy cost. Include commissioning, accessibility, fire and lease-expiry restoration requirements."
+      },
+      {
+        "title": "Practical example",
+        "text": "Two identical offices charge €15/m² monthly, but one landlord contributes €200/m² to fit-out while the other offers none. Over a five-year lease the incentive can materially change tenant economics, though restrictions and clawback clauses may reduce its value."
+      },
+      {
+        "title": "Limits",
+        "text": "Improvement allowances are not free cash: eligibility, reimbursement, amortization and default provisions matter. Permits and technical standards vary with location and use."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Поліпшення орендованого приміщення пристосовують комерційний простір до роботи конкретного бізнесу. Бюджет орендодавця на облаштування, права на виконані роботи та їх відшкодування впливають на реальну економіку договору.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Роботи охоплюють перегородки, електрику, адаптацію вентиляції, сантехніку, стелі, підлоги й доступність. Орендодавець може здати готове приміщення, відшкодувати обмежений бюджет або передати оболонку під ремонт орендаря. Іноді вкладені власником кошти повертаються через орендну ставку. Договір має визначати погодження проєкту, підрядників, дозволи, страхування, зміни кошторису, строки, приймання, власність на встановлене обладнання і відновлення після закінчення оренди."
+      },
+      {
+        "title": "Як застосувати",
+        "text": "Розділіть базові системи будівлі та роботи орендаря в кошторисі. Перевірте, хто платить за перевищення бюджету й коли отримують компенсацію. Оцініть підтримку власника протягом усього строку договору; врахуйте введення систем в експлуатацію, пожежні вимоги й демонтаж наприкінці."
+      },
+      {
+        "title": "Приклад",
+        "text": "Два офіси мають ставку 15 євро/м² на місяць, але один власник фінансує облаштування на 200 євро/м². За п'ятирічного договору це суттєва різниця для орендаря, хоча умови повернення коштів можуть її змінити."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Бюджет облаштування не є безумовним подарунком: важливі дозволені статті, відшкодування й повернення при достроковому розірванні."
+      }
+    ]
+  },
+  "references": [
+    "https://www.gsa.gov/real-estate/reimbursable-services-program/policy-and-guidance/use-rwas-to-carry-out-abovestandard-ti",
+    "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/real-estate-standards/code-for-leasing-business-premises-1st-edition"
+  ]
+}

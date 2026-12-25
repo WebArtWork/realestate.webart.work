@@ -1,0 +1,55 @@
+{
+  "id": 253,
+  "slug": "253-days-on-market-and-months-of-supply",
+  "group": "241",
+  "title": {
+    "en": "Days on Market and Months of Supply",
+    "ua": "Час експозиції та місяці пропозиції"
+  },
+  "en": {
+    "short": "Days on market estimates how long properties are advertised before a sale or another defined endpoint. Months of supply compares the available stock with the pace of sales, helping analysts judge market balance.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Days on market (DOM) requires a precise start and stop date; listing removal is not always a sale. Median DOM is often more robust than a mean distorted by stale listings. Months of supply equals current active inventory divided by recent average monthly closed sales. Neither measure alone proves whether a property is overpriced."
+      },
+      {
+        "title": "How to apply",
+        "text": "Remove duplicate relistings where possible and classify sold, withdrawn, expired and still-active advertisements. Use a rolling sales average for months-of-supply and compare seasonal patterns. Segment by price band and property type, because entry-level flats and premium houses can have very different speeds."
+      },
+      {
+        "title": "Practical example",
+        "text": "A market has 300 active homes and 60 monthly completed sales, yielding about 5 months of supply. Median sold-property DOM is 42 days. These describe different aspects: one is a stock-flow ratio, the other reflects observed marketing durations."
+      },
+      {
+        "title": "Limits",
+        "text": "Re-listed properties can reset DOM, and inventory counts can change rapidly. Rules of thumb labeling markets as buyer- or seller-favorable are location- and period-dependent."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Час експозиції показує, скільки об’єкт перебуває в рекламі до продажу чи іншої визначеної події. Місяці пропозиції порівнюють активні оголошення з темпом завершених угод.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Показник DOM потребує чітких дат початку й завершення; зняття оголошення не завжди означає продаж. Медіана менш чутлива до дуже старих оголошень. Місяці пропозиції — це поточний запас, поділений на середню кількість продажів за місяць."
+      },
+      {
+        "title": "Як застосувати",
+        "text": "Виявляйте повторні публікації, окремо враховуйте продані, відкликані та активні об’єкти. Для темпу продажів беріть ковзне середнє й порівнюйте сезонність. Аналізуйте кожну цінову категорію окремо."
+      },
+      {
+        "title": "Приклад",
+        "text": "На ринку 300 активних будинків і 60 завершених продажів щомісяця: запас приблизно 5 місяців. Медіанна експозиція проданих будинків — 42 дні. Ці числа характеризують різні процеси."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Повторне оголошення може обнулити тривалість експозиції. Універсальних меж «ринок покупця» та «ринок продавця» не існує."
+      }
+    ]
+  },
+  "references": [
+    "https://urbanplan.uli.org/wp-content/uploads/2022/09/Development-for-Nondevelopers.pdf",
+    "https://www.nar.realtor/research-and-statistics/research-reports/highlights-from-the-profile-of-home-buyers-and-sellers"
+  ]
+}

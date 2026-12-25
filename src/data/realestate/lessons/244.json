@@ -1,0 +1,56 @@
+{
+  "id": 244,
+  "slug": "244-employment-and-economic-demand-drivers",
+  "group": "241",
+  "title": {
+    "en": "Employment and Economic Demand Drivers",
+    "ua": "Зайнятість та економічні чинники попиту"
+  },
+  "en": {
+    "short": "Jobs, wages and the structure of the local economy influence which properties people and businesses can afford. Employment trends are important demand signals but do not translate into housing purchases or leases one-for-one.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Household income supports residential buying power; business formation and workforce growth support workplaces, warehouses and certain retail uses. Industry diversity matters: a city reliant on one employer may face concentrated risk. Analysts distinguish employment by place of work from resident employment, and nominal wage growth from purchasing-power growth."
+      },
+      {
+        "title": "How to apply",
+        "text": "Track job totals, unemployment, wages, commuting patterns and employer announcements for several years. Segment industries rather than averaging them together. Ask whether new workers will live locally, work remotely, share housing or commute from elsewhere. Test the effect of losing a major employer."
+      },
+      {
+        "title": "Practical example",
+        "text": "A technology campus announces 2,000 new positions. A nearby apartment developer should not simply assume demand for 2,000 units: some employees are existing residents, some commute, and multiple workers may share a household."
+      },
+      {
+        "title": "Limits",
+        "text": "Labor-market releases lag and are revised. Announced jobs are not all realized; demand also depends on credit, land supply, household structure and property quality."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Робочі місця, заробітки та структура місцевої економіки визначають платоспроможність мешканців і бізнесу. Динаміка зайнятості важлива, але не перетворюється автоматично на таку саму кількість продажів чи оренд.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Доходи домогосподарств впливають на житловий попит; створення бізнесів — на офіси, склади й торгівлю. Залежність міста від одного підприємства підвищує ризик. Важливо розрізняти робочі місця в місті й зайнятих мешканців, а також номінальну і реальну зарплату."
+      },
+      {
+        "title": "Як застосувати",
+        "text": "Аналізуйте кількість робочих місць, безробіття, доходи, маятникову міграцію та оголошені інвестиції. Окремо оцінюйте галузі. Перевірте, скільки нових працівників переїдуть, працюватимуть віддалено або житимуть в інших населених пунктах."
+      },
+      {
+        "title": "Приклад",
+        "text": "Новий технологічний центр обіцяє 2000 вакансій. Це не означає автоматичної потреби у 2000 квартирах: частина працівників уже мешкає поруч, інші доїжджають або живуть разом."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Статистика виходить із затримкою, а анонсовані вакансії не завжди з’являються. Впливають також кредити, доступне житло й міграція."
+      }
+    ]
+  },
+  "references": [
+    "https://www.bls.gov/LAU/",
+    "https://www.census.gov/programs-surveys/acs/",
+    "https://urbanplan.uli.org/wp-content/uploads/2022/09/Development-for-Nondevelopers.pdf"
+  ]
+}

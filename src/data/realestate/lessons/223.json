@@ -1,0 +1,55 @@
+{
+  "id": 223,
+  "slug": "223-hotels-and-hospitality-real-estate",
+  "group": "218",
+  "title": {
+    "en": "Hotels and Hospitality Real Estate",
+    "ua": "Готелі та нерухомість гостинності"
+  },
+  "en": {
+    "short": "Hotels combine real estate ownership with an operating business that sells accommodation and related services daily. Their returns depend on occupancy, room rates, service quality and operating costs rather than long-term rent alone.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "Core indicators include occupancy (sold rooms divided by available rooms), average daily rate or ADR (room revenue divided by rooms sold), and RevPAR (room revenue divided by available rooms). RevPAR equals occupancy multiplied by ADR when expressed as a fraction. Total revenue can also come from food, events, parking and other services, while labor, utilities, distribution commissions and management fees affect profitability. Investors distinguish the value of real property from equipment, brand and business-related intangible assets where required by the valuation purpose."
+      },
+      {
+        "title": "How to apply",
+        "text": "Study the market's leisure and business demand, seasonality, competitive set and distribution channels. Forecast room nights, ADR, RevPAR and additional revenue separately. Model staffing, maintenance, property-improvement plans, franchise or operator agreements and renovation downtime. Stress test weak seasons and changes in online booking commissions."
+      },
+      {
+        "title": "Practical example",
+        "text": "A hotel has 100 available rooms, sells 70 per night and earns €7,000 room revenue. Occupancy is 70%, ADR is €100 and RevPAR is €70. Higher RevPAR may still fail to improve net profit if staffing and distribution costs rise sharply."
+      },
+      {
+        "title": "Limits",
+        "text": "Definitions of available rooms, revenue and operating profit must be consistent. Hotels carry operating, brand and management risks absent from simpler leased buildings."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Готель поєднує нерухомість із бізнесом, що щодня продає проживання та додаткові послуги. Результат залежить від заповненості, середньої ціни номера, якості сервісу й операційних витрат, а не тільки від довгострокової оренди.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "Ключові показники: occupancy — продані номероночі до доступних; ADR — дохід від номерів на проданий номер; RevPAR — дохід від номерів на доступний номер. За узгодженими визначеннями RevPAR дорівнює ADR, помноженому на частку заповненості. Дохід також формують ресторан, заходи й паркінг; витрати — персонал, енергія, комісії каналів продажів і управління. За потреби оцінювач відокремлює саму нерухомість від обладнання, бренду та інших активів бізнесу."
+      },
+      {
+        "title": "Як застосувати",
+        "text": "Проаналізуйте туристичний і діловий попит, сезонність, конкурентів та канали бронювання. Окремо прогнозуйте номероночі, ADR, RevPAR і додаткові доходи. Включіть персонал, ремонти, вимоги франшизи, договори з оператором та простій під час оновлення. Перевірте слабкі сезони й зростання комісій."
+      },
+      {
+        "title": "Приклад",
+        "text": "Готель із 100 доступними номерами продає 70 і отримує 7 000 євро за ніч. Заповненість — 70%, ADR — 100 євро, RevPAR — 70 євро. Але вищий RevPAR не гарантує більший чистий прибуток за зростання витрат."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Потрібно однаково визначати доступні номери, виторг і прибуток. Готель має додаткові операційні та управлінські ризики."
+      }
+    ]
+  },
+  "references": [
+    "https://www.investor.gov/introduction-investing/investing-basics/glossary/real-estate-investment-trust-reit",
+    "https://www.ccim.com/education/courses/ci-101-financial-analysis-commercial-investment-real-estate"
+  ]
+}

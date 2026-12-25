@@ -1,0 +1,55 @@
+{
+  "id": 57,
+  "slug": "057-levered-and-unlevered-cash-flow",
+  "group": "044",
+  "title": {
+    "en": "Levered and Unlevered Cash Flow",
+    "ua": "Грошові потоки з кредитом та без кредиту"
+  },
+  "en": {
+    "short": "Unlevered cash flow shows property performance before financing; levered cash flow shows what remains for equity after debt payments. Comparing both separates asset quality from financing effects.",
+    "sections": [
+      {
+        "title": "Core concepts",
+        "text": "A simplified annual unlevered cash flow is NOI − CapEx and other property-level investing outlays, before financing effects and applicable taxes. Levered cash flow then deducts debt service, adds new borrowing where relevant and accounts for loan proceeds or repayments at purchase and exit. Exact definitions should state whether taxes and sale proceeds are included. Principal repayment builds equity but still uses cash."
+      },
+      {
+        "title": "How to apply",
+        "text": "Model the property first without debt, then add a financing schedule and investor-equity contributions. Compare negative months, debt covenant headroom, total invested equity and exit proceeds. Never use a leveraged cash-flow figure to derive cap rate from property NOI."
+      },
+      {
+        "title": "Practical example",
+        "text": "A property earns €40,000 NOI and needs €6,000 of CapEx, leaving €34,000 simplified unlevered cash flow. With €25,000 annual debt service, cash remaining for equity is €9,000 before income taxes and other adjustments."
+      },
+      {
+        "title": "Limits",
+        "text": "Leverage can amplify losses as well as gains. Definitions of free cash flow, taxes and reserves vary between models, so financial comparisons require consistent treatment of timing and financing."
+      }
+    ]
+  },
+  "ua": {
+    "short": "Потік без кредитного фінансування показує результат самої нерухомості, а потік із кредитом — скільки грошей залишається власнику після боргових платежів. Порівняння відділяє якість активу від умов фінансування.",
+    "sections": [
+      {
+        "title": "Суть",
+        "text": "У спрощеному вигляді річний потік без кредиту = NOI − CapEx та інші вкладення в об’єкт до впливу фінансування й відповідних податків. Потік після залучення кредиту додатково враховує платежі за боргом, нові позики, погашення при виході та інші фінансові операції. Потрібно окремо визначати, чи включено податки та продаж. Погашення тіла збільшує частку власника, але використовує живі гроші."
+      },
+      {
+        "title": "Як застосовувати",
+        "text": "Спочатку змоделюйте актив без боргу, потім додайте графік кредиту та внески інвестора. Порівняйте місяці з від’ємним балансом, запас до порушення ковенант, вкладений капітал і надходження від виходу. Не плутайте потік після боргу з NOI під час розрахунку капіталізаційної ставки."
+      },
+      {
+        "title": "Приклад",
+        "text": "Об’єкт дає €40 000 NOI та потребує €6 000 CapEx, отже спрощений потік без кредиту — €34 000. За річних кредитних платежів €25 000 власнику залишається €9 000 до податків та інших коригувань."
+      },
+      {
+        "title": "Обмеження",
+        "text": "Кредитне плече збільшує не лише прибутки, а й втрати. Визначення вільного потоку, резервів і податків різняться; для порівняння необхідна однакова методика."
+      }
+    ]
+  },
+  "references": [
+    "https://www.ccim.com/education/courses/ci-101-financial-analysis-commercial-investment-real-estate",
+    "https://openstax.org/books/principles-finance-2e/pages/7-2-time-value-of-money-tvm-basics"
+  ]
+}
