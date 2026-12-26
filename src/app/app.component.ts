@@ -10,6 +10,7 @@ import { IconComponent } from './components/icon/icon.component';
 import { AuthService } from './feature/auth/auth.service';
 import { companyProfile } from './feature/company/company.data';
 import { TPipe } from './feature/i18n/t.pipe';
+import { EstateStudyService } from './feature/realestate/study.service';
 
 @Component({
 	selector: 'app-root',
@@ -97,6 +98,8 @@ export class App {
 		this._theme.setMode(this.isDark() ? 'light' : 'dark');
 	}
 	constructor() {
+		// the saved marks follow the user from the first page on
+		inject(EstateStudyService);
 		inject(CanonicalService).initialize();
 		afterNextRender(() => {
 			void this._auth.whenReady();

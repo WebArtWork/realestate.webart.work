@@ -76,7 +76,7 @@ export const routes: Routes = [
 	{
 		path: 'profile',
 		loadComponent: () =>
-			import('./pages/realestate/account.component').then((m) => m.EstateAccountComponent),
+			import('./pages/profile/profile.component').then((m) => m.ProfileComponent),
 		data: {
 			meta: {
 				...buildRouteMeta(companyProfile, '/profile'),
