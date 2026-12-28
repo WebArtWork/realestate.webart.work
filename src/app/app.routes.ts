@@ -39,8 +39,9 @@ export const routes: Routes = [
 				const lesson = (await ESTATE_LOADERS[slug]()).default as EstateTheory;
 				return {
 					...buildRouteMeta(companyProfile, '/theories/' + slug),
-					title: lesson.title.en,
-					description: lesson.en.short,
+					title: lesson.title.ua,
+					description: lesson.ua.short,
+					image: buildRouteMeta(companyProfile, '/theories').image,
 				};
 			},
 		},
@@ -68,7 +69,6 @@ export const routes: Routes = [
 		data: {
 			meta: {
 				...buildRouteMeta(companyProfile, '/sign-in'),
-				title: 'Sign in',
 				robots: 'noindex, nofollow',
 			},
 		},
@@ -80,7 +80,6 @@ export const routes: Routes = [
 		data: {
 			meta: {
 				...buildRouteMeta(companyProfile, '/profile'),
-				title: 'Account and preferences',
 				robots: 'noindex, nofollow',
 			},
 		},
@@ -91,6 +90,6 @@ export const routes: Routes = [
 	{
 		path: '**',
 		loadComponent: loadEstate,
-		data: { mode: 'not-found', meta: { title: 'Page not found', robots: 'noindex, follow' } },
+		data: { mode: 'not-found', meta: { title: 'Сторінку не знайдено', robots: 'noindex, follow' } },
 	},
 ];

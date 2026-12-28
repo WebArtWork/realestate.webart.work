@@ -8,6 +8,8 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 const read = (file) => fs.readFileSync(path.join(root, file), 'utf8');
 const manifest = JSON.parse(read('content/realestate-import.json'));
 const catalog = JSON.parse(read('src/data/realestate/catalog.json'));
+const company = JSON.parse(read('src/data/company/company.json'));
+const verifyBuilt = process.argv.includes('--built');
 const normalize = (text) => text.replace(/\s+/g, ' ').trim();
 const clean = (text) => normalize(text.replace(/\*\*/g, ''));
 const plainHtml = (html) =>
@@ -25,6 +27,27 @@ const plainHtml = (html) =>
 			.replace(/&nbsp;/g, ' ')
 			.replace(/&amp;/g, '&'),
 	);
+function verifyShareImage(html, image, route) {
+	const tags = html.match(/<meta\b[^>]*>/g) ?? [];
+	for (const key of ['og:image', 'twitter:image']) {
+		assert(
+			tags.some((tag) => tag.includes(`="${key}"`) && tag.includes(`content="${company.siteUrl}${image}"`)),
+			`${key} missing: ${route}`,
+		);
+	}
+}
+
+if (verifyBuilt) {
+	for (const [route, seo] of Object.entries(company.pageSeo)) {
+		const html = read(`dist/app/browser${route === '/' ? '' : route}/index.html`);
+		assert.match(html, /<html\b[^>]*\blang="uk"/i, `Rendered language changed: ${route}`);
+		verifyShareImage(html, seo.image, route);
+		assert(
+			fs.statSync(path.join(root, 'dist/app/browser', seo.image)).size < 300_000,
+			`Share image exceeds 300 KB: ${route}`,
+		);
+	}
+}
 assert.equal(manifest.files.length, 283);
 assert.deepEqual(
 	catalog.theories.map((t) => t.id),
@@ -79,23 +102,24 @@ for (const card of catalog.theories) {
 	);
 	const group = catalog.groups.find((g) => g.id === card.group);
 	assert(group && card.id >= group.from && card.id <= group.to);
-	if (process.argv.includes('--built')) {
+	if (verifyBuilt) {
 		const html = read(`dist/app/browser/theories/${card.slug}/index.html`),
 			text = plainHtml(html);
-		assert(text.includes(clean(lesson.title.en)), `Rendered title missing: ${card.id}`);
-		assert(text.includes(clean(lesson.en.short)), `Rendered short text missing: ${card.id}`);
+		assert.match(html, /<html\b[^>]*\blang="uk"/i, `Rendered language changed: ${card.id}`);
+		assert(text.includes(clean(lesson.title.ua)), `Rendered title missing: ${card.id}`);
+		assert(text.includes(clean(lesson.ua.short)), `Rendered short text missing: ${card.id}`);
 		const metaDescription = html.match(/<meta name="description" content="([^"]*)"/);
 		assert(metaDescription, `Description metadata missing: ${card.id}`);
 		assert.equal(
 			clean(plainHtml(metaDescription[1])),
-			clean(lesson.en.short),
+			clean(lesson.ua.short),
 			`Description metadata changed: ${card.id}`,
 		);
 		assert(
-			plainHtml(html.match(/<title>(.*?)<\/title>/s)?.[1] ?? '').includes(lesson.title.en),
+			plainHtml(html.match(/<title>(.*?)<\/title>/s)?.[1] ?? '').includes(lesson.title.ua),
 			`Lesson title metadata missing: ${card.id}`,
 		);
-		for (const part of lesson.en.sections) {
+		for (const part of lesson.ua.sections) {
 			assert(text.includes(clean(part.title)), `Rendered section title missing: ${card.id}`);
 			assert(
 				text.includes(clean(part.text)),
@@ -106,7 +130,7 @@ for (const card of catalog.theories) {
 			html.includes(`https://realestate.webart.work/theories/${card.slug}`),
 			`Canonical missing: ${card.id}`,
 		);
-		assert(html.includes('/seo/realestate.jpg'), `Generic cover missing: ${card.id}`);
+		verifyShareImage(html, company.pageSeo['/theories'].image, card.slug);
 		for (const url of lesson.references)
 			assert(
 				html.includes(url.replaceAll('&', '&amp;')) || html.includes(url),
@@ -116,5 +140,5 @@ for (const card of catalog.theories) {
 }
 assert.equal(detailedParts, 2264);
 console.log(
-	`Verified 283 unchanged originals, 566 language versions, 2264 detailed sections, source links and 12 topic groups${process.argv.includes('--built') ? ', plus all 283 prerendered lessons' : ''}.`,
+	`Verified 283 unchanged originals, 566 language versions, 2264 detailed sections, source links and 12 topic groups${verifyBuilt ? ', plus all 283 prerendered lessons and 11 page share images' : ''}.`,
 );

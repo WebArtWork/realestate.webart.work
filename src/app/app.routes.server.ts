@@ -8,7 +8,5 @@ export const serverRoutes: ServerRoute[] = [
 			return lessonRoutes;
 		},
 	},
-	{ path: 'profile', renderMode: RenderMode.Client },
-	{ path: 'sign-in', renderMode: RenderMode.Client },
 	{ path: '**', renderMode: RenderMode.Prerender },
 ];

@@ -1,38 +1,79 @@
 [
 	{
 		"file": "src/assets/seo/dashboard.jpg",
-		"source": "exec-0c6b9187-a00b-4077-8d0f-ae1b2a13f87e.png",
-		"mode": "built-in image_gen",
-		"prompt": "Create ONE finished Open Graph social share image, 1200x630 landscape composition, for Business, a bilingual business learning platform. Founder Studio brand: warm sand #FBF5EC background, terracotta #A7472C accent, espresso #241B18 typography. Sophisticated tactile editorial 3D still life on right: terracotta ascending geometric blocks, a warm cream notebook and simple strategy tiles, soft natural shadows, no fake statistics or logos. Left side clean generous space with exact headline \"Business\", smaller line \"Learn. Decide. Build.\" and small domain \"business.webart.work\". Beautiful crisp typography, 70px safe margins, refined approachable educational aesthetic, no other text, no watermark."
+		"source": "src/assets/seo/realestate.jpg",
+		"mode": "Existing photograph with local Ukrainian typesetting",
+		"title": "Вивчайте нерухомість",
+		"prompt": "Reuse the existing street photograph beside the Ukrainian title and the approved logo."
+	},
+	{
+		"file": "src/assets/seo/theory.jpg",
+		"source": "exec-2e87f676-42ca-4bd7-a3cd-c473ee1b4db3.png",
+		"mode": "Built-in imagegen with local Ukrainian typesetting",
+		"title": "Теорії з нерухомості",
+		"prompt": "Original 1200:630 wide editorial share-card illustration for a Ukrainian property learning website. An open architectural book from which a miniature folded-paper city rises, cream facades and orange brick details. Compose all objects in the RIGHT 51% with ample gap from the left. The entire LEFT 48% is blank evenly lit ivory #faf5eb, ready for title typography added separately. Carefully crafted architectural scale-model illustration, good depth and crisp shapes, warm architectural limestone, orange brick #ee7a1f, ivory plaster, walnut and charcoal details. Unless required by the subject, no symbols. No words, readable names, letters, numbers, commercial marks or watermark."
+	},
+	{
+		"file": "src/assets/seo/practice.jpg",
+		"source": "exec-a1a91339-0d28-4574-b4c2-9a162d6fa29d.png",
+		"mode": "Built-in imagegen with local Ukrainian typesetting",
+		"title": "Практика з нерухомості",
+		"prompt": "Original 1200:630 wide editorial share-card illustration for a Ukrainian property learning website. Three little architecture model houses in a row, one marked with a green check sign. Compose all objects in the RIGHT 51% with ample gap from the left. The entire LEFT 48% is blank evenly lit ivory #faf5eb, ready for title typography added separately. Carefully crafted architectural scale-model illustration, good depth and crisp shapes, warm architectural limestone, orange brick #ee7a1f, ivory plaster, walnut and charcoal details. Unless required by the subject, no symbols. No words, readable names, letters, numbers, commercial marks or watermark."
+	},
+	{
+		"file": "src/assets/seo/simulator.jpg",
+		"source": "exec-9ac76db6-e56e-4627-9a59-ba9c1270c7fd.png",
+		"mode": "Built-in imagegen with local Ukrainian typesetting",
+		"title": "Симулятор нерухомості",
+		"prompt": "Original 1200:630 wide editorial share-card illustration for a Ukrainian property learning website. One clean architectural tabletop city block mockup, with miniature removable brick and plaster homes, tree pieces and street segments. Compose all objects in the RIGHT 51% with ample gap from the left. The entire LEFT 48% is blank evenly lit ivory #faf5eb, ready for title typography added separately. Carefully crafted architectural scale-model illustration, good depth and crisp shapes, warm architectural limestone, orange brick #ee7a1f, ivory plaster, walnut and charcoal details. Unless required by the subject, no symbols. No words, readable names, letters, numbers, commercial marks or watermark."
+	},
+	{
+		"file": "src/assets/seo/tools.jpg",
+		"source": "exec-5cbbcd54-6df5-431f-8e11-1c91b1a527e3.png",
+		"mode": "Built-in imagegen with local Ukrainian typesetting",
+		"title": "Інструменти для нерухомості",
+		"prompt": "Original 1200:630 wide editorial share-card illustration for a Ukrainian property learning website. A simple calculator, a folded architectural floor plan and a measuring tape, studio still life. Calculator screen blank and any plan markings purely geometric. Compose all objects in the RIGHT 51% with ample gap from the left. The entire LEFT 48% is blank evenly lit ivory #faf5eb, ready for title typography added separately. Carefully crafted architectural scale-model illustration, good depth and crisp shapes, warm architectural limestone, orange brick #ee7a1f, ivory plaster, walnut and charcoal details. Unless required by the subject, no symbols. No words, readable names, letters, numbers, commercial marks or watermark."
+	},
+	{
+		"file": "src/assets/seo/about.jpg",
+		"source": "exec-f521b036-b075-47d6-8b9b-33e8b196c464.png",
+		"mode": "Built-in imagegen with local Ukrainian typesetting",
+		"title": "Про платформу",
+		"prompt": "Original 1200:630 wide editorial share-card illustration for a Ukrainian property learning website. A simple set of warm brass keys on an open architectural floor plan, an orange brick material sample and cream paper. Compose all objects in the RIGHT 51% with ample gap from the left. The entire LEFT 48% is blank evenly lit ivory #faf5eb, ready for title typography added separately. Carefully crafted architectural scale-model illustration, good depth and crisp shapes, warm architectural limestone, orange brick #ee7a1f, ivory plaster, walnut and charcoal details. Unless required by the subject, no symbols. No words, readable names, letters, numbers, commercial marks or watermark."
 	},
 	{
 		"file": "src/assets/seo/glossary.jpg",
-		"source": "exec-01b6f23f-19fe-448f-8469-a7c07d432b6a.png",
-		"mode": "built-in image_gen",
-		"prompt": "Use case: ads-marketing. Generate ONE finished Open Graph social share cover, landscape 1200:630 composition. Brand: Business. Palette: sand #FBF5EC, terracotta #A7472C, espresso #241B18. Premium approachable editorial 3D still life on the right: a beautiful open cream reference book, terracotta alphabet index tabs without lettering and a small sculptural bookmark, educational reference still life. Soft natural studio light, tactile materials, generous uncluttered background. Crisp readable left-aligned typography on left, exact title \"Business glossary\", smaller subtitle \"Understand the language of business.\", small brand/domain \"business.webart.work\". Keep all text inside 70px safe margins. No extra text, no watermark, no UI screenshots, no chess. Distinct finished page cover, not a contact sheet."
+		"source": "exec-6f2e0ecd-6b36-4663-8e3e-d495510c1f8f.png",
+		"mode": "Built-in imagegen with local Ukrainian typesetting",
+		"title": "Словник нерухомості",
+		"prompt": "Original 1200:630 wide editorial share-card illustration for a Ukrainian property learning website. A thick reference book with unlabelled index tabs and one small architectural model house on top. Compose all objects in the RIGHT 51% with ample gap from the left. The entire LEFT 48% is blank evenly lit ivory #faf5eb, ready for title typography added separately. Carefully crafted architectural scale-model illustration, good depth and crisp shapes, warm architectural limestone, orange brick #ee7a1f, ivory plaster, walnut and charcoal details. Unless required by the subject, no symbols. No words, readable names, letters, numbers, commercial marks or watermark."
 	},
 	{
 		"file": "src/assets/seo/privacy.jpg",
-		"source": "exec-81017769-277f-4a4b-afcc-1c6c20542262.png",
-		"mode": "built-in image_gen",
-		"prompt": "Use case: ads-marketing. Create ONE finished landscape Open Graph image for the Privacy page of Business, an educational learning app, composed at aspect ratio 1200:630. Palette: sand #FBF5EC background, terracotta #A7472C accents, espresso #241B18 type. Premium tactile editorial 3D still life on right: a tasteful sculptural closed padlock beside folded privacy documents with no lettering, restrained educational brand materials. Gentle studio light and soft shadows. Brand colors used with restraint, lots of clear negative space. Large crisp dark text on left exactly \"Privacy\". Smaller line exactly \"Your data. Your choices.\". Small domain \"business.webart.work\". All text inside 70px safe margins. No additional text, no watermarks, no chess, no UI screenshot. A distinct standalone page cover."
+		"source": "exec-eebfb21e-2a98-49b5-9b4b-6c5e99a7863d.png",
+		"mode": "Built-in imagegen with local Ukrainian typesetting",
+		"title": "Політика конфіденційності",
+		"prompt": "Original 1200:630 wide editorial share-card illustration for a Ukrainian property learning website. A solid front door with a prominent brass lock on the right. Ivory plaster wall and orange-brick trim. Compose all objects in the RIGHT 51% with ample gap from the left. The entire LEFT 48% is blank evenly lit ivory #faf5eb, ready for title typography added separately. Carefully crafted architectural scale-model illustration, good depth and crisp shapes, warm architectural limestone, orange brick #ee7a1f, ivory plaster, walnut and charcoal details. Unless required by the subject, no symbols. No words, readable names, letters, numbers, commercial marks or watermark."
 	},
 	{
 		"file": "src/assets/seo/licenses.jpg",
-		"source": "exec-f894b063-4b3e-4b66-99e1-e44d9bfd67c5.png",
-		"mode": "built-in image_gen",
-		"prompt": "Use case: ads-marketing. Create ONE finished landscape Open Graph image for the Licenses & credits page of Business, an educational learning app, composed at aspect ratio 1200:630. Palette: sand #FBF5EC background, terracotta #A7472C accents, espresso #241B18 type. Premium tactile editorial 3D still life on right: a small stack of cream software license documents with embossed simple check symbols, an elegant open-source interlocking ring motif, no lettering on documents. Gentle studio light and soft shadows. Brand colors used with restraint, lots of clear negative space. Large crisp dark text on left exactly \"Licenses & credits\". Smaller line exactly \"Built on shared knowledge.\". Small domain \"business.webart.work\". All text inside 70px safe margins. No additional text, no watermarks, no chess, no UI screenshot. A distinct standalone page cover."
+		"source": "exec-f9e51ba7-6d92-462b-a233-6d43043398e7.png",
+		"mode": "Built-in imagegen with local Ukrainian typesetting",
+		"title": "Ліцензії та подяки",
+		"prompt": "Original 1200:630 wide editorial share-card illustration for a Ukrainian property learning website. A cream paper document with a round orange seal and pen, subtle blank lines and a small abstract signature flourish. Compose all objects in the RIGHT 51% with ample gap from the left. The entire LEFT 48% is blank evenly lit ivory #faf5eb, ready for title typography added separately. Carefully crafted architectural scale-model illustration, good depth and crisp shapes, warm architectural limestone, orange brick #ee7a1f, ivory plaster, walnut and charcoal details. Unless required by the subject, no symbols. No words, readable names, letters, numbers, commercial marks or watermark."
 	},
 	{
 		"file": "src/assets/seo/sign-in.jpg",
-		"source": "exec-e1b1d317-0256-4c66-a9d8-79c362eb2f7a.png",
-		"mode": "built-in image_gen",
-		"prompt": "Use case: ads-marketing. Create ONE finished landscape Open Graph image for the Welcome back page of Business, an educational learning app, composed at aspect ratio 1200:630. Palette: sand #FBF5EC background, terracotta #A7472C accents, espresso #241B18 type. Premium tactile editorial 3D still life on right: an open small archway beside a simple key and a cream textbook, welcoming restrained editorial still life. Gentle studio light and soft shadows. Brand colors used with restraint, lots of clear negative space. Large crisp dark text on left exactly \"Welcome back\". Smaller line exactly \"Continue your learning.\". Small domain \"business.webart.work\". All text inside 70px safe margins. No additional text, no watermarks, no chess, no UI screenshot. A distinct standalone page cover."
+		"source": "exec-8b5dd7a2-06ef-4c97-a947-740e9da27d6a.png",
+		"mode": "Built-in imagegen with local Ukrainian typesetting",
+		"title": "Увійти",
+		"prompt": "Original 1200:630 wide editorial share-card illustration for a Ukrainian property learning website. A hand-sized brass key in the lock of a half-open warm orange front door and soft light coming through the doorway. Compose all objects in the RIGHT 51% with ample gap from the left. The entire LEFT 48% is blank evenly lit ivory #faf5eb, ready for title typography added separately. Carefully crafted architectural scale-model illustration, good depth and crisp shapes, warm architectural limestone, orange brick #ee7a1f, ivory plaster, walnut and charcoal details. Unless required by the subject, no symbols. No words, readable names, letters, numbers, commercial marks or watermark."
 	},
 	{
 		"file": "src/assets/seo/profile.jpg",
-		"source": "exec-ddf77c26-b6c6-4b61-b401-4830af4e90cd.png",
-		"mode": "built-in image_gen",
-		"prompt": "Use case: ads-marketing. Create ONE finished landscape Open Graph image for the Your learning profile page of Business, an educational learning app, composed at aspect ratio 1200:630. Palette: sand #FBF5EC background, terracotta #A7472C accents, espresso #241B18 type. Premium tactile editorial 3D still life on right: a simple sculptural circular person silhouette badge with a small notebook and three ascending progress blocks, no fake charts. Gentle studio light and soft shadows. Brand colors used with restraint, lots of clear negative space. Large crisp dark text on left exactly \"Your learning profile\". Smaller line exactly \"Make progress, at your pace.\". Small domain \"business.webart.work\". All text inside 70px safe margins. No additional text, no watermarks, no chess, no UI screenshot. A distinct standalone page cover."
+		"source": "exec-844a01ff-f710-4d3b-ab39-211a25a8b332.png",
+		"mode": "Built-in imagegen with local Ukrainian typesetting",
+		"title": "Ваш профіль",
+		"prompt": "Original 1200:630 wide editorial share-card illustration for a Ukrainian property learning website. A charcoal mailbox with a clearly empty ivory name plate at a residential garden gate, backed by orange-brick and soft greenery. Compose all objects in the RIGHT 51% with ample gap from the left. The entire LEFT 48% is blank evenly lit ivory #faf5eb, ready for title typography added separately. Carefully crafted architectural scale-model illustration, good depth and crisp shapes, warm architectural limestone, orange brick #ee7a1f, ivory plaster, walnut and charcoal details. Unless required by the subject, no symbols. No words, readable names, letters, numbers, commercial marks or watermark."
 	}
 ]

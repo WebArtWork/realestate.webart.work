@@ -1,62 +1,76 @@
 {
   "_id": "",
   "name": "Real Estate",
-  "title": "Real Estate | Learn Property, Investment and Development",
-  "description": "Learn property, investment and development through 283 English and Ukrainian theories, with short explanations, detailed lessons and source links.",
-  "image": "https://realestate.webart.work/seo/realestate.jpg",
+  "title": "Вивчайте нерухомість | Real Estate",
+  "description": "283 уроки про нерухомість, інвестування, оцінювання й девелопмент. Короткі пояснення, докладні матеріали та джерела українською й англійською.",
+  "image": "https://realestate.webart.work/seo/dashboard.jpg",
   "siteUrl": "https://realestate.webart.work",
   "defaultSeo": {
-    "title": "Real Estate | Learn Property, Investment and Development",
-    "description": "Learn property, investment and development through 283 English and Ukrainian theories, with short explanations, detailed lessons and source links.",
-    "image": "/seo/realestate.jpg",
+    "title": "Вивчайте нерухомість | Real Estate",
+    "description": "283 уроки про нерухомість, інвестування, оцінювання й девелопмент. Короткі пояснення, докладні матеріали та джерела українською й англійською.",
+    "image": "/seo/dashboard.jpg",
     "author": "Real Estate"
   },
   "pageSeo": {
     "/": {
-      "title": "Real Estate | Learn Property, Investment and Development",
-      "description": "Learn property, investment and development through 283 English and Ukrainian theories, with short explanations, detailed lessons and source links.",
-      "image": "/seo/realestate.jpg"
+      "title": "Вивчайте нерухомість | Real Estate",
+      "description": "283 уроки про нерухомість, інвестування, оцінювання й девелопмент. Короткі пояснення, докладні матеріали та джерела українською й англійською.",
+      "image": "/seo/dashboard.jpg"
     },
     "/theories": {
-      "title": "Real Estate theories",
-      "description": "Browse 283 bilingual Real Estate theories in 12 topics: property, brokerage, investment, valuation, management, development, architecture, construction, law, commercial property, markets and marketing.",
-      "image": "/seo/realestate.jpg"
+      "title": "Теорії з нерухомості",
+      "description": "283 уроки про нерухомість у 12 темах, від брокерства й оцінювання до архітектури, будівництва та девелопменту.",
+      "image": "/seo/theory.jpg"
     },
     "/practices": {
-      "title": "Real estate practice",
-      "description": "Discover the planned property decision exercises, negotiation scenarios and learning challenges.",
-      "image": "/seo/realestate.jpg"
+      "title": "Практика з нерухомості",
+      "description": "Ознайомтеся з планом практичних завдань з оцінювання, переговорів та управління нерухомістю.",
+      "image": "/seo/practice.jpg"
     },
     "/simulator": {
-      "title": "Virtual real estate simulator",
-      "description": "Explore the plan for a simulator connecting property selection, investment, rental management, renovations and development.",
-      "image": "/seo/realestate.jpg"
+      "title": "Симулятор нерухомості",
+      "description": "План навчального симулятора з вибору об’єкта, оренди, ремонту й девелопменту.",
+      "image": "/seo/simulator.jpg"
     },
     "/tools": {
-      "title": "Real estate learning tools",
-      "description": "Planned valuation calculators, mortgage simulations, market maps, contract reviews, floor plans and portfolio tools.",
-      "image": "/seo/realestate.jpg"
+      "title": "Інструменти для нерухомості",
+      "description": "Заплановані навчальні інструменти для оцінювання, аналізу ринку, роботи з договорами та планами приміщень.",
+      "image": "/seo/tools.jpg"
     },
     "/about": {
-      "title": "About Real Estate",
-      "description": "A property learning platform for aspiring agents, investors, managers, developers and students.",
-      "image": "/seo/realestate.jpg"
-    },
-    "/privacy": {
-      "title": "Privacy",
-      "description": "How Real Estate handles accounts and preferences.",
-      "image": "/seo/realestate.jpg"
-    },
-    "/licenses": {
-      "title": "Licenses and credits",
-      "description": "Software, design and image credits for the Real Estate learning platform.",
-      "image": "/seo/realestate.jpg"
+      "title": "Про платформу",
+      "description": "Навчальна платформа з нерухомості для студентів, майбутніх агентів, інвесторів та управителів.",
+      "image": "/seo/about.jpg"
     },
     "/glossary": {
-      "title": "Property glossary",
-      "description": "A planned glossary of property, investment and development terms for the Real Estate learning platform.",
-      "image": "/seo/realestate.jpg"
+      "title": "Словник нерухомості",
+      "description": "План словника термінів з нерухомості, інвестування та девелопменту.",
+      "image": "/seo/glossary.jpg"
+    },
+    "/privacy": {
+      "title": "Політика конфіденційності",
+      "description": "Як Real Estate обробляє дані облікового запису та налаштування.",
+      "image": "/seo/privacy.jpg"
+    },
+    "/licenses": {
+      "title": "Ліцензії та подяки",
+      "description": "Ліцензії й подяки авторам програмного забезпечення, дизайну та зображень.",
+      "image": "/seo/licenses.jpg"
+    },
+    "/sign-in": {
+      "title": "Увійти",
+      "description": "Увійдіть у Real Estate, щоб відкрити свій обліковий запис.",
+      "image": "/seo/sign-in.jpg",
+      "robots": "noindex, nofollow"
+    },
+    "/profile": {
+      "title": "Ваш профіль",
+      "description": "Керуйте обліковим записом, мовою інтерфейсу й темою Real Estate.",
+      "image": "/seo/profile.jpg",
+      "robots": "noindex, nofollow"
     }
   },
-  "logo": "/logo.png"
+  "logo": "/logo-roof-r.png",
+  "lang": "uk",
+  "locale": "uk_UA"
 }

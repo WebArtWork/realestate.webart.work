@@ -28,10 +28,6 @@ export class HomeComponent {
 		| { title: string; paragraphs: string[] }
 		| undefined;
 
-	constructor() {
-		this._i18n.usePage('/i18n/pages/home/');
-	}
-
 	/** A module's text in the active language. */
 	protected pick(text: Localized): string {
 		return pick(text, this._i18n.language());
