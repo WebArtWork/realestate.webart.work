@@ -128,16 +128,5 @@ json(
 		]),
 	),
 );
-const company = JSON.parse(read('src/data/company/company.json'));
-company.description =
-	'Learn property, investment and development through 283 English and Ukrainian theories, with short explanations, detailed lessons and source links.';
-company.defaultSeo.description = company.description;
-company.pageSeo['/'].description = company.description;
-company.pageSeo['/theories'] = {
-	title: 'Real Estate theories',
-	description:
-		'Browse 283 bilingual Real Estate theories in 12 topics: property, brokerage, investment, valuation, management, development, architecture, construction, law, commercial property, markets and marketing.',
-	image: '/seo/realestate.jpg',
-};
-json('src/data/company/company.json', company);
+// The page titles, descriptions and share images are kept by hand in src/data/company/company.json.
 console.log('Imported 283 theories, 566 language versions, 2264 detailed sections and 12 topics.');
