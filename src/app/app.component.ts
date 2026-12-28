@@ -1,5 +1,5 @@
-import { NgOptimizedImage } from '@angular/common';
-import { afterNextRender, Component, computed, inject } from '@angular/core';
+import { DOCUMENT, NgOptimizedImage } from '@angular/common';
+import { afterNextRender, Component, computed, effect, inject } from '@angular/core';
 import { takeUntilDestroyed, toSignal } from '@angular/core/rxjs-interop';
 import { Meta } from '@angular/platform-browser';
 import { NavigationEnd, Router, RouterLink, RouterOutlet } from '@angular/router';
@@ -9,6 +9,7 @@ import { filter, map, startWith } from 'rxjs';
 import { IconComponent } from './components/icon/icon.component';
 import { AuthService } from './feature/auth/auth.service';
 import { companyProfile } from './feature/company/company.data';
+import { I18nService } from './feature/i18n/i18n.service';
 import { TPipe } from './feature/i18n/t.pipe';
 import { EstateStudyService } from './feature/realestate/study.service';
 
@@ -22,7 +23,7 @@ import { EstateStudyService } from './feature/realestate/study.service';
 		<header class="estate-header">
 			<div class="estate-shell">
 				<a class="estate-brand" routerLink="/" [attr.aria-label]="'Real Estate home' | t"
-					><img ngSrc="/logo.png" width="40" height="40" priority alt="" /><strong
+					><img ngSrc="/icons/icon-96.png" width="40" height="40" priority alt="" /><strong
 						>Real Estate</strong
 					></a
 				>
@@ -101,22 +102,31 @@ export class App {
 		// the saved marks follow the user from the first page on
 		inject(EstateStudyService);
 		inject(CanonicalService).initialize();
+		const document = inject(DOCUMENT);
+		const i18n = inject(I18nService);
+		effect(() => {
+			const locale = i18n.languages.find(({ code }) => code === i18n.language())?.htmlLang;
+			document.documentElement.lang = locale ?? companyProfile.lang;
+		});
 		afterNextRender(() => {
 			void this._auth.whenReady();
 		});
 		const meta = inject(Meta);
 		const update = () => {
+			let route = this._router.routerState.snapshot.root;
+			while (route.firstChild) route = route.firstChild;
+			const imageTitle = route.data['meta']?.title ?? companyProfile.title;
 			meta.updateTag({
 				property: 'og:url',
 				content: buildCanonicalUrl(companyProfile.siteUrl, this._router.url),
 			});
 			meta.updateTag({
 				property: 'og:image:alt',
-				content: 'Real Estate: learn property, investment and development',
+				content: imageTitle,
 			});
 			meta.updateTag({
 				name: 'twitter:image:alt',
-				content: 'Real Estate: learn property, investment and development',
+				content: imageTitle,
 			});
 		};
 		update();

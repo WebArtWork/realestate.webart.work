@@ -50,17 +50,12 @@
 								"glob": "**/*",
 								"input": "src/assets",
 								"output": "/",
-								"ignore": ["hero.jpg", "seo/*.jpg", ".well-known/**"]
+								"ignore": ["hero.jpg", ".well-known/**"]
 							},
 							{
 								"glob": "**/*.json",
 								"input": "src/i18n",
 								"output": "/i18n/"
-							},
-							{
-								"glob": "realestate.jpg",
-								"input": "src/assets/seo",
-								"output": "/seo/"
 							}
 						],
 						"styles": [

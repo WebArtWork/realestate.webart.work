@@ -1,23 +1,23 @@
 html[data-mode='dark'] {
-	--background: oklch(0.14 0 0);
-	--foreground: oklch(0.97 0.01 85);
-	--card: oklch(0.17 0 0);
-	--card-foreground: oklch(0.97 0.01 85);
-	--popover: oklch(0.19 0 0);
-	--popover-foreground: oklch(0.97 0.01 85);
-	--primary: oklch(0.78 0.14 85);
-	--primary-foreground: oklch(0.16 0.02 85);
-	--secondary: oklch(0.22 0 0);
-	--secondary-foreground: oklch(0.85 0 0);
-	--muted: oklch(0.2 0 0);
-	--muted-foreground: oklch(0.6 0 0);
-	--accent: oklch(0.25 0.015 85);
-	--accent-foreground: oklch(0.97 0.01 85);
+	--background: #251d17;
+	--foreground: #fbf0e5;
+	--card: #372a21;
+	--card-foreground: #fbf0e5;
+	--popover: #3c2d23;
+	--popover-foreground: #fbf0e5;
+	--primary: #ffad71;
+	--primary-foreground: #29190e;
+	--secondary: #45372b;
+	--secondary-foreground: #f8e7db;
+	--muted: #43342a;
+	--muted-foreground: #d6bda9;
+	--accent: #573b28;
+	--accent-foreground: #ffe9d3;
 	--destructive: oklch(0.64 0.22 25);
 	--destructive-foreground: oklch(0.97 0 0);
-	--border: oklch(1 0 0 / 0.08);
-	--input: oklch(1 0 0 / 0.06);
-	--ring: oklch(0.78 0.14 85);
+	--border: #735541;
+	--input: #3c2e25;
+	--ring: #ffad71;
 	--radius: 0.5rem;
 	--shadow-xs:
 		inset 0 0.0625rem 0 rgba(255, 255, 255, 0.03), 0 0.0625rem 0.0625rem rgba(0, 0, 0, 0.35),

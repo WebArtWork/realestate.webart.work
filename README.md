@@ -4,7 +4,7 @@ A property learning platform prepared for `realestate.webart.work`, based on the
 
 ## Current release
 
-Marigold light and Lumen Dark, a Real Estate identity and logo, generated architecture photography and a shared social cover, 283 bilingual theories in 12 searchable topics, practice/simulator/tool overviews, glossary, about, privacy, credits and account preferences.
+Marigold light and Lumen Dark use the orange-and-ivory Real Estate identity. The site has dedicated Ukrainian social cards for its top-level pages, 283 bilingual theories in 12 searchable topics, practice/simulator/tool overviews, glossary, about, privacy, credits and account preferences. Ukrainian is the default interface language.
 
 The four entry paths lead into a theory library covering property fundamentals, brokerage, investment, valuation, management, development, architecture, construction, law, commercial property, markets and marketing. Every theory has English and Ukrainian short and detailed versions, original source links, its own prerendered URL, adjacent/topic navigation, short/full printing and device-local study marks. Search and topic filters are stored in the URL. The supplied platform concept is preserved in `PLATFORM_BRIEF.md`.
 
@@ -12,7 +12,7 @@ Exercises, simulator, calculators, maps, contract reviews, floor-plan builder, p
 
 ## Theory sources
 
-The 283 supplied Markdown originals are preserved in `content/realestate-theories/`. `content/realestate-import.json` records each file's archive and SHA-256 hash, plus archive hashes. The importer parses content as data and verifies every original hash. It generates a small catalog, one lazy lesson file per theory and SEO data; the full bilingual texts are not included in the initial browser bundle. The shared generic social cover is reused; no theory images were generated.
+The 283 supplied Markdown originals are preserved in `content/realestate-theories/`. `content/realestate-import.json` records each file's archive and SHA-256 hash, plus archive hashes. The importer parses content as data and verifies every original hash. It generates a small catalog, one lazy lesson file per theory and SEO data; the full bilingual texts are not included in the initial browser bundle. Individual lessons use the theory catalogue's social card.
 
 ```sh
 npm run theories:import
@@ -21,7 +21,7 @@ npm run build:seo
 npm run theories:verify -- --built
 ```
 
-The verifier compares all short/detailed text and source links against the originals in both languages, and with `--built` checks all 283 English prerendered pages, metadata and canonicals. `tools/theory/extract-realestate.py` can reproduce extraction from the ten original Downloads ZIPs and refuses changed existing originals. Topic-neighbor recommendations are generated navigation, not references added to the source content.
+The verifier compares all short/detailed text and source links against the originals in both languages, and with `--built` checks all 283 Ukrainian prerendered pages, metadata and canonicals. `tools/theory/extract-realestate.py` can reproduce extraction from the ten original Downloads ZIPs and refuses changed existing originals. Topic-neighbor recommendations are generated navigation, not references added to the source content.
 
 ## Development
 

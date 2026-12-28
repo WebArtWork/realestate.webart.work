@@ -23,7 +23,6 @@
 				priority
 				[alt]="'Contemporary residential buildings around a landscaped courtyard' | t"
 			/>
-			<figcaption>{{ 'Property, seen from every perspective.' | t }}</figcaption>
 		</figure>
 	</section>
 	<section class="estate-section" aria-labelledby="paths-title">
@@ -34,7 +33,7 @@
 		<div class="estate-path-grid">
 			@for (path of paths; track path.id) {
 				<a class="ds-card estate-path" routerLink="/theories" [queryParams]="{topic: path.topic}"
-					><span class="estate-path-number">{{ path.id }}</span>
+				>
 					<h3>{{ path.title | t }}</h3>
 					<p>{{ path.description | t }}</p>
 					<span class="estate-path-link">{{ 'Explore this path' | t }} →</span></a
